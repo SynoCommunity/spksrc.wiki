@@ -2,7 +2,7 @@ If you want to add something to spksrc, here is how to proceed
 
 
 You are in SynoCommunity, no need to fork
----------------------------------------------
+-----------------------------------------
 
 1. Clone spksrc `git clone https://github.com/SynoCommunity/spksrc.git`
 2. Create a new branch with your additions `git checkout -b newfeature`
