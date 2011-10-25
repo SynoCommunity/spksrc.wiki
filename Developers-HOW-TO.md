@@ -7,8 +7,8 @@ You are in SynoCommunity, no need to fork
 1. Clone spksrc `git clone https://github.com/SynoCommunity/spksrc.git`
 2. Create a new branch with your additions `git checkout -b newfeature`
 3. *Do stuff...*
-4. Push it: `git push origin newfeature`
-5. A developer in charge of validation will do the merge in master
+4. Stay in sync with latest version: `git merge upstream/master`
+5. Push it: `git push origin newfeature`
 
 You are NOT in SynoCommunity fork it!
 -------------------------------------
