@@ -1,5 +1,5 @@
 # Package Center specifications
-``**INFO	Package Center	Description**
+**INFO	Package Center	Description**
 package	package	Package name
 displayname	dname	Package display name
 version	version	Package version
@@ -39,4 +39,4 @@ package_icon	icon	Package icon
 -	qinst	Quick installation
 -	start	Auto-start
 -	changelog	ChangeLog
--	beta	Beta``
+-	beta	Beta
