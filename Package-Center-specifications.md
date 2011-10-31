@@ -1,8 +1,11 @@
 # Package Center specifications
 **INFO	Package Center	Description**
 package	package	Package name
+
 displayname	dname	Package display name
+
 version	version	Package version
+
 description	desc	Package description
 maintainer	maintainer	Package maintainer
 firmware	-	Required DSM firmware version
