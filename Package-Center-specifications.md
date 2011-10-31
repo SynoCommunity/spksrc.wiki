@@ -1,42 +1,42 @@
 # Package Center specifications
-* **INFO	Package Center**	_Description_
-* package	package	Package name
-* displayname	dname	Package display name
-* version	version	Package version
-* description	desc	Package description
-* maintainer	maintainer	Package maintainer
-* firmware	-	Required DSM firmware version
-* install_dep_services	deppkgs	Required packages (installed)
-* start_dep_services	depsers	Required packages (started)
-* arch	-	Processor architecture
-* reloadui	-	Reload user interface after installation
-* report_url	-	URL for reporting
-* dsmuidir	-	Application path ("app" by default)
-* dsmappname	-	Application name (example : "SYNO.SDS.MYAPP.Instance")
-* description_csy	desc	See description
-* description_dan		
-* description_nld		
-* description_enu		
-* description_fre		
-* description_hun		
-* description_ita		
-* description_jpn		
-* description_krn		
-* description_nor		
-* description_plk		
-* description_ptb		
-* description_ptg		
-* description_rus		
-* description_chs		
-* description_spn		
-* description_sve		
-* description_cht		
-* description_trk		
-* package_icon	icon	Package icon
-* -	link	Package download link
-* -	md5	MD5
-* -	size	package size
-* -	qinst	Quick installation
-* -	start	Auto-start
-* -	changelog	ChangeLog
-* -	beta	Beta
+* **INFO**	-	**Package_Center**	_Description_
+* **package**	-	**package**	_Package name_
+* **displayname**	-	**dname**	_Package display name_
+* **version**	-	**version**	_Package version_
+* **description**	-	**desc**	_Package description_
+* **maintainer**	-	**maintainer**	_Package maintainer_
+* **firmware**	-	n/a	_Required DSM firmware version_
+* **install_dep_services**	-	**deppkgs**	_Required packages (installed)_
+* **start_dep_services**	-	**depsers**	_Required packages (started)_
+* **arch**	-	n/a	_Processor architecture_
+* **reloadui**	-	n/a	_Reload user interface after installation_
+* **report_url**	-	n/a	_URL for reporting_
+* **dsmuidir**	-	n/a	_Application path ("app" by default)_
+* **dsmappname**	-	n/a	_Application name (example : "SYNO.SDS.MYAPP.Instance")_
+* **description_csy**	n/a	_See description_
+* **description_dan**	n/a	_See description_
+* **description_nld**	n/a	_See description_
+* **description_enu**	n/a	_See description_
+* **description_fre**	n/a	_See description_
+* **description_hun**	n/a	_See description_
+* **description_ita**	n/a	_See description_
+* **description_jpn**	n/a	_See description_
+* **description_krn**	n/a	_See description_
+* **description_nor**	n/a	_See description_
+* **description_plk**	n/a	_See description_
+* **description_ptb**	n/a	_See description_
+* **description_ptg**	n/a	_See description_
+* **description_rus**	n/a	_See description_
+* **description_chs**	n/a	_See description_
+* **description_spn**	n/a	_See description_
+* **description_sve**	n/a	_See description_
+* **description_cht**	n/a	_See description_
+* **description_trk**	n/a	_See description_
+* **package_icon**	**icon**	_Package icon_
+* n/a	-	**link**	_Package download link_
+* n/a	-	**md5**	_MD5_
+* n/a	-	**size**	_package size_
+* n/a	-	**qinst**	_Quick installation_
+* n/a	-	**start**	_Startable or auto-start after installation ?_
+* n/a	-	**changelog**	_ChangeLog_
+* n/a	-	**beta**	_Beta_
