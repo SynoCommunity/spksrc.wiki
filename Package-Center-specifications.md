@@ -35,7 +35,7 @@
 * **description_sve**	-	**n/a**	_See description_
 * **description_cht**	-	**n/a**	_See description_
 * **description_trk**	-	**n/a**	_See description_
-* **package_icon**	**icon**	_Package icon_
+* **package_icon**	-	**icon**	_Package icon_
 * **n/a**	-	**link**	_Package download link_
 * **n/a**	-	**md5**	_MD5_
 * **n/a**	-	**size**	_package size_
