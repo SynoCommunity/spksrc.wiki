@@ -1,7 +1,6 @@
 # Package Center specifications
 * **INFO**	-	**Package_Center**	_Description_
-
-
+***
 * **package**	-	**package**	_Package name_
 * **displayname**	-	**dname**	_Package display name_
 * **version**	-	**version**	_Package version_
