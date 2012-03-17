@@ -6,7 +6,7 @@ Installation
 ------------
 **Requirement:** Python SPK from the SynoCommunity repository (available soon)
 
-1. Download the SPK from `here <https://github.com/downloads/SynoCommunity/spksrc/uidevelop-0.1-1.spk>`_
+1. Download the SPK from [here](https://github.com/downloads/SynoCommunity/spksrc/uidevelop-0.1-1.spk)
 2. Install it and choose a directory you can access through a share (like your home: ``/var/services/homes/YOU/``)
 
 Create UI
