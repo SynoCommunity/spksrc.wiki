@@ -2,7 +2,78 @@
 
 _Not complete, please feel free to add._
 
-**arch-cedarview**
+**qoriq**
+* DS213+
+* DS413
+
+**cedarview**
+* DS412+
 * DS1512+
 * DS1812+
+* RS812+/RS812RP+
+* RS2212+/RS2212
 
+**bromolow**
+* RS10613xs+
+* DS3612xs
+* RS3412xs/RS3412RPxs
+* DS3611xs
+* RS3411xs/RS3411RPxs
+
+**x86**
+* DS712+
+* DS411+
+* DS411+II
+* DS1511+
+* DS2411+
+* RS2211+RS2211RP+
+* DS710+
+* DS1010+
+* RS810+RS810RP+
+
+**88f628x (88f6282)**
+* DS213air
+* DS213
+* DS413j
+* DS112j
+* DS112
+* DS112+
+* DS212j
+* DS212
+* DS212+
+* RS212
+* RS812
+* DS111
+* DS211
+* DS211+
+* DS411slim
+* DS411
+* RS411
+
+**88f628x (88f6281)**
+* DS211j
+* DS411j
+* DS110j
+* DS210j
+* DS410j
+* DS109
+* DS209
+* DS409
+* DS409slim
+* RS409
+
+**ppc853x**
+* DS110+
+* DS210+
+* DS410
+* DS109+
+* DS209+
+* DS209+II
+* DS409+
+* DS509+
+* RS409+RS409RP+
+
+**ppc854x**
+* DS408
+* DS508
+* RS408/RS408RP$
