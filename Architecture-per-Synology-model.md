@@ -6,6 +6,9 @@ _Not complete, please feel free to add._
 * DS213+
 * DS413
 
+**pineview**
+* DS1010+
+
 **cedarview**
 * DS412+
 * DS1512+
