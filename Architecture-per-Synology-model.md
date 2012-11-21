@@ -8,10 +8,9 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS213+
 * DS413
 
-**pineview**
-* DS1010+
-
 **cedarview**
+* DS2413+
+* DS713+
 * DS412+
 * DS1512+
 * DS1812+
@@ -20,6 +19,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **bromolow**
 * RS10613xs+
+* RS3413xs+
 * DS3612xs
 * RS3412xs/RS3412RPxs
 * DS3611xs
