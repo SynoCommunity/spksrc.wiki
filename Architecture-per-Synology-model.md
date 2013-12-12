@@ -26,6 +26,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RS3411xs/RS3411RPxs
 
 **x86**
+* DS214play
 * DS712+
 * DS411+
 * DS411+II
