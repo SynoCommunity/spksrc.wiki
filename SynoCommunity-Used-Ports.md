@@ -6,6 +6,7 @@
  * y unique per package
  * z=0 for HTTP
  * z=1 for HTTPS
+* Prefix port number with protocol (tcp/_port_, udp/port)
 
 Example: ZNC
 ### Applications on port 80
@@ -31,10 +32,10 @@ Application/Protocol | Port
 ---------------------|----- 
 Oscam | 83  
 Museek-plus |  2240,  2242 
-squidguard |  3128,   443,  563
+squidguard |  tcp/3128 (http proxy), tcp/443 (https ?),  tcp/563 (snews proxy)
 Couchpotatoserver | 5050  
 Couchpotatoserver Custom | 5053
-Ejabberd | 5280 | /admin
+Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
 Nzbget | 6789  
 Sabnzbd | 8080  
 Sickbeard | 8081  
@@ -46,12 +47,13 @@ Nzbmegasearch | 8086
 Mylar | 8090  
 Deluge | 8112  
 Headphones | 8181  
-Znc | 8250, 8251
+Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
 Maraschino | 8260  
 Gateone | 8271  
 Haproxy | 8280  
 Flexget | 8290  
-Btsync | 8888  
-Transmission | 9091  
+Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)  
+Transmission | tcp/9091, udp/9091 (bittorrent)  
 Nzbget-testing | 9876  
-Tvheadend | 9981
+Tvheadend | 9981  
+µMurmur | tcp/64738 (server), udp/64738 (voip)  
