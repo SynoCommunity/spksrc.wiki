@@ -1,0 +1,57 @@
+### How to choose a port
+* Take the default port if possible
+* Take some common used port (for example another common SSH port is 2222)
+* Use something in range 8xyz
+ * x as low as possible
+ * y unique per package
+ * z=0 for HTTP
+ * z=1 for HTTPS
+
+Example: ZNC
+### Applications on port 80
+Application/Protocol | Port | URL
+---------------------|------|----    
+Bicbucstriim | 80 | /bbs
+Cops | 80 | /cops
+Fengoffice | 80 | /fengoffice
+Full-text-rss | 80 | /full-text-rss
+Git-server | 80 | /gitweb/gitweb.cgi
+Horde | 80 | /horde
+Mantisbt | 80 | /mantisbt
+Memcached | 80 | /phpMemcachedAdmin
+Newznab | 80 | /newznab/www
+Owncloud | 80 | /owncloud
+Roundcube | 80 | /roundcube
+Rutorrent | 80 | /rutorrent
+Selfoss | 80 | /selfoss
+Tt-rss | 80 | /tt-rss
+
+### Applications on other ports
+Application/Protocol | Port
+---------------------|----- 
+Oscam | 83  
+Museek-plus |  2240,  2242 
+squidguard |  3128,   443,  563
+Couchpotatoserver | 5050  
+Couchpotatoserver Custom | 5053
+Ejabberd | 5280 | /admin
+Nzbget | 6789  
+Sabnzbd | 8080  
+Sickbeard | 8081  
+Lazylibrarian | 8082  
+Sickbeard Custom | 8083 
+Rutorrent | 8050 
+Xdm | 8085  
+Nzbmegasearch | 8086  
+Mylar | 8090  
+Deluge | 8112  
+Headphones | 8181  
+Znc | 8250, 8251
+Maraschino | 8260  
+Gateone | 8271  
+Haproxy | 8280  
+Flexget | 8290  
+Btsync | 8888  
+Transmission | 9091  
+Nzbget-testing | 9876  
+Tvheadend | 9981
