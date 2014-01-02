@@ -34,3 +34,4 @@ VideoStation | 9025-9040
 VisualStation | 19999
 DLNA | 50001, 50002
 UPnP | 55900-55910
+WebDAV | 5005, 5006
