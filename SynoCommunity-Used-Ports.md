@@ -36,12 +36,13 @@ squidguard |  tcp/3128 (http proxy), tcp/443 (https ?),  tcp/563 (snews proxy)
 Couchpotatoserver | 5050  
 Couchpotatoserver Custom | 5053
 Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
+BitlBee | 6667 (irc)
 Nzbget | 6789  
+Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080  
 Sickbeard | 8081  
 Lazylibrarian | 8082  
 Sickbeard Custom | 8083 
-Rutorrent | 8050 
 Xdm | 8085  
 Nzbmegasearch | 8086  
 Mylar | 8090  
