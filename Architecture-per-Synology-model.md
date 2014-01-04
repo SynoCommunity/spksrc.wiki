@@ -4,20 +4,40 @@ _Not complete, please feel free to add._
 
 An overview of which exact CPU is used per model can be found on the [Synology Wiki](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have)
 
+**evansport**
+* DS214play
+
+**armadaxp**
+* DS114+
+* DS214
+* DS214+
+* DS414
+* RS814
+
+**armada370**
+* DS114
+* DS214se
+* DS414j
+* RS214
+* DS213j
+
 **qoriq**
 * DS213+
 * DS413
 
 **cedarview**
+* RS814+/RS814RP+
+* RS2414+/RS2414RP+
 * DS713+
 * DS2413+
 * DS412+
 * DS1512+
 * DS1812+
 * RS812+/RS812RP+
-* RS2212+/RS2212
+* RS2212+/RS2212RP+
 
 **bromolow**
+* RS3614xs+
 * RS3413xs+
 * RS10613xs+
 * DS3612xs
