@@ -4,21 +4,23 @@ _Not complete, please feel free to add._
 
 An overview of which exact CPU is used per model can be found on the [Synology Wiki](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have)
 
+**comcerto2k**
+* DS414j - synology_comcerto2k_ds414j
+
 **evansport**
-* DS214play
+* DS214play - synology_evansport_214play
 
 **armadaxp**
-* DS114+
-* DS214
-* DS214+
-* DS414
-* RS814
+* DS114+ - synology_evansport_114+
+* DS214 - synology_armadaxp_ds214
+* DS214+ - synology_armadaxp_ds214+
+* DS414 - synology_armadaxp_ds414
+* RS814 - synology_armadaxp_rs814
 
 **armada370**
-* DS114
-* DS214se
-* DS414j
-* RS214
+* DS114 - synology_armada370_114
+* DS214se - synology_armada370_214e
+* RS214 - synology_armada370_rs214
 * DS213j
 
 **qoriq**
@@ -26,8 +28,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS413
 
 **cedarview**
-* RS814+/RS814RP+
-* RS2414+/RS2414RP+
+* RS814+/RS814RP+ - synology_cedarview_rs814+/synology_cedarview_rs814rp+
+* RS2414+/RS2414RP+ - synology_cedarview_rs2414+/synology_cedarview_rs2414rp+
 * DS713+
 * DS2413+
 * DS412+
@@ -37,7 +39,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RS2212+/RS2212RP+
 
 **bromolow**
-* RS3614xs+
+* RS3614xs/RS3614RPxs - synology_bromolow_rs3614xs/synology_bromolow_rs3614rpxs
+* RS3614xs+ - synology_bromolow_rs3614xs+
 * RS3413xs+
 * RS10613xs+
 * DS3612xs
