@@ -4,6 +4,18 @@ _Not complete, please feel free to add._
 
 An overview of which exact CPU is used per model can be found on the [Synology Wiki](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have)
 
+
+
+
+**bromolowhost (x64)**
+
+
+**avoton (x64)**
+
+
+**kvmx64 (x64)**
+
+
 **catalina**
 
 
@@ -30,7 +42,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS213+
 * DS413
 
-**cedarview**
+**cedarview (x64)**
 * RS814+/RS814RP+ - synology_cedarview_rs814+/synology_cedarview_rs814rp+
 * RS2414+/RS2414RP+ - synology_cedarview_rs2414+/synology_cedarview_rs2414rp+
 * DS713+
@@ -41,7 +53,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RS812+/RS812RP+
 * RS2212+/RS2212RP+
 
-**bromolow**
+**bromolow (x64)**
 * RS3614xs/RS3614RPxs - synology_bromolow_rs3614xs/synology_bromolow_rs3614rpxs
 * RS3614xs+ - synology_bromolow_rs3614xs+
 * RS3413xs+
@@ -51,7 +63,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS3611xs
 * RS3411xs/RS3411RPxs
 
-**x86**
+**x86 (x64)**
 * DS214play
 * DS712+
 * DS411+
@@ -63,7 +75,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS1010+
 * RS810+RS810RP+
 
-**88f628x (88f6282)**
+**88f6282 (88f628x)**
 * DS213air
 * DS213
 * DS413j
@@ -82,7 +94,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS411
 * RS411
 
-**88f628x (88f6281)**
+**88f6281 (88f628x)**
 * DS211j
 * DS411j
 * DS110j
