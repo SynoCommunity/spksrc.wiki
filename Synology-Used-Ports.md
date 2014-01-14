@@ -1,3 +1,6 @@
+Synology has a FAQ entry on which ports are used:
+[What network ports are used by Synology services?](http://www.synology.com/en-global/support/faq/299)
+
 Application/Protocol | Port
 --------------------- | -----
 FTP | 21, 55536-55599
