@@ -49,6 +49,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS2413+
 * DS412+
 * DS1512+
+* DS1513+
 * DS1812+
 * RS812+/RS812RP+
 * RS2212+/RS2212RP+
