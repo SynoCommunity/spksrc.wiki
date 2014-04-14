@@ -45,24 +45,20 @@ You should end up with a mercurial SPK in `spksrc/packages/`
 - Use quotes if the versions you specify contain `<` or `>`. Example: `WHEELS = "whoosh>=2.4.0,<2.5.0" "celery>=2.2.5,<2.3.0" babel==0.9.6`
 - You can provide a requirements.txt with the necessary solutions. Define `WHEELS = src/requirements.txt` in the Makefile. It will be copied to `/$(WORK_DIR)/wheelhouse` when spksrc is processing WHEELS.
 
-## Error when building an SPK containing wheels
-If spksrc cannot find a suitable wheel and the solution fails to build during SPK building, an exception will occur. Unfortunately, pip does not handle the error gracefully. It looks like this:
+## Error when building an SPK with `WHEELS` defined
+By default, spksrc attempts to build a pure-python wheel if a cross-compiled wheel cannot be found. 
+If the following error occurs while building the wheel, this is an indication to cross-compile the solution with Python:
 ```
-===>  Processing wheels of mercurial
-===>  Creating requirements file
-===>  Building and moving wheels to package wheelhouse
-Downloading/unpacking mercurial==2.8.2 (from -r /spksrc/spk/mercurial/work-88f6281/wheelhouse/requirements.txt (line 1))
-Cleaning up...
-Exception:
-Traceback (most recent call last):
+./python/umemcache.cpp:32:20: fatal error: Python.h: No such file or directory
+compilation terminated.
+error: command 'gcc' failed with exit status 1
 [..]
-MissingSchema: Invalid URL u'/spksrc/spk/mercurial/../../distrib/wheelhouse/88f6281/': No schema supplied. Perhaps you meant http:///spksrc/spk/mercurial/../../distrib/wheelhouse/88f6281/?
-Storing debug log for failure in /.pip/pip.log
-make[1]: *** [wheel_target] Error 2
-make[1]: Leaving directory `/spksrc/spk/mercurial'
-make: [arch-88f6281] Error 2 (ignored)
+----------------------------------------
+  Failed building wheel for umemcache
+[..]
+Failed to build umemcache
 ```
-This exception usually means the solution should be cross-compiled.
 
-# Drawbacks
-As Wheel is a young format, you might run into issues when building wheels. If cross-compiling the wheel does not solve the issue, the code might need to be patched. Preferably by the owner, or via applying a patch in spksrc.
+## Error when cross-compiling wheels
+As Wheel is a young format, you might run into issues when building wheels: not all solutions have been made compatible with the format yet, and cross-compilation adds another layer of difficulty.
+Try to compile the solution as a normal python module, solve the issues you encounter, and then retry building the wheel.
