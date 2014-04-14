@@ -35,7 +35,7 @@ The result is that `spksrc/distrib/wheelhouse/88f6281` contains a new wheel: `me
 ## Build the SPK
 After compiling the wheel, we can go back to the Mercurial SPK.
 - In spksrc/spk/mercurial/src/installer, include a generic command to install all available wheels into a python virtual environment:
-`${INSTALL_DIR}/env/bin/pip install --no-deps --no-index -I -f ${INSTALL_DIR}/share/wheelhouse -r ${INSTALL_DIR}/share/wheelhouse/requirements.txt > /dev/null > /dev/null 2>&1`
+`${INSTALL_DIR}/env/bin/pip install --no-deps --no-index -I -f ${INSTALL_DIR}/share/wheelhouse -r ${INSTALL_DIR}/share/wheelhouse/requirements.txt > /dev/null`
 - Execute `make arch-88f6281`
 
 You should end up with a mercurial SPK in `spksrc/packages/`
