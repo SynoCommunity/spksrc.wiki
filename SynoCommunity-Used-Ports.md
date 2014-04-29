@@ -47,7 +47,8 @@ Xdm | 8085
 Nzbmegasearch | 8086  
 Mylar | 8090  
 Deluge | 8112  
-Headphones | 8181  
+Headphones | 8181
+Headphones Custom | 8182  
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
 Maraschino | 8260  
 Gateone | 8271  
