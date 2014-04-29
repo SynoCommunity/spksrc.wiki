@@ -45,6 +45,7 @@ Lazylibrarian | 8082
 Sickbeard Custom | 8083 
 Xdm | 8085  
 Nzbmegasearch | 8086  
+HTPC-Manager | 8087  
 Mylar | 8090  
 Deluge | 8112  
 Headphones | 8181
