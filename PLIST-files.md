@@ -8,7 +8,7 @@ To achieve that result, during building the package, `spksrc/mk/spksrc.strip.mk`
 # How do I prepare a PLIST file?
 When you build a package with `make arch-<ARCH>`, a file called `<package>.plist.tmp` is created in `$(WORK_DIR)`. This file can be used as a starting point to create a correct PLIST file.
 
-1. Save the temporary file as `PLIST` in the <package> directory.
+1. Save the temporary file as `PLIST` in the `<package>` directory.
 
 2. Note that the file originally contains all the files created during the build process. Any unnecessary files that are not needed for the package to work should be removed from the `PLIST` file. 
 Examples of removable files are README files, man files, and files ending on `.a`, `.la`, `.mo`, `.pyc`.
