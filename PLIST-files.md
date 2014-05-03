@@ -10,7 +10,7 @@ When you build a package with `make arch-<ARCH>`, a file called `<package>.plist
 
 1. Save the temporary file as `PLIST` in the `<package>` directory.
 
-2. Note that the file originally contains all the files created during the build process. Any unnecessary files that are not needed for the package to work should be removed from the `PLIST` file. 
+2. Note that the file originally contains all the files created during the build process. Any files that are not needed for the package to work should be removed from the `PLIST` file. 
 Examples of removable files are README files, man files, and files ending on `.a`, `.la`, `.mo`, `.pyc`.
 
 3. All remaining files should be prepended with the correct file type, with a colon (`:`) as delimiter:
