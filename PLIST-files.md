@@ -25,7 +25,7 @@ You should prepend the file type as follows: `<file type>:<file>`. Example: `bin
 Shown below is the `python.plist.tmp` file, along with the resulting `PLIST` file. 
 
 Note that the complete `python.plist.tmp` file is truncated to fit as an example. 
-For clarity, `#not needed` is added to show which files were stripped, either because they are not needed for Python to work, or because they fall into the removable files category)
+For clarity, `#not needed` is added to show which files were stripped, either because they are not needed for Python to work, or because they fall into the removable files category.
 ```
 bin/2to3
 bin/idle
