@@ -1,12 +1,12 @@
 # What is a PLIST file used for?
 A PLIST file has one main purpose: minimize the size of a (cross) package.
 
-To achieve that result, during building the package, `spksrc/mk/spksrc.strip.mk` reads `PLIST`, and does two things:
-- Anything _not_ included in `PLIST` is not included in `$(INSTALL_DIR)`;
-- It [strips](https://sourceware.org/binutils/docs/binutils/strip.html#strip) unnecessary information from binary files (specifically from the file types `bin` and `lib`).
+To achieve that result, during building the package, the following happens:
+- Anything _not_ included in `PLIST` is not included in `$(STAGING_DIR)`;
+- `spksrc/mk/spksrc.strip.mk` [strips](https://sourceware.org/binutils/docs/binutils/strip.html#strip) unnecessary information from binary files (specifically from the file types `bin` and `lib`)
 
 # How do I prepare a PLIST file?
-When you build a package with `make arch-<ARCH>`, a file called `<package>.plist.tmp` is created in `$(WORK_DIR)`. This file can be used as a starting point to create a correct PLIST file.
+When you build a package with `make arch-<ARCH>`, `spksrc/mk/spksrc.install.mk` creates a file called `<package>.plist` in `$(WORK_DIR)`. This file can be used as a starting point to create a correct PLIST file.
 
 1. Save the temporary file as `PLIST` in the `<package>` directory.
 
