@@ -79,8 +79,6 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **88f6282 (88f628x)**
 * DS213air
 * DS213
-* DS413j
-* DS112j
 * DS112
 * DS112+
 * DS212j
@@ -96,6 +94,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RS411
 
 **88f6281 (88f628x)**
+* DS413j
+* DS112j
 * DS211j
 * DS411j
 * DS110j
