@@ -43,6 +43,7 @@ Sabnzbd | 8080
 Sickbeard | 8081  
 Lazylibrarian | 8082  
 Sickbeard Custom | 8083 
+Domoticz | 8084 
 Xdm | 8085  
 Nzbmegasearch | 8086  
 HTPC-Manager | 8087  
