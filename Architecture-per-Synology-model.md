@@ -23,7 +23,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * DS414j - synology_comcerto2k_ds414j
 
 **evansport**
-* DS114+ - synology_evansport_114+
+* DS415play - synology_evansport_415play
+* _DS114+ - synology_evansport_114+_
 * DS214play - synology_evansport_214play
 
 **armadaxp**
@@ -33,10 +34,12 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RS814 - synology_armadaxp_rs814
 
 **armada370**
+* EDS14 - synology_armada370_eds14
 * DS114 - synology_armada370_114
 * DS214se - synology_armada370_214e
+* DS414slim - synology_armada370_414slim
 * RS214 - synology_armada370_rs214
-* DS213j
+* DS213j - synology_armada370_213j
 
 **qoriq**
 * DS213+
