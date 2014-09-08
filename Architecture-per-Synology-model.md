@@ -147,16 +147,14 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS209+II
     * DS409+
     * DS509+
-    * RS409+
-    * RS409RP+
+    * RS409(RP)+
 
 
 **ppc854x**
 * **x08 Series**
     * DS408
     * DS508
-    * RS408
-    * RS408-RP
+    * RS408(-RP)
 
     
 **ppc824x**
