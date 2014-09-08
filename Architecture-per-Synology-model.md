@@ -153,7 +153,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 	* DS107
 	* DS207
 	* CS407e
-* **x06 Series*
+* **x06 Series**
 	* DS-106e
 	* DS-106
 	* DS-106x
