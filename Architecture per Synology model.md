@@ -96,29 +96,34 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RS810(RP)+
 
     
-**88f6281 (88f628x)**
+**88f6282 (88f628x)**
 * **x13 Series**
     * DS213air
     * DS213
     * DS413j
 * **x12 Series**
     * DS112+
-    * DS112j
     * DS112
-    * DS212j
     * DS212
     * DS212+
     * RS212
     * RS812
 * **x11 Series**
     * DS111
-    * DS211j
     * DS211
     * DS211+
     * DS411
-    * DS411j
     * DS411slim
     * RS411
+
+    
+**88f6281 (88f628x)**
+* **x12 Series**
+    * DS112j
+    * DS212j
+* **x11 Series**
+    * DS211j
+    * DS411j
 * **x10 Series**
     * DS110j
     * DS210j
