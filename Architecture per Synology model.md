@@ -178,3 +178,17 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 	* RS-406
 * **x01 Series**
 	* DS-101g+
+
+
+**88f5281**
+* **x07 Series**
+	* DS107+
+	* DS207+
+	* CS407
+	* RS407
+
+
+**powerpc**
+* **x01 Series**
+	* DS-101
+	* DS-101j
