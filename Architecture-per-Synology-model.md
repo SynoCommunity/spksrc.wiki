@@ -11,7 +11,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * **x15 Series**
     * DS1815+
     * DS1515+
-    * DS451+
+    * DS415+
 
 
 **kvmx64 (x64)**
