@@ -21,30 +21,31 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **comcerto2k**
 * **x14 Series**
-    * DS414j
+    * DS414j - synology_comcerto2k_ds414j
 
     
 **evansport**
 * **x15 Series**
-    * DS415play
+    * DS415play - synology_evansport_415play
 * **x14 Series**
-    * DS214play
+    * DS214play - synology_evansport_214play
 
     
 **armadaxp**
 * **x14 Series**
-    * DS214
-    * DS214+
-    * DS414
-    * RS814
+    * DS214 - synology_armadaxp_ds214
+    * DS214+ - synology_armadaxp_ds214+
+    * DS414 - synology_armadaxp_ds414
+    * RS814 - synology_armadaxp_rs814
 
     
 **armada370**
 * **x14 Series**
-    * DS114
-    * DS214se
-    * DS414slim
-    * RS214
+    * EDS14 - synology_armada370_eds14
+    * DS114 - synology_armada370_114
+    * DS214se - synology_armada370_214e
+    * DS414slim - synology_armada370_414slim
+    * RS214 - synology_armada370_rs214
 * **x13 Series**
     * DS213j 
 
@@ -56,8 +57,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **cedarview (x64)**
 * **x14 Series**
-    * RS2414(RP)+
-    * RS814(RP)+
+    * RS814(RP)+ - synology_cedarview_rs814+/synology_cedarview_rs814rp+
+    * RS2414(RP)+ - synology_cedarview_rs2414+/synology_cedarview_rs2414rp+
 * **x13 Series**
     * DS1513+
     * DS1813+
@@ -73,8 +74,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **bromolow (x64)**
 * **x14 Series**
-    * RS3614(RP)xs
-    * RS3614xs+
+    * RS3614(RP)xs - synology_bromolow_rs3614xs/synology_bromolow_rs3614rpxs
+    * RS3614xs+ - synology_bromolow_rs3614xs+
 * **x13 Series**
     * RS3413xs+
     * RS10613xs+
