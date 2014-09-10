@@ -8,6 +8,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **bromolowhost (x64)**
 
 **avoton (x64)**
+* **x15 Series
     * DS1815+
     * DS1515+
     * DS451+
