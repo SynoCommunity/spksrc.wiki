@@ -9,9 +9,9 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **avoton (x64)**
 * **x15 Series**
-    * DS1815+
-    * DS1515+
-    * DS415+
+    * DS1815+ - synology_avoton_1815+
+    * DS1515+ - synology_avoton_1515+
+    * DS415+ - synology_avoton_415+
 
 
 **kvmx64 (x64)**
