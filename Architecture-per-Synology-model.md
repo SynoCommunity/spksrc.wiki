@@ -42,6 +42,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
     
 **armada370**
+* **x15 Series**
+    * DS115j - synology_armada370_115j
 * **x14 Series**
     * EDS14 - synology_armada370_eds14
     * DS114 - synology_armada370_114
