@@ -8,6 +8,11 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **bromolowhost (x64)**
 
 
+**armada375**
+* **x15 Series**
+    * DS215j - synology_armada375_215j
+
+
 **avoton (x64)**
 * **x15 Series**
     * DS415+ - synology_avoton_415+
