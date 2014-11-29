@@ -49,6 +49,7 @@ Nzbmegasearch | 8086
 HTPC-Manager | 8087  
 Mylar | 8090  
 Deluge | 8112  
+Firefox Sync Server 1.1 | 8130
 Headphones | 8181
 Headphones Custom | 8182  
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
