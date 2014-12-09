@@ -89,6 +89,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **bromolow (x64)**
 * **x15 Series**
     * DS3615xs - synology_bromolow_3615xs
+    * RS10815xs+ - synology_bromolow?_rs10815xs+
 * **x14 Series**
     * RS3614(RP)xs - synology_bromolow_rs3614xs/synology_bromolow_rs3614rpxs
     * RS3614xs+ - synology_bromolow_rs3614xs+
