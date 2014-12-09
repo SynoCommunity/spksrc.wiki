@@ -5,7 +5,13 @@ _Not complete, please feel free to add._
 An overview of which exact CPU is used per model can be found on the [Synology Wiki](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have)
 
 
+**catalina**
+
+
 **bromolowhost (x64)**
+
+
+**kvmx64 (x64)**
 
 
 **alpine**
@@ -23,12 +29,6 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS415+ - synology_avoton_415+
     * DS1515+ - synology_avoton_1515+
     * DS1815+ - synology_avoton_1815+
-
-
-**kvmx64 (x64)**
-
-
-**catalina**
 
 
 **comcerto2k**
