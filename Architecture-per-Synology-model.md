@@ -8,6 +8,11 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **bromolowhost (x64)**
 
 
+**alpine**
+* **x15 Series**
+    * DS2015xs - synology_alpine_2015xs
+
+
 **armada375**
 * **x15 Series**
     * DS215j - synology_armada375_215j
@@ -82,6 +87,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **bromolow (x64)**
+* **x15 Series**
+    * DS3615xs - synology_bromolow_3615xs
 * **x14 Series**
     * RS3614(RP)xs - synology_bromolow_rs3614xs/synology_bromolow_rs3614rpxs
     * RS3614xs+ - synology_bromolow_rs3614xs+
