@@ -29,6 +29,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS415+ - synology_avoton_415+
     * DS1515+ - synology_avoton_1515+
     * DS1815+ - synology_avoton_1815+
+    * DS2415+ - synology_avoton_2415+
 
 
 **comcerto2k**
