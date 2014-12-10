@@ -57,8 +57,9 @@ Maraschino | 8260
 Gateone | 8271  
 Haproxy | 8280  
 Flexget | 8290  
+Salt Master | 8282  
 Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)  
 Transmission | tcp/9091, udp/9091 (bittorrent)  
 Nzbget-testing | 9876  
-Tvheadend | 9981 (http), 9982 (htsp)
-µMurmur | tcp/64738 (server), udp/64738 (voip)  
+Tvheadend | 9981 (http), 9982 (https)  
+µMurmur | tcp/64738 (server), udp/64738 (voip)
