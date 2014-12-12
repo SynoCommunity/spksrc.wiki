@@ -50,14 +50,15 @@ HTPC-Manager | 8087
 Mylar | 8090  
 Deluge | 8112  
 Firefox Sync Server 1.1 | 8130
+Firefox Sync Server 1.5 | 8132
 Headphones | 8181
 Headphones Custom | 8182  
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
 Maraschino | 8260  
 Gateone | 8271  
 Haproxy | 8280  
-Flexget | 8290  
-Salt Master | 8282  
+Salt Master | 8282 
+Flexget | 8290   
 Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)  
 Transmission | tcp/9091, udp/9091 (bittorrent)  
 Nzbget-testing | 9876  
