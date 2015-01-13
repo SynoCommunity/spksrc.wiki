@@ -21,6 +21,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **armada375**
 * **x15 Series**
+    * DS115 - synology_armada375_115
     * DS215j - synology_armada375_215j
 
 
