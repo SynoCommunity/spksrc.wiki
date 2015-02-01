@@ -61,6 +61,7 @@ Haproxy | 8280
 Salt Master | 8282
 Flexget | 8290
 Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)
+Sonarr (Nzbdrone) | 8989
 Transmission | tcp/9091, udp/9091 (bittorrent)
 Nzbget-testing | 9876
 Tvheadend | 9981 (http), 9982 (https)
