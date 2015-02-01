@@ -30,37 +30,38 @@ Tt-rss | 80 | /tt-rss
 ### Applications on other ports
 Application/Protocol | Port
 ---------------------|----- 
-Oscam | 83  
-Museek-plus |  2240,  2242 
+Oscam | 83
+DarkStat| 667
+Museek-plus |  2240,  2242
 squidguard |  tcp/3128 (http proxy), tcp/443 (https ?),  tcp/563 (snews proxy)
-Couchpotatoserver | 5050  
+Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
 Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
 BitlBee | 6667 (irc)
-Nzbget | 6789  
+Nzbget | 6789
 Rutorrent | 8050 (rtorrent)
-Sabnzbd | 8080  
-Sickbeard | 8081  
-Lazylibrarian | 8082  
-Sickbeard Custom | 8083 
-Domoticz | 8084 
-Xdm | 8085  
-Nzbmegasearch | 8086  
-HTPC-Manager | 8087  
-Mylar | 8090  
-Deluge | 8112  
+Sabnzbd | 8080
+Sickbeard | 8081
+Lazylibrarian | 8082
+Sickbeard Custom | 8083
+Domoticz | 8084
+Xdm | 8085
+Nzbmegasearch | 8086
+HTPC-Manager | 8087
+Mylar | 8090
+Deluge | 8112
 Firefox Sync Server 1.1 | 8130
 Firefox Sync Server 1.5 | 8132
 Headphones | 8181
-Headphones Custom | 8182  
+Headphones Custom | 8182
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
-Maraschino | 8260  
-Gateone | 8271  
-Haproxy | 8280  
-Salt Master | 8282 
-Flexget | 8290   
-Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)  
-Transmission | tcp/9091, udp/9091 (bittorrent)  
-Nzbget-testing | 9876  
-Tvheadend | 9981 (http), 9982 (https)  
+Maraschino | 8260
+Gateone | 8271
+Haproxy | 8280 
+Salt Master | 8282
+Flexget | 8290
+Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)
+Transmission | tcp/9091, udp/9091 (bittorrent)
+Nzbget-testing | 9876
+Tvheadend | 9981 (http), 9982 (https)
 µMurmur | tcp/64738 (server), udp/64738 (voip)
