@@ -1,9 +1,11 @@
-**IMPORTANT: Use at own risk!**
+## BitTorrent Sync 2
+There is an official package provided by BitTorrent: http://help.getsync.com/customer/portal/articles/1888507-synology
+
 
 ## Create sc-btsync group, for easy folder permissions
 
 **What you need:**
-* BitTorrent Sync Beta installed over SynoCommunity (https://synocommunity.com/)
+* **BitTorrent Sync Beta installed over SynoCommunity** (https://synocommunity.com/)
 * SSH must be activated (http://forum.synology.com/wiki/index.php/Enabling_the_Command_Line_Interface)
 * A SSH client (Putty: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 
@@ -31,7 +33,7 @@ We create a group, which member will be the BitTorrent Sync user. So you can eas
 ## Change rescan interval, to let your DS sleep again
 
 **What you need:**
-* BitTorrent Sync Beta installed over SynoCommunity (https://synocommunity.com/)
+* **BitTorrent Sync Beta installed over SynoCommunity** (https://synocommunity.com/)
 * SSH must be activated (http://forum.synology.com/wiki/index.php/Enabling_the_Command_Line_Interface)
 * A SCP client (WinSCP: http://winscp.net/eng/download.php)
 
@@ -63,7 +65,7 @@ We will change the rescan interval and other options so does BitTorrent Sync doe
 ## Deactivate update message on WebGui
 
 **What you need:**
-* BitTorrent Sync Beta installed over SynoCommunity (https://synocommunity.com/)
+* **BitTorrent Sync Beta installed over SynoCommunity** (https://synocommunity.com/)
 * SSH must be activated (http://forum.synology.com/wiki/index.php/Enabling_the_Command_Line_Interface)
 * A SCP client (WinSCP: http://winscp.net/eng/download.php)
 
