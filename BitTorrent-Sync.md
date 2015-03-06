@@ -1,5 +1,6 @@
 ## BitTorrent Sync 2
 There is an official package provided by BitTorrent: http://help.getsync.com/customer/portal/articles/1888507-synology
+Question about it in the BitTorrent forum: http://forum.bittorrent.com/
 
 
 ## Create sc-btsync group, for easy folder permissions
