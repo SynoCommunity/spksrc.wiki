@@ -48,6 +48,7 @@ Domoticz | 8084
 Xdm | 8085
 Nzbmegasearch | 8086
 HTPC-Manager | 8087
+OctoPrint | 8088
 Mylar | 8090
 Deluge | 8112
 Firefox Sync Server 1.1 | 8130
