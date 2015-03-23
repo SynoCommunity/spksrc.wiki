@@ -15,6 +15,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **northstartplus**
+
 (Seen here : http://download.synology.com/download/spk/AudioStation/5.4-2822/)
 
 
