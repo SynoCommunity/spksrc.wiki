@@ -55,6 +55,7 @@ Firefox Sync Server 1.1 | 8130
 Firefox Sync Server 1.5 | 8132
 Headphones | 8181
 Headphones Custom | 8182
+pyLoad | 8190
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
 Maraschino | 8260
 Gateone | 8271
