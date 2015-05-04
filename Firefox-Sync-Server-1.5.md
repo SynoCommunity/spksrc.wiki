@@ -30,10 +30,14 @@ The following explains how to configure Firefix for Android [How to connect Fire
 SSL is currently not directly supported from the package due to technical limitations. A reverse proxy, such as HAProxy (available as package from SynoCommunity) can be used to secure data transfer.
 
 ## Manual configuration and troubleshooting
-The configuration file can be found at `/usr/local/ffsync/var/ffsync.ini`. In the same location, a log file is stored, providing minimal logging (starting/stopping the package and errors)
-Your browser will store logs when errors occur during syncing. These are accessible via `about:sync-log`.
+The configuration file can be found at `/usr/local/ffsync/var/ffsync.ini`. In the same location, a log file is stored, providing minimal logging (starting/stopping the package and errors).
 
-When the server log shows the following error `The public_url setting doesn't match the application url.` This is usually caused when the value for `tokenServerURI` on the client does not match the value for `public_url` in the configuration file. You might need to restart your client after changing the configured values.
+Your browser will store error logs. These are accessible via `about:sync-log`.
+To enable success logs, go to “about:config” and set the following preference to true:
+
+* services.sync.log.appender.file.logOnSuccess
+
+When the server log shows the following error `The public_url setting doesn't match the application url.`, this is usually caused when the value for `tokenServerURI` on the client does not match the value for `public_url` in the configuration file. You might need to restart your client after changing the configured values.
 
 #### Sources:
 * https://docs.services.mozilla.com/howtos/run-sync-1.5.html
