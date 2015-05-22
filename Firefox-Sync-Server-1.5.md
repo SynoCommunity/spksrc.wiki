@@ -43,14 +43,13 @@ We start with the following assumptions:
 
 #### Firefox Sync changes
 Edit `/usr/local/ffsync/var/ffsync.ini`, and change `public_url` to `public_url = https://sync.example.com:8133/`
+Restart the Firefox Sync package. The service should now be available internally.
 
 #### Firefox client changes
 Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/token/1.0/sync/1.5`
 
 #### Router/Firewall changes
-If you have the internal firewall of your Synology enabled, allow port 8133. You should also allow port 8133 on yor router/firewall setup to provide access externally.
-
-After all this is done, restart the Firefox Sync package. The service should now be available.
+If you have the internal firewall of your Synology enabled, allow port 8133. You should also allow port 8133 on your router/firewall setup to provide access externally.
 
 ## Manual configuration and troubleshooting
 The configuration file can be found at `/usr/local/ffsync/var/ffsync.ini`. In the same location, a log file is stored, providing minimal logging (starting/stopping the package and errors).
