@@ -29,6 +29,29 @@ The following explains how to configure Firefix for Android [How to connect Fire
 ## SSL
 SSL is currently not directly supported from the package due to technical limitations. A reverse proxy, such as HAProxy (available as package from SynoCommunity) can be used to secure data transfer.
 
+### SSL configuration with HAProxy
+We start with the following assumptions: 
+- The Sync service is run on port 8132, as default. 
+- You want the service to be available internally and externally via the domain name `sync.example.com`.
+- You want the service to be available internally and externally over the same port. Because 443 is not available, in this example, port 8133 will be used.
+
+#### HAProxy changes
+- Add a new backend: name `ffsync`, server `sync localhost:8132 check`
+- Add a new frontend: name `sync`, default backend `ffsync` and copy the `binds` and `options` content from the https frontend. Change the port to `:8133`.
+(Note that this step is needed if you want to be able to access the sync service on the same port internally and externally with an otherwise default setup of HAProxy. Otherwise, you may use the `https` frontend, which runs on port 5443 internally.)
+- Add a new association: frontend `sync`, backend `ffsync`, condition `if { hdr_beg(HOST) -i sync. }`.
+
+#### Firefox Sync changes
+Edit `/usr/local/ffsync/var/ffsync.ini`, and change `public_url` to `public_url = https://sync.example.com:8133/`
+
+#### Firefox client changes
+Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/token/1.0/sync/1.5`
+
+#### Router/Firewall changes
+If you have the internal firewall of your Synology enabled, allow port 8133. You should also allow port 8133 on yor router/firewall setup to provide access externally.
+
+After all this is done, restart the Firefox Sync package. The service should now be available.
+
 ## Manual configuration and troubleshooting
 The configuration file can be found at `/usr/local/ffsync/var/ffsync.ini`. In the same location, a log file is stored, providing minimal logging (starting/stopping the package and errors).
 
@@ -37,7 +60,12 @@ To enable success logs, go to “about:config” and set the following preferenc
 
 * services.sync.log.appender.file.logOnSuccess
 
+### (Common) errors
 When the server log shows the following error `The public_url setting doesn't match the application url.`, this is usually caused when the value for `tokenServerURI` on the client does not match the value for `public_url` in the configuration file. You might need to restart your client after changing the configured values.
+
+If about:sync-log error logs show:
+`Failed to fetch the cluster URL: ({details:(new TokenServerClientServerError("Authentication failed."[..])`
+check that `services.sync.clusterURL` is set to `http://sync.example.com:8132/storage/1.5/1/`
 
 #### Sources:
 * https://docs.services.mozilla.com/howtos/run-sync-1.5.html
