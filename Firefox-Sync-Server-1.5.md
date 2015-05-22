@@ -42,8 +42,9 @@ We start with the following assumptions:
 - Add a new association: frontend `sync`, backend `ffsync`, condition `if { hdr_beg(HOST) -i sync. }`.
 
 #### Firefox Sync changes
-Edit `/usr/local/ffsync/var/ffsync.ini`, and change `public_url` to `public_url = https://sync.example.com:8133/`
+- Edit `/usr/local/ffsync/var/ffsync.ini`, and change `public_url` to `public_url = https://sync.example.com:8133/`
 Restart the Firefox Sync package. The service should now be available internally.
+- Set `force_wsgi_environ = true` instead of `false`.
 
 #### Firefox client changes
 Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/token/1.0/sync/1.5`
