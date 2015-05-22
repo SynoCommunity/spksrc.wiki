@@ -43,8 +43,9 @@ We start with the following assumptions:
 
 #### Firefox Sync changes
 - Edit `/usr/local/ffsync/var/ffsync.ini`, and change `public_url` to `public_url = https://sync.example.com:8133/`
-Restart the Firefox Sync package. The service should now be available internally.
 - Set `force_wsgi_environ = true` instead of `false`.
+- Restart the Firefox Sync package. 
+The service should now be available internally.
 
 #### Firefox client changes
 Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/token/1.0/sync/1.5`
