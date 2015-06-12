@@ -18,9 +18,15 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 (Seen here : http://download.synology.com/download/spk/AudioStation/5.4-2822/)
 
+**alpine4k**
+* **x15 Series**
+    * DS215+ - synology_alpine4k_ds215+
+
 
 **alpine**
 * **x15 Series**
+    * DS715 - synology_alpine_ds715
+    * DS1515 - synology_alpine_ds1515
     * DS2015xs - synology_alpine_2015xs
 
 
