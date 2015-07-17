@@ -32,13 +32,15 @@ Application/Protocol | Port
 ---------------------|----- 
 Oscam | 83
 DarkStat| 667
+Mosquitto | tcp/1883
 Museek-plus |  2240,  2242
-squidguard |  tcp/3128 (http proxy), tcp/443 (https ?),  tcp/563 (snews proxy)
+squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
 Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
 BitlBee | 6667 (irc)
 Nzbget | 6789
+Syncthing | tcp/7070 (http gui), udp/22000, udp/21025
 Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080
 Sickbeard | 8081
