@@ -51,6 +51,7 @@ Xdm | 8085
 Nzbmegasearch | 8086
 HTPC-Manager | 8087
 OctoPrint | 8088
+Sabnzbd-testing | 8089
 Mylar | 8090
 Deluge | 8112
 Home Assistant | 8123
