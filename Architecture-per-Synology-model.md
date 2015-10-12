@@ -19,6 +19,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RT1900ac - synology_northstarplus_?
 
 **alpine4k**
+* **x16 Series**
+    * DS416 - synology_alpine4k_ds416
 * **x15 Series**
     * DS215+ - synology_alpine4k_ds215+
 
@@ -66,6 +68,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
     
 **armada370**
+* **x16 Series**
+    * DS216se - synology_armada370_216se
 * **x15 Series**
     * DS115j - synology_armada370_115j
 * **x14 Series**
