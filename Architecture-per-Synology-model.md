@@ -14,9 +14,9 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **kvmx64 (x64)**
 
 
-**northstartplus**
-
-(Seen here : http://download.synology.com/download/spk/AudioStation/5.4-2822/)
+**northstarplus**
+* **RT Series**
+    * RT1900ac - synology_northstarplus_?
 
 **alpine4k**
 * **x15 Series**
