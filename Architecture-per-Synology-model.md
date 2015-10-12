@@ -18,9 +18,13 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * **RT Series**
     * RT1900ac - synology_northstarplus_?
 
+**monaco**
+* **x16 Series**
+    * DS216play - synology_monaco_216play
+
 **alpine4k**
 * **x16 Series**
-    * DS416 - synology_alpine4k_ds416
+    * DS416 - synology_alpine4k_416
 * **x15 Series**
     * DS215+ - synology_alpine4k_ds215+
 
@@ -39,6 +43,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **avoton (x64)**
+* **x16 Series**
+    * RS2416(RP)+ - synology_avoton_rs2416(rp)+
 * **x15 Series**
     * DS415+ - synology_avoton_415+
     * DS1515+ - synology_avoton_1515+
@@ -105,6 +111,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **bromolow (x64)**
+* **x16 Series**
+    * RS18016xs+ - synology_bromolow_rs18016xs+
 * **x15 Series**
     * DS3615xs - synology_bromolow_3615xs
     * RS10815xs+ - synology_bromolow?_rs10815xs+
