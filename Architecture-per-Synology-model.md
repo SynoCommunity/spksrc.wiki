@@ -5,19 +5,19 @@ _Not complete, please feel free to add._
 An overview of which exact CPU is used per model can be found on the [Synology Wiki](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have)
 
 
-** braswell **
+**braswell**
 
 
-** broadwell **
+**broadwell**
 
 
-** dockerx64 **
+**dockerx64**
 
 
-** grantley **
+**grantley**
 
 
-** hi3535 **
+**hi3535**
 
 
 **catalina**
