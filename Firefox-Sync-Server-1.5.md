@@ -20,6 +20,8 @@ For testing purposes, entering that URL in a browser should show the following t
 
  `services.sync.tokenServerURI: http://sync.example.com/token/1.0/sync/1.5`
 
+ * For Firefox 42 and later the preference is called `identity.sync.tokenserver.uri`. The old preference name is still supported, but will be reset when the user signs out from Sync.
+
 2. Open the menu in Firefox, and click `Sign in to Sync`. Follow the instructions to create a Firefox account, and select which items you want to sync.
 Additional clients can be configured by first changing `services.sync.tokenServerURI` to the same value, and signing in with the credentials of the existing account.
 
