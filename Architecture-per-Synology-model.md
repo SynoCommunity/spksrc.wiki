@@ -32,8 +32,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **kvmx64 (x64)**
 
 
-** hi3535 **
-* **NVR Series **
+** hi3535**
+* **NVR Series**
     * NVR216 - synology_hi3535_nvr216
 
 **northstarplus**
