@@ -32,13 +32,19 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **kvmx64 (x64)**
 
 
+** hi3535 **
+* **NVR Series **
+    * NVR216 - synology_hi3535_nvr216
+
 **northstarplus**
 * **RT Series**
-    * RT1900ac - synology_northstarplus_?
+    * RT1900ac - synology_northstarplus_rt1900ac
+
 
 **monaco**
 * **x16 Series**
     * DS216play - synology_monaco_216play
+
 
 **alpine4k**
 * **x16 Series**
