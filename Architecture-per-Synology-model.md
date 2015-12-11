@@ -5,12 +5,6 @@ _Not complete, please feel free to add._
 An overview of which exact CPU is used per model can be found on the [Synology Wiki](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have)
 
 
-**armada38x**
-
-
-**braswell**
-
-
 **broadwell**
 
 
@@ -18,9 +12,6 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **grantley**
-
-
-**hi3535**
 
 
 **catalina**
@@ -40,6 +31,11 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **hi3535**
 * **NVR Series**
     * NVR216 - synology_hi3535_nvr216
+
+
+**braswell**
+* **x16 Series**
+    * DS716+ - synology_braswell_ds716+
 
 
 **northstarplus**
