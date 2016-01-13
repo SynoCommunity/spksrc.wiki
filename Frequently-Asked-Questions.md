@@ -17,7 +17,22 @@ Visit https://synocommunity.com for details about the repository and the availab
 
 If an architecture is not listed, that is probably on purpose. Some packages cannot be compiled for certain architectures. PPC-based architectures (ppc* and qoriq) are known for this.
 
+A second reason is new models. See [I have a new nas model. What has to be done to provide packages for it?](https://github.com/SynoCommunity/spksrc/wiki/Frequently-Asked-Questions#i-have-a-new-nas-model-what-has-to-be-done-to-provide-packages-for-it)
+
 Search open and closed issues on [the bugtracker](https://github.com/SynoCommunity/spksrc/issues) to verify the question has not been asked before. If not, open an issue. Follow the instructions in [CONTRIBUTING](https://github.com/SynoCommunity/spksrc/blob/master/CONTRIBUTING.md).
+
+### I have a new NAS model. What has to be done to provide packages for it?
+
+A number of things need to happen before we can provide packages for a new model or a new architecture:
+* A toolchain and kernel source must be available for that model
+
+Synology does not provide any public information on release dates of toolchains, kernel sources and other associated files. They generally state that it can take up to several months before those are made available.
+
+Synology publishes the files on Sourceforge: http://sourceforge.net/projects/dsgpl/files. Use [Architecture per Synology model](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model) to look up the relation between a model and an architecture.
+* The toolchain and kernel source has to be included in spksrc
+
+At this point, anyone can build packages for that model.
+* The packages have to be built and published on the repository
 
 ### Which DSM versions do you support?
 
@@ -32,7 +47,7 @@ Search open and closed issues on [the bugtracker](https://github.com/SynoCommuni
 
 ### I tried to install a package, and I get `Failed to install {package}`. What do I do?
 
-Set the trust level in the Package Center settings to `Synology Inc. and trusted publishers`. See [How do I add the SynoCommunity repository to my NAS](https://github.com/SynoCommunity/spksrc/wiki/_new#how-do-i-add-the-synocommunity-repository-to-my-nas).
+Set the trust level in the Package Center settings to `Synology Inc. and trusted publishers`. See [How do I add the SynoCommunity repository to my NAS](https://github.com/SynoCommunity/spksrc/wiki/Frequently-Asked-Questions#how-do-i-add-the-synocommunity-repository-to-my-nas).
 
 ### A package does not start. What do I do?
 
