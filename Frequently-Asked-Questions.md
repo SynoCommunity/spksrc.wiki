@@ -1,6 +1,6 @@
 ### How do I add the SynoCommunity repository to my NAS?
 
-Follow the instructions on https://syncommunity.com
+Follow the instructions on https://synocommunity.com.
 
 ### I'm seeing a `400 Bad Request, The browser (or proxy) sent a request that this server could not understand`
 
@@ -17,27 +17,28 @@ Visit https://synocommunity.com for details about the repository and the availab
 
 If an architecture is not listed, that is probably on purpose. Some packages cannot be compiled for certain architectures. PPC-based architectures (ppc* and qoriq) are known for this.
 
-A second reason is new models. See [I have a new nas model. What has to be done to provide packages for it?](https://github.com/SynoCommunity/spksrc/wiki/Frequently-Asked-Questions#i-have-a-new-nas-model-what-has-to-be-done-to-provide-packages-for-it)
+A second reason is new models. See [I have a new nas model. What has to be done to provide packages for it?](https://github.com/SynoCommunity/spksrc/wiki/Frequently-Asked-Questions#i-have-a-new-nas-model-what-has-to-be-done-to-provide-packages-for-it).
 
 Search open and closed issues on [the bugtracker](https://github.com/SynoCommunity/spksrc/issues) to verify the question has not been asked before. If not, open an issue. Follow the instructions in [CONTRIBUTING](https://github.com/SynoCommunity/spksrc/blob/master/CONTRIBUTING.md).
 
 ### I have a new NAS model. What has to be done to provide packages for it?
 
 A number of things need to happen before we can provide packages for a new model or a new architecture:
-* A toolchain and kernel source must be available for that model
+* A toolchain and kernel source must be available for that model;
 
 Synology does not provide any public information on release dates of toolchains, kernel sources and other associated files. They generally state that it can take up to several months before those are made available.
 
 Synology publishes the files on Sourceforge: http://sourceforge.net/projects/dsgpl/files. Use [Architecture per Synology model](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model) to look up the relation between a model and an architecture.
-* The toolchain and kernel source has to be included in spksrc
+* The toolchain and kernel source has to be included in spksrc;
 
 At this point, anyone can build packages for that model.
-* The packages have to be built and published on the repository
+* The packages have to be built and published on the repository.
 
 ### Which DSM versions do you support?
 
-* We publish packages for the latest major DSM version (currently DSM 5) by default;
-* Upon request, and based on best effort, we publish packages for the previous DSM major version (currently DSM 4.3).
+* spksrc can build packages for DSM3.1 and newer. However, due to the age of the toolchains, not all software can be compiled anymore.
+* We publish packages for the latest major DSM version (currently DSM 5) on the SynoCommunity package repository by default;
+* Upon request, and based on best effort, we can publish packages for the previous DSM major version (currently DSM 4.3) on the SynoCommunity repository.
 * For DSM4.2 and older, we might not be able to provide packages. You can try to build the packages yourself.
 
 ### A package should be available for my model and DSM version, but I can't find it in Package Center. What do I do?
