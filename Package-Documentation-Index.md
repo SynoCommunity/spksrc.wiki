@@ -1,0 +1,5 @@
+* [Comskip](https://github.com/SynoCommunity/spksrc/wiki/Comskip)
+* [Debian Chroot](https://github.com/SynoCommunity/spksrc/wiki/Debian-Chroot)
+* [HAProxy](https://github.com/SynoCommunity/spksrc/blob/master/spk/haproxy/src/app/help/enu/index.html)
+* [Firefox Sync Server 1.5](https://github.com/SynoCommunity/spksrc/wiki/Firefox-Sync-Server-1.5)
+* [Subliminal](https://github.com/SynoCommunity/spksrc/blob/master/spk/subliminal/src/app/help/enu/index.html)
