@@ -1,4 +1,6 @@
-# As an example, let's start with building the Transmission package from start to finish:
+# Example
+
+Let's start with building the Transmission package from start to finish:
 
     git clone https://github.com/SynoCommunity/spksrc.git
     cd spksrc/
@@ -6,7 +8,7 @@
     cd spk/transmission
     make arch-88f6281
 
-# What have I done?
+## What have I done?
 
 * You cloned the repository
 * Created a settings file with ``make setup``
@@ -18,7 +20,7 @@
 
 At the end of the process, the SPK will be available in ``spksrc/packages/``
 
-# What is spksrc doing?
+## What is spksrc doing?
 
 * First spksrc will read ``spksrc/spk/transmission/Makefile``
 * Download the adequate toolchain for the chosen architecture
@@ -40,8 +42,8 @@ At the end of the process, the SPK will be available in ``spksrc/packages/``
   * Wizards (optional)
   * Help files (optional)
 
-Contribute
-----------
+# Contribute
+
 Creating an SPK usually starts with cross-compiling the underlying package(s). To do so, you can copy an existing Makefile from another package. For example:
 
 * Copy a standard cross package like ``spksrc/cross/transmission/Makefile``
