@@ -21,6 +21,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **kvmx64 (x64)**
+* **Virtual DSM**
+    * Virtual DSM - synology_kvmx64_virtualdsm
 
 
 **armada38x**
