@@ -10,7 +10,7 @@ Variable name|Explanation|Example
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
 `UNSUPPORTED_ARCHS`|exclude those arches from being build|`UNSUPPORTED_ARCHS=cedarview`
 `REQUIRED_DSM`|define a required DSM version|`REQUIRED_DSM = 5.2`
-``
+
 
 ## Available Variables in spk/ Makefiles
 Variable name|Explanation|Example
