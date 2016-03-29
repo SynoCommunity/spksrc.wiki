@@ -25,7 +25,7 @@ Variable name|Explanation|Example
 `BETA`|Setting BETA to 1 sets the icon in the DSM Package Manager to reflect a “Beta” text overlayed on top of the SPK pkg name.This serves to let the user know that there infact maybe issues with the SPK file itself|`BETA = 1`
 `BUILD_DEPENDS`|During the compiling of the SPK package, the SPK requires these cross compiled applications to be compiled to support the SPK creation process. It addtion, when installing the the SPK on the Synology platform, these dependencies will be required to be installed for the SPK package to function|`BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel'
 `DEPENDS`|The SPK package application requires these supporting applications to operate on the Synology.|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
-`WHEELS`|For full description of use. https://github.com/SynoCommunity/spksrc/wiki/Using-wheels-to-distribute-Python-solutions|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
+`WHEELS`|[https://github.com/SynoCommunity/spksrc/wiki/Using-wheels-to-distribute-Python-solutions](Usage)|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
 `SPK_DEPENDS`|The SPK requires this to function once installed|`SPK_DEPENDS = "python>=2.7.6-8"`
 `REQUIRED_DSM`|This is the minimum DSM operating version for the SPK to be installed|`REQUIRED_DSM = 5.0`
 `UNSUPPORTED_ARCHS`|exclude those arches from being build|`UNSUPPORTED_ARCHS=cedarview`
@@ -42,7 +42,7 @@ Variable name|Explanation|Example
 `WIZARDS_DIR`|various setup parameters needed at time of installation of the PKG|`WIZARDS_DIR = src/wizard/`
 `INSTALLER_SCRIPT`|Required to install the SPK|`INSTALLER_SCRIPT = src/installer.sh`
 `SSS_SCRIPT`|Start-Stop-Status script for the SPK|`SSS_SCRIPT = src/dsm-control.sh`
-`FWPORTS`|Firewall ports to be opened when the SPK is installed. https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports|`FWPORTS = src/${SPK_NAME}.sc`
+`FWPORTS`|Firewall ports to be opened when the SPK is installed.[https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports](SynoCommunity Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `INSTALL_PREFIX`| |`INSTALL_PREFIX = /usr/local/$(SPK_NAME)`
 `POST_STRIP_TARGET`| |`POST_STRIP_TARGET = deluge_extra_install`
 `include`| |`include ../../mk/spksrc.spk.mk`
