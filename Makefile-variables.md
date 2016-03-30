@@ -9,7 +9,7 @@ Variable name|Explanation|Example
 `DEPENDS`|package depends on those tools|`DEPENDS = cross/openssl`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
 `UNSUPPORTED_ARCHS`|exclude those arches from being build|`UNSUPPORTED_ARCHS=cedarview`
-`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.0`|`REQUIRED_DSM = 5.2`
+`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.2`
 
 
 ## Available Variables in spk/ Makefiles
