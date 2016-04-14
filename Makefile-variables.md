@@ -12,6 +12,7 @@ Variable name|Explanation|Example
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.2`
 `PKG_DIST_FILE`|Provide a custom Name for the downloaded source file|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS)`
 
+
 ## Available Variables in spk/ Makefiles
 Variable name|Explanation|Example
 -----------------------|-----------|----
