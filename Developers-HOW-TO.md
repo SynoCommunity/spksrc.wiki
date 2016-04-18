@@ -4,7 +4,7 @@
 * [PLIST files](https://github.com/SynoCommunity/spksrc/wiki/PLIST-files)
 * [spksrc example](https://github.com/SynoCommunity/spksrc/wiki/spksrc-example)
 * [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports)
-* [Synoogy Used Ports](https://github.com/SynoCommunity/spksrc/wiki/Synology-Used-Ports)
+* [Synology Used Ports](https://github.com/SynoCommunity/spksrc/wiki/Synology-Used-Ports)
 * [UI Develop](https://github.com/SynoCommunity/spksrc/wiki/UI-Develop)
 * [Using Wheels to distribute Python projects](https://github.com/SynoCommunity/spksrc/wiki/Using-wheels-to-distribute-Python-projects)
 
