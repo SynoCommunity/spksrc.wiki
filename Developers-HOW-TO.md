@@ -1,5 +1,6 @@
 # Helpful links for developing with spksrc:
 * [Compile and build rules](https://github.com/SynoCommunity/spksrc/wiki/Compile-and-build-rules)
+* [Makefile variables](https://github.com/SynoCommunity/spksrc/wiki/Makefile-variables)
 * [PLIST files](https://github.com/SynoCommunity/spksrc/wiki/PLIST-files)
 * [spksrc example](https://github.com/SynoCommunity/spksrc/wiki/spksrc-example)
 * [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports)
