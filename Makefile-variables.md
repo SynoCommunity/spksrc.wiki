@@ -18,9 +18,9 @@ Variable name|Explanation|Example
 -----------------------|-----------|----
 `SPK_NAME`|Package name|`SPK_NAME = deluge`
 `SPK_VERS`|Software version|`SPK_VERS = 1.3.12`
-`SPK_REV`|Package Revision number|`SPK_REV = 5`
+`SPK_REV`|Package Revision number. Starts at `1`, goes up 1 for every subsequent release|`SPK_REV = 5`
 `SPK_ICON`|Icon to be used in DSM|`SPK_ICON = src/deluge.png`
-`DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`.|`DSM_UI_DIR = app`
+`DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`|`DSM_UI_DIR = app`
 `BETA`|Marks a package as beta|`BETA=1`
 `ARCH`|Sets the arch to the specified value. Omitting a value sets `noarch`|`ARCH = `
 `BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.|`BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel`
@@ -30,12 +30,12 @@ Variable name|Explanation|Example
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.0`
 `FIRMWARE`|The minimum DSM version|`FIRMWARE = 4.3-3776`
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
-`MAINTAINER`|The maintainer or original creator of the package|`MAINTAINER = Diaoul`
+`MAINTAINER`|The creator of the package or current maintainer|`MAINTAINER = Diaoul`
 `DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported|`DESCRIPTION = "Description of app"`, `DESCRIPTION_FRE = "Description of app in French"`
 `ADMIN_PORT`|Port for web based management interface of package|`ADMIN_PORT = 9091`
 `RELOAD_UI`| |`RELOAD_UI = yes`
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
-`CHANGELOG`| |`CHANGELOG = "Enable sc-download group"`
+`CHANGELOG`|For every SPK_REV, a changelog is added|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br>2. Second entry"`
 `HOMEPAGE`|Software homepage|`HOMEPAGE = http://www.transmissionbt.com`
 `LICENSE`|Software license|`LICENSE  = GPLv2/GPLv3`
 `WIZARDS_DIR`|Location of the wizard files|`WIZARDS_DIR = src/wizard`
