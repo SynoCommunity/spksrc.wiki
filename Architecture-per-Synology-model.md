@@ -27,6 +27,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **armada38x**
 * **x16 Series**
+    * DS216j - synology_armada38x_ds216j 
     * DS216 - synology_armada38x_ds216
     * DS416j - synology_armada38x_ds416j
 
@@ -40,6 +41,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * **x16 Series**
     * DS216+ - synology_braswell_ds216+
     * DS716+ - synology_braswell_ds716+
+    * DS916+ - synology_braswell_ds916+
 
 
 **northstarplus**
@@ -104,7 +106,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
     
 **armada370**
-* **x16 Series**
+* **x16 Series**16
     * DS216se - synology_armada370_216se
 * **x15 Series**
     * DS115j - synology_armada370_115j
