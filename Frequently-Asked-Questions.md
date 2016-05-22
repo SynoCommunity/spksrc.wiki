@@ -36,7 +36,7 @@ At this point, anyone can build packages for that model.
 
 ### Which DSM versions do you support?
 
-* spksrc can build packages for DSM3.1 and newer. However, due to the age of the toolchains, not all software can be compiled anymore.
+* spksrc can build packages for DSM4.0 and newer. However, due to the age of the toolchains, not all software can be compiled anymore.
 * We publish packages for the latest major DSM version (currently DSM 5) on the SynoCommunity package repository by default;
 * Upon request, and based on best effort, we can publish packages for the previous DSM major version (currently DSM 4.3) on the SynoCommunity repository.
 * For DSM4.2 and older, we might not be able to provide packages. You can try to build the packages yourself.
