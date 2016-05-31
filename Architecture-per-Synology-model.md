@@ -126,29 +126,29 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RS214 - synology_armada370_rs214
     * DS414slim - synology_armada370_414slim
 * **x13 Series**
-    * DS213j 
+    * DS213j - synology_armada370_213j
 
     
 **qoriq**
 * **x13 Series**
-    * DS213+
-    * DS413
+    * DS213+ - synology_qoriq_213+
+    * DS413 - synology_qoriq_413
 
 **cedarview (x64)**
 * **x14 Series**
     * RS814(RP)+ - synology_cedarview_rs814+/synology_cedarview_rs814rp+
     * RS2414(RP)+ - synology_cedarview_rs2414+/synology_cedarview_rs2414rp+
 * **x13 Series**
-    * DS713+
-    * DS1513+
-    * DS1813+
-    * DS2413+
+    * DS713+ - synology_cedarview_713+
+    * DS1513+ - synology_cedarview_1513+
+    * DS1813+ - synology_cedarview_1813+
+    * DS2413+ - synology_cedarview_2413+
 * **x12 Series**
-    * DS412+
-    * RS812(RP)+
-    * DS1512+
-    * DS1812+
-    * RS2212(RP)+
+    * DS412+ - synology_cedarview_412+
+    * RS812(RP)+ - synology_cedarview_rs812+/synology_cedarview_rs812rp+
+    * DS1512+ - synology_cedarview_1512+
+    * DS1812+ - synology_cedarview_1812+
+    * RS2212(RP)+ - synology_cedarview_rs2212+/synology_cedarview_rs2212rp+
 
 
 **bromolow (x64)**
@@ -161,69 +161,69 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RS3614(RP)xs - synology_bromolow_rs3614xs/synology_bromolow_rs3614rpxs
     * RS3614xs+ - synology_bromolow_rs3614xs+
 * **x13 Series**
-    * RS10613xs+
-    * RS3413xs+
+    * RS10613xs+ - synology_bromolow_rs10613xs
+    * RS3413xs+ - synology_bromolow_rs3413xs
 * **x12 Series**
-    * RS3412(RP)xs
-    * DS3612xs 
+    * RS3412(RP)xs - synology_bromolow_3412xs/synology_bromolow_3412rpxs
+    * DS3612xs - synology_bromolow_3612xs
 * **x11 Series**
-    * RS3411(RP)xs
-    * DS3611xs
+    * RS3411(RP)xs - synology_bromolow_3611xs
+    * DS3611xs - synology_bromolow_3611xs
 
 
 **x86 (x64)**
 * **x12 Series**
-    * DS712+
+    * DS712+ - synology_x86_712+
 * **x11 Series**
-    * DS411+
-    * DS411+ II
-    * DS1511+
-    * RS2211(RP)+
-    * DS2411+
+    * DS411+ - synology_x86_411+
+    * DS411+ II - synology_x86_411+II
+    * DS1511+ - synology_x86_1511+
+    * RS2211(RP)+ - synology_x86_2211+
+    * DS2411+ - synology_x86_2411+
 * **x10 Series**
-    * DS710+ 
-    * RS810(RP)+
-    * DS1010+
+    * DS710+ - synology_x86_710+
+    * RS810(RP)+ - synology_x86_rs810+/synology_x86_rs810rp+
+    * DS1010+ - synology_x86_1010+
 
     
 **88f6282 (88f628x)**
 * **x13 Series**
-    * DS213air
-    * DS213
-    * DS413j
+    * DS213air - synology_88f6282_213air
+    * DS213 - synology_88f6282_213
+    * DS413j - synology_88f6282_413j
 * **x12 Series**
-    * DS112+
-    * DS112
-    * DS212
-    * DS212+
-    * RS212
-    * RS812
+    * DS112+ - synology_88f6282_112+
+    * DS112 - synology_88f6282_112
+    * DS212 - synology_88f6282_212
+    * DS212+ - synology_88f6282_212+
+    * RS212 - synology_88f6282_rs212
+    * RS812 - synology_88f6282_rs812
 * **x11 Series**
-    * DS111
-    * DS211
-    * DS211+
-    * DS411
-    * DS411slim
-    * RS411
+    * DS111 - synology_88f6282_111
+    * DS211 - synology_88f6282_211
+    * DS211+ - synology_88f6282_211+
+    * DS411 - synology_88f6282_411
+    * DS411slim - synology_88f6282_411slim
+    * RS411 - synology_88f6282_rs411
 
     
 **88f6281 (88f628x)**
 * **x12 Series**
-    * DS112j
-    * DS212j
+    * DS112j - synology_88f6281_112j
+    * DS212j - synology_88f6281_212j
 * **x11 Series**
-    * DS211j
-    * DS411j
+    * DS211j - synology_88f6281_211j
+    * DS411j - synology_88f6281_411j
 * **x10 Series**
-    * DS110j
-    * DS210j
-    * DS410j
+    * DS110j - synology_88f6281_110j
+    * DS210j - synology_88f6281_210j
+    * DS410j - synology_88f6281_410j
 * **x09 Series**
-    * DS109
-    * DS209
-    * DS409
-    * DS409Slim
-    * RS409
+    * DS109 - synology_88f6281_109
+    * DS209 - synology_88f6281_209
+    * DS409 - synology_88f6281_409
+    * DS409Slim - synology_88f6281_409slim
+    * RS409 - synology_88f6281_rs409
 
 
 **ppc853x**
