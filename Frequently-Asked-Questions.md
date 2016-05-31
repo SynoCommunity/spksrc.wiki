@@ -4,7 +4,7 @@ Follow the instructions on https://synocommunity.com.
 
 ### I'm seeing a `400 Bad Request, The browser (or proxy) sent a request that this server could not understand`
 
-https://packages.synocommunity.com is the repository URL, and is meant for your NAS only.
+http://packages.synocommunity.com is the repository URL, and is meant for your NAS only.
 
 Visit https://synocommunity.com for details about the repository and the available packages.
 
