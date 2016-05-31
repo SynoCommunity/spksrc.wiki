@@ -34,7 +34,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * NVR216 - synology_hi3535_nvr216
 
 
-**braswell**
+**braswell (x86_64)**
 * **x16 Series**
     * DS216+ - synology_braswell_ds216+
     * DS216+II - synology_braswell_216+II
@@ -53,7 +53,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS216play - synology_monaco_216play
 
 
-**alpine4k**
+**alpine4k (armv7)**
 * **x16 Series**
     * DS416 - synology_alpine4k_416
 * **x15 Series**
@@ -73,7 +73,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS215j - synology_armada375_215j
 
 
-**avoton (x64)**
+**avoton (x86_64)**
 * **x16 Series**
     * RS2416(RP)+ - synology_avoton_rs2416(rp)+
 * **x15 Series**
@@ -89,7 +89,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS414j - synology_comcerto2k_ds414j
 
 
-**evansport**
+**evansport (i686)**
 * **x15 Series**
     * DS415play - synology_evansport_415play
 * **x14 Series**
@@ -119,12 +119,12 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS213j - synology_armada370_213j
 
     
-**qoriq**
+**qoriq (ppc)**
 * **x13 Series**
     * DS213+ - synology_qoriq_213+
     * DS413 - synology_qoriq_413
 
-**cedarview (x64)**
+**cedarview (x86_64)**
 * **x14 Series**
     * RS814(RP)+ - synology_cedarview_rs814+/synology_cedarview_rs814rp+
     * RS2414(RP)+ - synology_cedarview_rs2414+/synology_cedarview_rs2414rp+
@@ -141,7 +141,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RS2212(RP)+ - synology_cedarview_rs2212+/synology_cedarview_rs2212rp+
 
 
-**bromolow (x64)**
+**bromolow (x86_64)**
 * **x16 Series**
     * RS18016xs+ - synology_bromolow_rs18016xs+
 * **x15 Series**
@@ -161,7 +161,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS3611xs - synology_bromolow_3611xs
 
 
-**x86 (x64)**
+**x86 (x86_64)**
 * **x12 Series**
     * DS712+ - synology_x86_712+
 * **x11 Series**
@@ -176,7 +176,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS1010+ - synology_x86_1010+
 
     
-**88f6282 (88f628x)**
+**88f6282 (armv5)**
 * **x13 Series**
     * DS213air - synology_88f6282_213air
     * DS213 - synology_88f6282_213
@@ -197,7 +197,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RS411 - synology_88f6282_rs411
 
     
-**88f6281 (88f628x)**
+**88f6281 (armv5)**
 * **x12 Series**
     * DS112j - synology_88f6281_112j
     * DS212j - synology_88f6281_212j
