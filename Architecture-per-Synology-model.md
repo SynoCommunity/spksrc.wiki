@@ -5,6 +5,14 @@ _Not complete, please feel free to add._
 An overview of which exact CPU is used per model can be found on the [Synology Wiki](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have)
 
 
+**Unidentified models**
+* DS216+II
+* DS716+II
+* DS416play
+* FS3017
+* RT2600ac
+
+
 **broadwell**
 
 
