@@ -11,18 +11,9 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RT2600ac
 
 
-**broadwell**
-
-
 **dockerx64**
 * ** Docker DSM**
      * Docker DSM - synology_dockerx64_dockerdsm
-
-
-**grantley**
-
-
-**catalina**
 
 
 **bromolowhost (x64)**
