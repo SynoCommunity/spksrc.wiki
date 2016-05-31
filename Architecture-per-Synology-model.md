@@ -11,12 +11,12 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RT2600ac
 
 
-**dockerx64**
+**dockerx64 (x86_64)**
 * **Docker DSM**
      * Docker DSM - synology_dockerx64_dockerdsm
 
 
-**kvmx64 (x64)**
+**kvmx64 (x86_64)**
 * **Virtual DSM**
     * Virtual DSM - synology_kvmx64_virtualdsm
 
