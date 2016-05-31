@@ -46,9 +46,9 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **braswell**
 * **x16 Series**
     * DS216+ - synology_braswell_ds216+
-    * DS216+II - synology_braswell_ds216+II
+    * DS216+II - synology_braswell_216+II
     * DS716+ - synology_braswell_ds716+
-    * DS716+II - synology_braswell_ds716+II
+    * DS716+II - synology_braswell_716+II
     * DS916+ - synology_braswell_ds916+
 
 
