@@ -6,7 +6,6 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **Models not yet identified**
-* DS416play
 * FS3017
 * RT2600ac
 
@@ -41,6 +40,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS216+II - synology_braswell_216+II
     * DS716+ - synology_braswell_ds716+
     * DS716+II - synology_braswell_716+II
+    * DS416play - synology_braswell_416play
     * DS916+ - synology_braswell_916+
 
 
