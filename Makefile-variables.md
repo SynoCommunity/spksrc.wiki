@@ -13,6 +13,18 @@ Variable name|Explanation|Example
 `PKG_DIST_FILE`|Provide a custom Name for the downloaded source file|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS)`
 
 
+## Available Variables in native/ Makefiles
+Variable name|Explanation|Example
+-----------------------|-----------|----
+`%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=myConfigure`
+`GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
+`CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
+`NATIVE_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`NATIVE_LD_FLAGS=-L/some/path`
+`DEPENDS`|package depends on those tools|`DEPENDS = cross/openssl`
+`BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
+`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS)`
+
+
 ## Available Variables in spk/ Makefiles
 Variable name|Explanation|Example
 -----------------------|-----------|----
