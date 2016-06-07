@@ -2,6 +2,19 @@
 
 Follow the instructions on https://synocommunity.com.
 
+### I'm getting `Invalid location` when trying to add the repository?
+
+Try again at a later time. If the issue persists, here are some troubleshooting suggestions:
+- Are you connected via a VPN? Use a direct/local connection instead.
+- Is your NAS able to succesfully resolve `packages.synocommunity.com` to an IP address? 
+    - Log in to your NAS via SSH;
+    - Run `nslookup packages.synocommunity.com`. You should get an IP address back (e.g. `104.31.95.179`)
+- What is the DNS server configured on your NAS? A possible workaround is to set set one or two public DNS servers in your Synology:
+    - Open `Control Panel`>`Network`;
+    - On the `General` tab, activate the checkbox called `Manually configure DNS server`;
+    - Add in one or two of the DNS servers you want to use. (Google: `8.8.8.8`/`8.8.4.4`, OpenDNS: `208.67.222.222`/`208.67.220.220`);
+    - Click `Apply`.
+
 ### I'm seeing a `400 Bad Request, The browser (or proxy) sent a request that this server could not understand`
 
 http://packages.synocommunity.com is the repository URL, and is meant for your NAS only.
