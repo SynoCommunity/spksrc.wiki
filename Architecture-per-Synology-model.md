@@ -11,7 +11,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **broadwell (x86_64)**
-* **x17 Series
+* **x17 Series**
     * RS3617xs+ - synology_broadwell_rs3617xs+
 
 
