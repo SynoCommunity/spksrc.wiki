@@ -26,12 +26,15 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **armada38x**
+* **x17 Series**
+    * RS217 - synology_armada38x_rs217
 * **x16 Series**
     * DS116 - synology_armada38x_ds116
     * DS216j - synology_armada38x_ds216j 
     * DS216 - synology_armada38x_ds216
     * DS416j - synology_armada38x_ds416j
     * DS416slim - synology_armada38x_ds416slim
+    * RS816 - synology_armada38x_rs816
 
 
 **hi3535**
