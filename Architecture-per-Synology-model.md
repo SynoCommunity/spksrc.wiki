@@ -10,9 +10,14 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * RT2600ac
 
 
+**broadwell (x86_64)**
+* **x17 Series
+    * RS3617xs+ - synology_broadwell_rs3617xs+
+
+
 **dockerx64 (x86_64)**
 * **Docker DSM**
-     * Docker DSM - synology_dockerx64_dockerdsm
+    * Docker DSM - synology_dockerx64_dockerdsm
 
 
 **kvmx64 (x86_64)**
@@ -143,6 +148,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **bromolow (x86_64)**
+* **x17 Series**
+    * RS3617(RP)xs - synology_bromolow_rs3617xs/synology_bromolow_rs3617rpxs
 * **x16 Series**
     * RS18016xs+ - synology_bromolow_rs18016xs+
 * **x15 Series**
