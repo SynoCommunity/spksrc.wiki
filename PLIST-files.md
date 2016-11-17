@@ -11,7 +11,7 @@ When you build a package with `make arch-<ARCH>`, `spksrc/mk/spksrc.install.mk` 
 1. Save the temporary file as `PLIST` in the `<package>` directory.
 
 2. Note that the file originally contains all the files created during the build process. Any files that are not needed for the package to work should be removed from the `PLIST` file. 
-Examples of removable files are README files, man files, most files in the `/include` directory and files ending on `.a`, `.la`, `.mo`, `.pyc`.
+Examples of removable files are README files, man files, most files in the `/include` directory and files ending on `.a`, `.la`, `.mo`, `.pc`, `.pyc`
 
 3. All remaining files should be prepended with the correct file type, with a colon (`:`) as delimiter:
  * `bin` is used for binary files, commonly found in `/bin` or `/sbin` folders
