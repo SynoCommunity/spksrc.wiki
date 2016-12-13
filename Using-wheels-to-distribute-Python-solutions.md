@@ -1,71 +1,82 @@
 # Wheels
-Wheels are the new standard for distribution of Python solutions (a common name for Python modules, -libraries or -applications)
+If your SPK uses Python packages you can use the 'wheel' format to distribute the packages together with your SPK. 
+Read up on the format [here](http://wheel.readthedocs.io/en/latest/).
 
-If your SPK uses Python solutions, instead of using pybundles or compiling the solution into the Python SPK, you can use the 'wheel' format to distribute the solutions together with your SPK.
+## Pure-python or cross-compiling
+Generally speaking, there are two types of Python packages: 
+- Pure-python packages. Wheels are platform independent, and are quick to create;
+- Packages with (optional) C-extensions. These packages have to be compiled with GCC, and require a (cross-)compiled Python to be available.
 
-## Pure-python or cross-compiled wheels
-- Some Python solutions do not contain C-extensions. Creating a wheel results in a pure-python wheel, which are platform independent. spksrc can create pure-python wheels while building the SPK.
-- When Python solutions contain C-extensions, these will need to be cross-compiled. spksrc creates these wheels by using the Python SPK to cross-compile. The solution must be defined as a cross dependency in the Python SPK for the cross-compilation _and_ added as a cross dependency in the target SPK for distribution with your SPK.
-
-Note: Some python solutions contain optional C-extensions (example: sqlalchemy). When using cross-compilation, the solution will perform better than the pure-python wheel, but both will work.
+For spksrc specifically, we also define a third type of package:
+- Packages with C-extensions, which depend on other cross-packages at build time;
+- Packages that need patches to be able to create a working wheel.
+This type of package requires a new cross package to be created. Generally speaking, these packages will also require a (cross-)compiled Python to be available.
 
 # How does spksrc handle wheels?
-When `WHEELS` is defined in a Makefile, spksrc executes a set of tasks specific to wheels:
-- First, the solutions defined in `WHEELS` are stored in a requirements.txt in `/$(WORK_DIR)/wheelhouse`.
-- Next, `spksrc/distrib/wheelhouse/$(ARCH)` is searched to see if a suitable cross-compiled wheel is available. If one is available, the wheel will be copied to the packages `/$(WORK_DIR)/wheelhouse` directory.
-- If a cross-compiled wheel cannot be found, an attempt will be made to build a pure-python wheel. This will be done in `/$(WORK_DIR)/wheelbuild`.
-- When the pure-python wheel is built successfully, it will be copied from `/$(WORK_DIR)/wheelbuild` to `/$(WORK_DIR)/wheelhouse`.
 
-spksrc will then resume its normal activities to build the SPK.
+## Pure-Python packages
+Add the package to `WHEELS` in the SPKs Makefile (either directly, or by using a requirements.txt). In order to create reproducible builds, all the required packages should be frozen to a specific version (e.g. `docutils==0.12`).
+
+spksrc will store a requirements.txt in `$(WORK_DIR)/wheelhouse`. Using that requirements file, spksrc will create a pure-python wheel by clearing all the build flags. The original wheel is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
+
+## Packages with C-extensions
+- Add `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` to the SPKs Makefile.
+This ensures that Python is cross-compiled and other requirements are setup correctly to create cross-compiled wheels.
+- Add the package to `WHEELS` in spk/Makefile (either directly, or by using a requirements.txt). In order to create reproducible builds, all the required packages are frozen to a specific version (e.g. `mercurial==4.0.1`).
+
+spksrc will store a requirements.txt in `$(WORK_DIR)/wheelhouse`. It will then cross-compile Python and process `python-cc.mk`. Using the requirements file, spksrc will create cross-compiled wheel which is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
+
+## Python packages using a cross package
+- Create a new package in cross/ with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile, so spksrc knows what to do with the package.
+- Add `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` to the SPKs Makefile.
+This ensures that Python is cross-compiled and other requirements are setup correctly to create cross-compiled wheels.
+- Also add the new cross package to `BUILD_DEPENDS` in the SPKs Makefile.
+In contrast to the other two types, this type of package should _not_ be included in WHEELS or requirements.txt.
+
+spksrc will cross-compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a cross-compiled wheel. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
+
+## Other steps
+After the above, spksrc will resume its normal activities to build the SPK. 
+To include `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` in the SPK itself, add `rsc:share/wheelhouse` to the SPKs PLIST.
+In addition, the installer should contain a line to install the wheels in a Python virtualenv. The generic format to install wheels for SynoCommunity packages is `${INSTALL_DIR}/env/bin/pip install --no-deps --no-index -U --force-reinstall -f ${INSTALL_DIR}/share/wheelhouse ${INSTALL_DIR}/share/wheelhouse/*.whl > /dev/null 2>&1`
+ 
 
 # Example
-Let's look at creating a Mercurial SPK for the 88f6281 architecture.
+Let's look at the Mercurial SPK
 
-## Define wheels
-To start off, in `spksrc/spk/mercurial/Makefile`, `WHEELS = mercurial==2.8.2` is defined.
+## Add python wheels
+The Mercurial SPK contains two Python packages: Mercurial itself, and Docutils, which is a dependency of Mercurial.
 
-## Cross-compiling wheels
-As mentioned above, there are two types of wheels. In this case, a cross-compiled mercurial wheel is needed, as the mercurial solution contains C-extensions.
-So, before building the SPK, a cross-compiled wheel needs to be built. The method used is similar to normal Python dependencies:
-- Ensure `spksrc/cross/mercurial` is available
-- In `spksrc/cross/mercurial/Makefile`, add in the needed dependencies to build the wheel. In this case `DEPENDS = cross/docutils`
-- In `spksrc/cross/mercurial/Makefile`, define `include ../../mk/spksrc.python-wheel.mk`, to ensure a cross-compiled wheel is created.
-- In `spksrc/spk/python/Makefile`, add `cross/mercurial` to `DEPENDS`
-- Compile Python with `make arch-88f6281`
+Mercurial needs cross-compiling because it contains C-extensions. In addition, it also has to be patched to ensure a working wheel is created. That means it's a package of the third type as previously described. Docutils on the other hand is a pure-python package.
 
-The result is that `spksrc/distrib/wheelhouse/88f6281` contains a new wheel: `mercurial-2.8.2-cp27-none-any.whl`. 
+Starting off with Docutils:
+Mercurials Makefile sets `WHEELS = src/requirements.txt`. This requirements file contains `docutils==0.12` as its only entry.
+This is all that needs to be done to create a Docutils wheel.
 
-## Build the SPK
-After compiling the wheel, we can go back to the Mercurial SPK.
-- In spksrc/spk/mercurial/src/installer, include a generic command to install all available wheels into a python virtual environment:
-`${INSTALL_DIR}/env/bin/pip install --no-deps --no-index -I -f ${INSTALL_DIR}/share/wheelhouse -r ${INSTALL_DIR}/share/wheelhouse/requirements.txt > /dev/null`
-- Execute `make arch-88f6281`
+For Mercurial itself, a bit more is needed:
+- `spksrc/cross/mercurial/Makefile` is created with the correct content. There's no need for dependencies in this case, as docutils is handled via the requirements file.
+- The Makefile's include is set to create cross-compiled wheels: `include ../../mk/spksrc.python-wheel.mk`.
+- The appropriate patches for Mercurial are added to the `patches` directory.
+- A digests file should be created, to ensure the file download is not corrupted.
 
-You should end up with a mercurial SPK in `spksrc/packages/`.
+- The SPKs Makefile then needs the following: `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` to cross-compile Mercurial. `BUILD_DEPENDS` also contains `cross/mercurial` (although it could also be added to `DEPENDS` as there's nothing in the PLIST)
+
+- The last step is to add `rsc:share/wheelhouse` to the SPKs PLIST.
+
+Building the SPK via make arch-$(ARCH) should now result in two wheels in `$(WORK_DIR)/wheelhouse`. The wheels are also stored in `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse`, but with a generic naming format to ensure the wheels are recognized as valid on the target device.
+During the processing of the SPKs PLIST, the wheelhouse directory is copied to `$(STAGING_DIR)/share/wheelhouse`.
+
+## Installing the wheels on the target device
+Once the Python packages are succesfully created and included in the package, you'll need to make sure the wheels are installed.
+- In Mercurial installer, include the generic command to first create a Python virtual environment: `${VIRTUALENV} --system-site-packages ${INSTALL_DIR}/env > /dev/null`. Note that in some cases you might not want to use `--system-site-packages`.
+- Install all available wheels into the virtual environment as follows:
+`${INSTALL_DIR}/env/bin/pip install --no-deps --no-index -U --force-reinstall -f ${INSTALL_DIR}/share/wheelhouse ${INSTALL_DIR}/share/wheelhouse/*.whl > /dev/null 2>&1`
+
 
 # Tips and tricks
-- It is recommended to provide specific versions. Example: `mercurial==2.8.2`
-- Use quotes if the versions you specify contain `<` or `>`. Example: `WHEELS = "whoosh>=2.4.0,<2.5.0" "celery>=2.2.5,<2.3.0" babel==0.9.6`
-- You can provide a requirements.txt with the necessary solutions. Define `WHEELS = src/requirements.txt` in the Makefile. It will be copied to `/$(WORK_DIR)/wheelhouse` when spksrc is processing WHEELS.
-- Currently, it is not possible for an SPK to depend on another SPK. When using cross-compiled wheels, you must manually create the Python SPK _before_ creating your SPK.
-- When a cross-compiled wheel cannot be found, and building a pure-python wheel fails, the build process will halt with an error. See below for details.
-- In some cases, wheels appear to build successfully as a pure-python wheel, but fail to install or work correctly on the target (example: PyYAML). Try to cross-compile the wheel and try again.
-
-## Error when building an SPK with `WHEELS` defined
-By default, spksrc attempts to build a pure-python wheel if a cross-compiled wheel cannot be found. 
-Several types of errors may occur, e.g. a mention of missing Python headers or `'gcc' failed with exit status 1` etc. See below for an example.
-This is an indication the wheel should be cross-compiled.
-```
-./python/umemcache.cpp:32:20: fatal error: Python.h: No such file or directory
-compilation terminated.
-error: command 'gcc' failed with exit status 1
-[..]
-----------------------------------------
-  Failed building wheel for umemcache
-[..]
-Failed to build umemcache
-```
-
-## Generc issues when building wheels
-As Wheel is a young format, you might run into issues when building wheels: not all solutions have been made compatible with the format yet, and cross-compilation adds another layer of difficulty.
-Try to compile the solution as a normal python module (using `include ../../mk/spksrc.python-module.mk`), solve the issues you encounter, and then retry building the wheel (using `include ../../mk/spksrc.python-wheel.mk`). 
+- It is required to freeze all packages to specific versions. Example: `mercurial==4.0.1`
+- Generally speaking, you should start with the assumption that all the required Python packages are pure-python. When building a pure-python wheel fails, the build process will halt with an error, after which you can decide what to do. A good next step is to assume that one or more packages should be cross-compiled, which means adding `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` and see if that works better.
+- In some cases, wheels appear to build successfully as a pure-python wheel, but fail to install or work correctly on the target. Try to cross-compile the packages and try again.
+- In a number of cases, the naming of wheels can help you see if a package is pure-python or not. E.g. if maintainers have uploaded wheels to PyPI, pure-python packages generally end with a format like `py2-non-any.whl` or `py2.py3-none-any.whl`. Packages with C-extensions might look like `cp34-cp34m-manylinux1_x86_64.whl`.
+This also applies to wheels created by spksrc.
+- Errors such as `command 'gcc' failed with exit status 1` means cross-compiling is required.
