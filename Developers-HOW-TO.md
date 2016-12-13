@@ -6,7 +6,7 @@
 * [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports)
 * [Synology Used Ports](https://github.com/SynoCommunity/spksrc/wiki/Synology-Used-Ports)
 * [UI Develop](https://github.com/SynoCommunity/spksrc/wiki/UI-Develop)
-* [Using Wheels to distribute Python projects](https://github.com/SynoCommunity/spksrc/wiki/Using-wheels-to-distribute-Python-projects)
+* [Using Wheels to distribute Python packages](https://github.com/SynoCommunity/spksrc/wiki/Using-wheels-to-distribute-Python-packages)
 
 # To add something to spksrc, here is how to proceed
 
