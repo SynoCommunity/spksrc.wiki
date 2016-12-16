@@ -1,3 +1,7 @@
 Welcome to the spksrc wiki!
 
-Check out the [Developer HOW-TO](https://github.com/SynoCommunity/spksrc/wiki/Developers-HOW-TO) to learn how to use spksrc.
+Here are some helpful links to get you started:
+
+* [README](https://github.com/SynoCommunity/spksrc/blob/master/README.rst)
+* [CONTRIBUTE](https://github.com/SynoCommunity/spksrc/blob/master/CONTRIBUTING.md)
+* [Developers HOW-TO](https://github.com/SynoCommunity/spksrc/wiki/Developers-HOW-TO)
