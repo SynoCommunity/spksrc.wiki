@@ -4,6 +4,8 @@ Rule name|Explanation|Example
 -----------------------|-----------|----
 `arch-%`|Cross-compiles a package for an individual architecture. <br>A default toolchain version, located in `local.mk`, will be appended automatically.<br><br>To list all available architectures use `ls toolchains` from within the spksrc directory. Remove the prefix `syno-` for the actual architecture.|`make arch-88f6281`<br><br>You can specify a toolchain version by appending the version:<br>`make arch-88f6281-4.3`
 `all-archs`|Cross-compiles a package for all [available arches](https://github.com/SynoCommunity/spksrc/blob/master/mk/spksrc.common.mk#L25).
+`make digests`|Generates a digests file for `$(PKG_DIST_NAME)` or, if specified, for `$(PKG_DIST_FILE)`.
+`make dependency-tree`|Generates a list of all dependencies of the package.
 
 ## SPK rules
 
@@ -16,6 +18,7 @@ Rule name|Explanation|Example
 `all-archs`<br>`publish-all-archs`|Builds packages for all [available architectures](https://github.com/SynoCommunity/spksrc/blob/master/mk/spksrc.common.mk#L25)
 `all-toolchain-%`<br>`publish-all-toolchain-%`|Builds packages for all architectures with the specified toolchain version. Skips architectures if the specified toolchain version does not exist.|Example: `make all-toolchain-4.3` will build packages for any toolchain where version 4.3 is available.
 `latest-arch-%`<br>`publish-latest-arch-%`|Builds packages for the latest available version of the specified architecture. This rule has no other purpose than to support other rules.|`make latest-arch-bromolow`
+`make dependency-tree`|Generates a list of all dependencies of the package.
 
 # Notes
 - Publishing rules (where `publish-` is prepended to the rule) are used to easily publish packages on a repository after building. To use these rules, `PUBLISH_URL` and `PUBLISH_API_KEY` should be specified in `local.mk`, and publish permissions are needed on the repository.
