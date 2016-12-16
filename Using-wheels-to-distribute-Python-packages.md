@@ -35,10 +35,16 @@ In contrast to the other two types, this type of package should _not_ be include
 
 spksrc will cross-compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a cross-compiled wheel. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
 
-## Other steps
+## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
-To include `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` in the SPK itself, add `rsc:share/wheelhouse` to the SPKs PLIST.
-In addition, the installer should contain a line to install the wheels in a Python virtualenv. The generic format to install wheels for SynoCommunity packages is `${INSTALL_DIR}/env/bin/pip install --no-deps --no-index -U --force-reinstall -f ${INSTALL_DIR}/share/wheelhouse ${INSTALL_DIR}/share/wheelhouse/*.whl > /dev/null 2>&1`
+- To include `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` in the SPK itself, add `rsc:share/wheelhouse` to the SPKs PLIST.
+- In addition, the installer should contain a line to install the wheels in a Python virtualenv. The generic format to create a virtualenv and install wheels for SynoCommunity packages is:
+```
+# Create a Python virtualenv
+    ${VIRTUALENV} --system-site-packages ${INSTALL_DIR}/env > /dev/null
+# Install the wheels
+    ${INSTALL_DIR}/env/bin/pip install --no-deps --no-index -U --force-reinstall -f ${INSTALL_DIR}/share/wheelhouse ${INSTALL_DIR}/share/wheelhouse/*.whl > /dev/null 2>&1
+```
  
 
 # Example
@@ -74,9 +80,12 @@ Once the Python packages are succesfully created and included in the package, yo
 
 
 # Tips and tricks
-- It is required to freeze all packages to specific versions. Example: `mercurial==4.0.1`
 - Generally speaking, you should start with the assumption that all the required Python packages are pure-python. When building a pure-python wheel fails, the build process will halt with an error, after which you can decide what to do. A good next step is to assume that one or more packages should be cross-compiled, which means adding `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` and see if that works better.
-- In some cases, wheels appear to build successfully as a pure-python wheel, but fail to install or work correctly on the target. Try to cross-compile the packages and try again.
-- In a number of cases, the naming of wheels can help you see if a package is pure-python or not. E.g. if maintainers have uploaded wheels to PyPI, pure-python packages generally end with a format like `py2-non-any.whl` or `py2.py3-none-any.whl`. Packages with C-extensions might look like `cp34-cp34m-manylinux1_x86_64.whl`.
+- In a number of cases, the wheels name can help you see if a package is pure-python or not. E.g. if maintainers have uploaded wheels to PyPI, pure-python packages generally end with a format like `py2-none-any.whl` or `py2.py3-none-any.whl`. Packages with C-extensions might end with `cp34-cp34m-manylinux1_x86_64.whl`.
 This also applies to wheels created by spksrc.
+- It is required to pin packages to a specific version. Example: `mercurial==4.0.1`. Other version specifiers are not allowed.
+- It is required to add _all_ requirements to the package. Upstream maintainers sometimes only list so-called top-level requirements for their packages, and rely on `pip` to process dependencies during installation. This can cause issues during installation of SynoCommunity packages. To make sure all the requirements are included in your final requirements.txt, run `pip install -r requirements.txt` (without specifying `--no-deps`) in a separate virtualenv. After pip has procesed all the requirements, run `pip freeze`, and use that output as starting point for the final requirements.txt.
+- References to `setuptools`, `pip` or `wheel` should not be included in requirements.txt or be commented out.
+- Python packages that are processed as `DEPENDS`, or cross packages, should not be included in requirements.txt or be commented out.
 - Errors such as `command 'gcc' failed with exit status 1` means cross-compiling is required.
+- In some cases, wheels appear to build successfully as a pure-python wheel, but fail to install or work correctly on the target. Make sure to test the package, and if you run into issues, try to cross-compile the wheel instead.
