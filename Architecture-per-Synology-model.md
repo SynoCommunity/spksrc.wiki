@@ -6,8 +6,17 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 (https://www.synology.com/en-us/knowledgebase/DSM/tutorial/General/What_kind_of_CPU_does_my_NAS_have)
 
 **Models not yet identified**
-* FS3017
-* RT2600ac
+* None
+
+
+**grantley (x86_64)**
+* **x17 Series**
+    * FS3017 - synology_grantley_fs3017
+
+
+**ipq806x**
+* **RT Series**
+    * RT2600ac - synology_ipq806x_rt2600ac
 
 
 **broadwell (x86_64)**
