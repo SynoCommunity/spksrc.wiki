@@ -43,6 +43,7 @@ plexivity | 6060
 BitlBee | 6667 (irc)
 Nzbget | 6789
 Syncthing | tcp/7070 (http gui), udp/22000, udp/21025
+PlexPy Custom | 8010
 Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080
 Sickbeard | 8081
