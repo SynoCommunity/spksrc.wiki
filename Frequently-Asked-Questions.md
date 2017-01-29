@@ -59,6 +59,12 @@ At this point, anyone can build packages for that model.
 * If the package is listed as a `beta` package on https://synocommunity.com/packages, make sure you have turned on `Yes, I want to see beta versions` in the Package Center settings;
 * If you're using the search bar in Package Center, then select the drop-down arrow next to the magnifying glass, and set the value to `Community`.
 
+### Do you provide direct/manual downloads for packages?
+
+We don't provide direct/manual download links for packages published on the SynoCommunity package repository.
+However, all of the source code of out packages is published, allowing you to build the packages yourself. 
+Set up a [Development Environment](https://github.com/SynoCommunity/spksrc#setup-development-environment) first, and see the [Developers HOW-TO](https://github.com/SynoCommunity/spksrc/wiki/Developers-HOW-TO#getting-started-with-spksrc) for information on how to build packages.
+
 ### I tried to install a package, and I get `Failed to install {package}`. What do I do?
 
 Set the trust level in the Package Center settings to `Synology Inc. and trusted publishers`. See [How do I add the SynoCommunity repository to my NAS](https://github.com/SynoCommunity/spksrc/wiki/Frequently-Asked-Questions#how-do-i-add-the-synocommunity-repository-to-my-nas).
