@@ -62,7 +62,7 @@ At this point, anyone can build packages for that model.
 ### Do you provide direct/manual downloads for packages?
 
 We don't provide direct/manual download links for packages published on the SynoCommunity package repository.
-However, all of the source code of out packages is published, allowing you to build the packages yourself. 
+However, all of the source code of our packages is published, allowing you to build the packages yourself. 
 Set up a [Development Environment](https://github.com/SynoCommunity/spksrc#setup-development-environment) first, and see the [Developers HOW-TO](https://github.com/SynoCommunity/spksrc/wiki/Developers-HOW-TO#getting-started-with-spksrc) for information on how to build packages.
 
 ### I tried to install a package, and I get `Failed to install {package}`. What do I do?
