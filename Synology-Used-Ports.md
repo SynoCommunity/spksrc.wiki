@@ -3,7 +3,7 @@ Synology has a FAQ entry on which ports are used:
 
 Application/Service | Protocol | Port
 ------------------- | -------- | ----
-FTP | TCP | 20, 21, 1025-65535
+FTP | TCP | 20, 21, 55536, 55537
 SSH | TCP | 22
 Telnet | TCP | 23
 SMTP | TCP | 25
@@ -14,6 +14,7 @@ HTTP | TCP | 80
 Mail | TCP | 110
 NFS | TCP | 111, 892, 2049
 NTP | TCP | 123
+High Availability | Both | 123, 874, 5405, 5406, 7400-7999
 CIFS | TCP | 137-139, 445
 IMAP | TCP | 143
 SNMP | TCP | 161
@@ -23,6 +24,7 @@ SMTPS | TCP | 465
 IPSEC | UDP | 500, 4500
 Syslog | UDP | 514
 LPR Print | TCP | 515
+DHCPv6 | UDP | 546,547
 AFP | TCP | 548
 IPP Print | TCP | 631
 LDAPS | TCP | 636
@@ -35,7 +37,7 @@ IPSEC | TCP | 1701
 PPTP | TCP | 1723
 UPnP | UDP | 1900
 MFP Print | TCP | 3240-3259
-iSCSI | TCP | 3260-3261
+iSCSI | TCP | 3260-3262
 MySQL | TCP | 3306
 UPS | TCP | 3493
 iTune | TCP | 3689
