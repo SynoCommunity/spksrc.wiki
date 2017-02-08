@@ -70,6 +70,7 @@ Haproxy | 8280
 Salt Master | 8282
 Flexget | 8290
 Shairport Sync | tcp/8303
+Radarr | tcp/8310
 Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
