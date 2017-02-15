@@ -35,6 +35,7 @@ postgres@DS411:~$ exit
 logout
 root@DS411:~#
 ```
+## PostgreSQL and Web Station
 As PHP scripts are executed with the user `http` in Web Station, proper privileges has to be set for this user :
 ```
 postgres=# CREATE DATABASE "my_db";
@@ -47,4 +48,13 @@ postgres=# \connect "my_db"
 You are now connected to database "my_db" as user "postgres".
 postgres=# GRANT SELECT,INSERT,UPDATE,DELETE ON TABLE "my_table" TO http;
 GRANT
+```
+Use the following PHP code to connect to your database :
+```
+try{
+	$pdo = new PDO('pgsql:dbname=my_db');
+	// Do your stuff
+}catch (\Exception $e){
+	var_dump($e);
+}
 ```
