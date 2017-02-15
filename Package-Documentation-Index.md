@@ -1,3 +1,4 @@
+* [Adminer](https://github.com/SynoCommunity/spksrc/wiki/Adminer)
 * [Comskip](https://github.com/SynoCommunity/spksrc/wiki/Comskip)
 * [Debian Chroot](https://github.com/SynoCommunity/spksrc/wiki/Debian-Chroot)
 * [HAProxy](https://github.com/SynoCommunity/spksrc/blob/master/spk/haproxy/src/app/help/enu/index.html)
