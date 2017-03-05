@@ -1,5 +1,3 @@
-# Squashing GIT Commits
-
 From time to time, the SynoCommunity team will request that you squash your commits before a merge can occur.
 
 This helps us have a cleaner look at the files that have changed and improves the history within the master repo.
