@@ -33,3 +33,15 @@ Under Services in the left pane, you can manage services that you manually insta
 * Install the SSH server: `apt-get install ssh`
 * Edit the configuration file: `/etc/ssh/sshd_config` in order to change the port number and other things if necessary
 * Click on Add and put the name SSHD, the launch script `/etc/init.d/ssh` and the status command `ps -p $(cat /var/run/sshd.pid)`
+
+### Manual Example: SSH Server
+The GUI of the chroot app is broken in DSM6. We would have to work around it at the moment. Services init information is stored in a SQLite database. Consult a SQLite FAQ on how to query, insert, update and delete rows of data in a table of such a database. 
+
+You would need to satisfy dependencies first. If your service needs others running – like syslog, for instance – start these beforehand. Compare to a native Debian installation, if possible.
+
+* SSH into as admin on Synology
+* `sudo sqlite3 /volume1/@appstore/debian-chroot/var/debian-chroot.db`
+* Create the SSH Server entry with: `INSERT INTO services VALUES ('0', 'SSHD', '/etc/init.d/ssh','ps -p $(cat /var/run/sshd.pid)');`
+* Verify with: `SELECT * FROM services;`
+
+Proceed likewise with additional services to start. Don’t forget to raise the row ID (`0` in the example above) for each entry. Double check the status command; if it does not return a valid process number, the chroot app WILL hang. To verify services, stop and start the chroot app via the Synology Package Center.
