@@ -12,7 +12,7 @@ In the same pane, you can monitor how many services are running and perform upda
 As soon as the status is Installed, you can start using the chroot. To do so, connect to the DiskStation through SSH (root user) and use the following command: `/var/packages/debian-chroot/scripts/start-stop-status chroot`.
 
 On the first use, it is recommended to perform some configuration operations:
-* Update: type `apt-get update` followed by `apt-get upgrade`
+* Update: type `apt-get upgrade` followed by `apt-get update`
 * Locales: type `apt-get install locales` and then `dpkg-reconfigure locales`
 * Timezone: execute `dpkg-reconfigure tzdata`
 
