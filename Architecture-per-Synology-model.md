@@ -6,7 +6,14 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 (https://www.synology.com/en-us/knowledgebase/DSM/tutorial/General/What_kind_of_CPU_does_my_NAS_have)
 
 **Models not yet identified**
-* None
+* **x18 Series**
+    * DS718+
+    * DS918+
+
+
+**rtd1296 (armv8)**
+* **x18 Series**
+    * DS418j - synology_rtd1296_ds418j
 
 
 **grantley (x86_64)**
