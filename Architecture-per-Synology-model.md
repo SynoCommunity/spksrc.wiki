@@ -100,6 +100,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 **avoton (x86_64)**
+* **X17 Series**
+    * DS1817+ - synology_avoton_1817+
 * **x16 Series**
     * RS2416(RP)+ - synology_avoton_rs2416(rp)+
 * **x15 Series**
