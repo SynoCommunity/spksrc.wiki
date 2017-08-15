@@ -50,9 +50,15 @@ At this point, anyone can build packages for that model.
 ### Which DSM versions do you support?
 
 * spksrc can build packages for DSM4.0 and newer. However, due to the age of the toolchains, not all software can be compiled anymore.
-* We publish packages for the latest major DSM version (currently DSM 5) on the SynoCommunity package repository by default;
+* By default we publish the latest supported major DSM version in the SynoCommunity package repository; our latest supported version is currently DSM 5.
 * Upon request, and based on best effort, we can publish packages for the previous DSM major version (currently DSM 4.3) on the SynoCommunity repository.
 * For DSM4.2 and older, we might not be able to provide packages. You can try to build the packages yourself.
+
+At the moment, DSM 6.x packages are not available from the online repository at http://packages.synocommunity.com . To provide these packages, SynoCommunity need to:
+
+1. Import the DSM 6.x toolchains [#2666](../../pull/2666) [#2727](../../pull/2727)
+2. Test (and potentially make changes to) the packages [#2661](../../pull/2661)
+3. Rewrite the repository server [https://github.com/Diaoul/spkrepo/pull/8](https://github.com/Diaoul/spkrepo/pull/8)
 
 ### A package should be available for my model and DSM version, but I can't find it in Package Center. What do I do?
 
