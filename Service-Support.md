@@ -2,12 +2,13 @@
 
 ## Context
 
-A third party packaged as Synology package often provide a web user interface
-and users expect to get simple access to it thanks to a service shortcut.
+A third party application packaged for Synology often provide a web user
+interface and users expect to get simple access to it thanks to a service
+shortcut.
 
 A packager may consider running such a user interface as root is a
 non-affordable security risk and will push effort to get it run as
-non-privileges user.
+non-privileged user.
 
 As maintainer facing a large upgrade, work on packages created with copy-paste
 pattern of many similar files are both time consumming and error prone; so
@@ -24,9 +25,10 @@ possibility to adapt default behavior thanks to hooks as shell functions.
 - User creation (`SERVICE_USER`) and removal to run backgroup service process
 - Share folder creation based on wizard variable (`SERVICE_WIZARD_SHARE`)
 - Group creation for managing access to share folder (`SERVICE_WIZARD_GROUP`)
-- Service port (`ADMIN_PORT`) configuration for firewall and DSM shortcut
+- Service port (`SERVICE_PORT`) configuration for firewall and DSM shortcut
 - Logging support in both `installer` and `start-stop-status` script
 - Hooks in package specific script (`SERVICE_SETUP`)
+- A specific `start-stop-status` script is provided for package with `STARTABLE=no`
 
 Support is enabled as far as a `SERVICE_` variable is set in spk `Makefile`.
 
@@ -34,6 +36,15 @@ Support is enabled as far as a `SERVICE_` variable is set in spk `Makefile`.
 
 Package `spk/demoservice` is provided as non-arch example of how to design your
 package and wizard screens.
+
+## Replacement of defaults
+
+If `INSTALLER_SCRIPT` is set with a installer script, it replaces generic one.
+
+If `SSS_SCRIPT` is set with a specific start-stop script, it replaces generic one.
+
+In any case, `scripts/service-setup` is generated from package variables and
+`SERVICE_SETUP` if provided.
 
 
 ## Reference documentation
@@ -43,17 +54,20 @@ package and wizard screens.
 #### DSM UI integration
 
 Generated `${DSM_UI_DIR}/config` and icons generated from `SPK_ICON` are included in
-`package.tgz` when both `SPK_ICON` and `ADMIN_PORT` are set in Makefile.
+`package.tgz` when both `SPK_ICON` and `SERVICE_PORT` are set in Makefile.
 
 A single URL link is built from:
 - `DISPLAY_NAME`
 - `DESCRIPTION`
-- `ADMIN_PORT`
-- `ADMIN_PORT_PROTOCOL`, defaults to `http`
-- `ADMIN_URL`, defaults to `/`)
-- `ADMIN_PORT_ALL_USERS`, defaults to `true`
+- `SERVICE_PORT`
+- `SERVICE_PORT_PROTOCOL`, defaults to `http`
+- `SERVICE_URL`, defaults to `/`)
+- `SERVICE_PORT_ALL_USERS`, defaults to `true`
 
 If not set in `Makefile`, `DSM_UI_DIR` default value is `app`.
+
+For information, `ADMIN_PORT`, `ADMIN_PROTOCOL` and `ADMIN_URL` are also
+available to generate administration link visible from Package Center entry.
 
 
 #### DSM 6 privilege
@@ -134,6 +148,9 @@ By defaults on DSM 5, only `var` folder is writable by service account. If
 required, add required commands in `service_postinst` shell function in package
 specific `SERVICE_SETUP` script.
 
+Wizard variables are stored in
+`/var/packages/${SPK_NAME}/etc/installer-variables` so that they can be
+retreived and used in uninstall or upgrade.
 
 #### Service startup
 
