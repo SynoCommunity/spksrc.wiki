@@ -53,18 +53,22 @@ In any case, `scripts/service-setup` is generated from package variables and
 
 #### DSM UI integration
 
-Generated `${DSM_UI_DIR}/config` and icons generated from `SPK_ICON` are included in
-`package.tgz` when both `SPK_ICON` and `SERVICE_PORT` are set in Makefile.
+An application shortcut is available when both `SPK_ICON` and `SERVICE_PORT`
+are set in Makefile.
 
 A single URL link is built from:
 - `DISPLAY_NAME`
 - `DESCRIPTION`
 - `SERVICE_PORT`
 - `SERVICE_PORT_PROTOCOL`, defaults to `http`
-- `SERVICE_URL`, defaults to `/`)
+- `SERVICE_URL`, defaults to `/`
 - `SERVICE_PORT_ALL_USERS`, defaults to `true`
 
-If not set in `Makefile`, `DSM_UI_DIR` default value is `app`.
+Generated `${DSM_UI_DIR}/config` and icons are included in `package.tgz`. If
+not set in `Makefile`, `DSM_UI_DIR` default value is `app`.
+
+Setting `NO_SERVICE_SHORTCUT` prevents this file generation, typically when
+`SERVICE_PORT` is not intended to be browsed.
 
 For information, `ADMIN_PORT`, `ADMIN_PROTOCOL` and `ADMIN_URL` are also
 available to generate administration link visible from Package Center entry.
@@ -86,20 +90,21 @@ user.
 #### Worker: service configuration for port
 
 `conf/resource/SPK_NAME.sc` is generated except if `FWPORTS_FILE` is provide in
-Makefile. By defaults, it configure `ADMIN_PORT` as tcp with port forwarding
+Makefile. By defaults, it configure `SERVICE_PORT` as tcp with port forwarding
 enabled.
 
 ```
 [SPK_NAME]
-title="(ADMIN_PORT_TITLE:SPK_NAME)"
+title="(SERVICE_PORT_TITLE:SPK_NAME)"
 desc="(DISPLAY_NAME:SPK_NAME)"
 port_forward="yes"
-dst.ports="ADMIN_PORT/tcp"
+dst.ports="SERVICE_PORT/tcp"
 ```
 
-If defaults do not suit your need, provide a package specific file relative
-path as `FWPORTS_FILE` variable. File is then copied as
-`conf/resource/SPK_NAME.sc` and handled by `installer` script as standard one.
+If that default behaviour do not suit your need (for instance to declare two
+ports), provide a package specific file relative path as `FWPORTS_FILE`
+variable. File is then copied as `conf/resource/SPK_NAME.sc` and handled by
+`installer` script as standard one.
 
 
 ### Scripts
@@ -119,15 +124,13 @@ if [ -n "${wizard_group}" ]; then GROUP="${wizard_group}"; fi
 # Share download location from UI if provided
 if [ -n "${wizard_download_dir}" ]; then SHARE_PATH="${wizard_download_dir}"; fi
 # Service port
-ADMIN_PORT=
+SERVICE_PORT=8888
 # start-stop-status script redirect stdout/stderr to LOG_FILE
 LOG_FILE="${SYNOPKG_PKGDEST}/var/${SYNOPKG_PKGNAME}.log"
 # Service command has to deliver its pid into PID_FILE
 PID_FILE="${SYNOPKG_PKGDEST}/var/${SYNOPKG_PKGNAME}.pid"
-# Service shell to run command
-SERVICE_SHELL="/bin/sh"
 # Service command to execute (either with shell or as is)
-SERVICE_COMMAND=
+SERVICE_COMMAND="${SYNOPKG_PKGDEST}/bin/demoservice.sh ${SERVICE_PORT} ${PID_FILE}"
 ```
 
 #### Installer
@@ -162,15 +165,15 @@ Package status feedback relies on pid file
 `/var/packages/${SPK_NAME}/target/var/${SPK_NAME}.pid` available as `PID_FILE`
 shell variable.
 
-Service is expected to provides this file containing its main process PID, two
-means are available to do so:
+Service is expected to provides this file containing its own main process PID.
+Two means are available to do so:
 
 - if application supports such PID file generation, `service_postinst` shell
-  function should configure it from `PID_FILE` variable
+  function should configure service from `PID_FILE` variable
 
 - `PID_FILE` variable has to be provided as command argument in
-  `SERVICE_COMMAND` so that process PID write down there, at least from shell
-  special variable `$!`
+  `SERVICE_COMMAND` so that process writes down its own PID there, at least
+  from shell special variable `$!`
 
 Process standard output and error streams are aggregated into log file
 `/var/packages/${SPK_NAME}/target/var/${SPK_NAME}.log` which is readable thanks
@@ -181,4 +184,4 @@ variables in `SERVICE_SETUP` script:
 - `SVC_NO_REDIRECT=y` prevents process streams to be collected in package log
 - `SVC_QUIET=y` prevents logging start/stop date and action
 - `SVC_KEEP_LOG=y` prevent log content to be cleared before each startup
-
+- `SERVICE_SHELL` can be used to replace default `/bin/sh` on DSM 5 only
