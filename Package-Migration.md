@@ -7,6 +7,8 @@ Support has only been testing on DSM 5 and 6 and relies on availability of
 - `synoshare`
 - `synoacltool`
 
+Please first refer to [complete documentation|Service-Support].
+
 ## Common actions
 
 Discard `INSTALL_DIR` from `Makefile` as new default is now set to
@@ -24,8 +26,6 @@ Center status reporting.
 
 ## Service application
 
-Discard `busybox` dependencies and related variables, rules and sources if any.
-
 If `SSS_SCRIPT` has specific code, try to move behaviour to `service_prestart`
 or `service_poststop`. If not possible, create package specific from
 `mk/spksrc.service.start-stop-service`.
@@ -34,16 +34,22 @@ or `service_poststop`. If not possible, create package specific from
 ## Service user transition
 
 If service user already exists in system, DSM will create an additional account
-with `_PKGtime` suffix which perfectly works but may be cleaner.
+with `_PKGtime` suffix which prevents installer to enlist it in group for share
+permissions.
 
-Before publishing DSM 6 compatible package, it is recommended to publish a
-package update from current `master` with legacy installer script, adding user and
-group removal in `preupgrade` function
+For package transition, it is recommended to keep `busybox` dependency to
+properly clean "legacy" service account (without any prefix) thanks to
+following function in `SERVICE_SETUP` script file:
 
 ```
-    # Remove busybox service user to prepare to generic service DSM 5+6
-    delgroup ${USER} ${GROUP}
-    deluser ${USER}
+service_postinst ()
+{
+    # Discard legacy obsolete busybox user account
+    BIN=${SYNOPKG_PKGDEST}/bin
+    $BIN/busybox --install $BIN
+    $BIN/delgroup "${USER}" "users" >> ${INST_LOG}
+    $BIN/deluser "${USER}" >> ${INST_LOG}
+}
 ```
 
-Example with `mosquitto` update PR: https://github.com/SynoCommunity/spksrc/pull/3025/files#diff-a39652d205d22941b635b1a50dd272b9
+Example with `mosquitto` update PR: #3025

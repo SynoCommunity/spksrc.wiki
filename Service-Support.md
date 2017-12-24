@@ -44,8 +44,12 @@ If `INSTALLER_SCRIPT` is set with a installer script, it replaces generic one.
 If `SSS_SCRIPT` is set with a specific start-stop script, it replaces generic one.
 
 In any case, `scripts/service-setup` is generated from package variables and
-`SERVICE_SETUP` if provided.
+`SERVICE_SETUP`, if provided.
 
+## Package migration
+
+For package that has been built without this new support, refer to
+[migration guidelines|Package-Migration].
 
 ## Reference documentation
 
@@ -74,17 +78,31 @@ For information, `ADMIN_PORT`, `ADMIN_PROTOCOL` and `ADMIN_URL` are also
 available to generate administration link visible from Package Center entry.
 
 
+#### Service user creation
+
+To prevent user account name collision when migrating from previous `busybox`
+usage, a prefix is added to package name to create service account:
+
+- `sc-USER` for DSM 6 privilege framework
+- `svc-USER` for DSM 5 `synouser` account
+
+For usage in scripts, variable `EFF_USER` contains effective account name with
+prefix.
+
 #### DSM 6 privilege
 
-`conf/privilege` is generated with `username=SPK_NAME` if `SERVICE_USER`
-variable is set to `auto`.
+`conf/privilege` is generated with `username=sc-SPK_NAME` if `SERVICE_USER`
+variable is set, by defaults to `auto`.
 
 In rare case package requires an alternate service account name, `SERVICE_USER`
-value other than `auto` is used to run
+value other than `auto` can be used.
 
-For DSM 5 compatibility, `installer` script will create a system account and
-`start-stop-status` invokes `su` to start `SERVICE_COMMAND` as non-priviliged
-user.
+For DSM 5 compatibility, `installer` script will create a system account with
+`synouser` but prefixed with `svc-`.  Script `start-stop-status` invokes `su`
+to start `SERVICE_COMMAND` as non-priviliged user.
+
+In case script `start-stop-status` has to run as `root` on DSM 6, package can
+provide its own `conf/privilege` file as far as `CONF_DIR` variable is set.
 
 
 #### Worker: service configuration for port
@@ -117,18 +135,26 @@ script if set in `spk` `Makefile`
 Makefile variables `SERVICE_WIZARD_GROUP` and `SERVICE_WIZARD_SHARE`
 
 ```
-# Service USER to run background process
+# Base service USER to run background process prefixed according to DSM
 USER="demoservice"
+PRIV_PREFIX=sc-
+SYNOUSER_PREFIX=svc-
+if [ ${SYNOPKG_DSM_VERSION_MAJOR} -lt 6 ]; then EFF_USER="${SYNOUSER_PREFIX}${USER}"; else EFF_USER="${PRIV_PREFIX}${USER}"; fi
+
 # Group name from UI if provided
 if [ -n "${wizard_group}" ]; then GROUP="${wizard_group}"; fi
+
 # Share download location from UI if provided
 if [ -n "${wizard_download_dir}" ]; then SHARE_PATH="${wizard_download_dir}"; fi
+
 # Service port
 SERVICE_PORT=8888
 # start-stop-status script redirect stdout/stderr to LOG_FILE
 LOG_FILE="${SYNOPKG_PKGDEST}/var/${SYNOPKG_PKGNAME}.log"
+
 # Service command has to deliver its pid into PID_FILE
 PID_FILE="${SYNOPKG_PKGDEST}/var/${SYNOPKG_PKGNAME}.pid"
+
 # Service command to execute (either with shell or as is)
 SERVICE_COMMAND="${SYNOPKG_PKGDEST}/bin/demoservice.sh ${SERVICE_PORT} ${PID_FILE}"
 ```
@@ -165,8 +191,8 @@ Package status feedback relies on pid file
 `/var/packages/${SPK_NAME}/target/var/${SPK_NAME}.pid` available as `PID_FILE`
 shell variable.
 
-Service is expected to provides this file containing its own main process PID.
-Two means are available to do so:
+Service process is expected to fork in background and to provides `PID_FILE`
+containing its own main process PID.  Two means are available to do so:
 
 - if application supports such PID file generation, `service_postinst` shell
   function should configure service from `PID_FILE` variable
@@ -185,3 +211,72 @@ variables in `SERVICE_SETUP` script:
 - `SVC_QUIET=y` prevents logging start/stop date and action
 - `SVC_KEEP_LOG=y` prevent log content to be cleared before each startup
 - `SERVICE_SHELL` can be used to replace default `/bin/sh` on DSM 5 only
+
+# Advanced use cases
+
+## Run service process in background
+
+In case application binary does not support background execution, a work-around
+is to execute command from `service_prestart` instead of setting
+`SERVICE_COMMAND`. This prevents to create an additional script to do so.
+
+```
+SERVICE_USER         = auto
+SERVICE_SETUP        = src/service-setup.sh
+STARTABLE            = yes
+```
+
+In `src/service-setup.sh`, replace generic command execution with shell
+background execution and `PID_FILE` generation. `LOG_FILE` can be use to
+collect `stderr` and `stdout`. Example from `demoservice`:
+
+```
+service_prestart ()
+{
+    # Replace generic service startup, fork process in background
+    echo "Starting python -m SimpleHTTPServer ${SERVICE_PORT} at ${SYNOPKG_PKGDEST}" >> ${LOG_FILE}
+    COMMAND="cd ${SYNOPKG_PKGDEST}; python -m SimpleHTTPServer ${SERVICE_PORT}"
+    if [ $SYNOPKG_DSM_VERSION_MAJOR -lt 6 ]; then
+        su ${EFF_USER} -s /bin/sh -c "${COMMAND}" >> ${LOG_FILE} 2>&1 &
+    else
+        ${COMMAND} >> ${LOG_FILE} 2>&1 &
+    fi
+    echo "$!" > "${PID_FILE}"
+}
+```
+
+## Run service process as root
+
+In case application binary has to start as `root` and forks to non-privileged
+user from parameter (with `setuid` syscall), it is possible to keep benefit of
+`SERVICE_USER` support.
+
+```
+CONF_DIR = src/conf
+SERVICE_USER         = auto
+SERVICE_SETUP        = src/service-setup.sh
+STARTABLE            = yes
+```
+
+Provide a specific `src/conf/privilege`, using package name in `sc-USER`:
+
+```
+{
+	"defaults":{
+		"run-as": "root"
+	},
+	"username": "sc-USER"
+}
+
+```
+
+In `SERVICE_SETUP`, execute application specific startup command:
+
+```
+service_prestart ()
+{
+    COMMAND="${SYNOPKG_PKGDEST}/bin/appservice --background --user ${EFF_USER} --pidfile ${PID_FILE}"
+    # Run as root in both DSM 5 and 6
+    ${COMMAND} >> ${LOG_FILE} 2>&1
+}
+```
