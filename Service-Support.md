@@ -235,10 +235,11 @@ service_prestart ()
 {
     # Replace generic service startup, fork process in background
     echo "Starting python -m SimpleHTTPServer ${SERVICE_PORT} at ${SYNOPKG_PKGDEST}" >> ${LOG_FILE}
-    COMMAND="cd ${SYNOPKG_PKGDEST}; python -m SimpleHTTPServer ${SERVICE_PORT}"
+    COMMAND="python -m SimpleHTTPServer ${SERVICE_PORT}"
     if [ $SYNOPKG_DSM_VERSION_MAJOR -lt 6 ]; then
-        su ${EFF_USER} -s /bin/sh -c "${COMMAND}" >> ${LOG_FILE} 2>&1 &
+        su ${EFF_USER} -s /bin/sh -c "cd ${SYNOPKG_PKGDEST}; ${COMMAND}" >> ${LOG_FILE} 2>&1 &
     else
+        cd ${SYNOPKG_PKGDEST};
         ${COMMAND} >> ${LOG_FILE} 2>&1 &
     fi
     echo "$!" > "${PID_FILE}"
@@ -258,16 +259,41 @@ SERVICE_SETUP        = src/service-setup.sh
 STARTABLE            = yes
 ```
 
-Provide a specific `src/conf/privilege`, using package name in `sc-USER`:
+Provide a specific `src/conf/privilege`, using package name in `sc-USER`,
+defaults remain `package` so that files are own by service user:
 
 ```
 {
 	"defaults":{
-		"run-as": "root"
+		"run-as": "package"
 	},
-	"username": "sc-USER"
+	"username": "sc-USER",
+	"ctrl-script": [{
+		"action": "preinst",
+		"run-as": "root"
+	}, {
+		"action": "postinst",
+		"run-as": "root"
+	}, {
+		"action": "preuninst",
+		"run-as": "root"
+	}, {
+		"action": "postuninst",
+		"run-as": "root"
+	}, {
+		"action": "preupgrade",
+		"run-as": "root"
+	}, {
+		"action": "postupgrade",
+		"run-as": "root"
+	}, {
+		"action": "start",
+		"run-as": "root"
+	}, {
+		"action": "stop",
+		"run-as": "root"
+	}]
 }
-
 ```
 
 In `SERVICE_SETUP`, execute application specific startup command:
