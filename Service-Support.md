@@ -49,7 +49,7 @@ In any case, `scripts/service-setup` is generated from package variables and
 ## Package migration
 
 For package that has been built without this new support, refer to
-[migration guidelines|Package-Migration].
+[[migration guidelines|Package-Migration]].
 
 ## Reference documentation
 

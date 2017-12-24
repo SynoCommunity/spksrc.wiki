@@ -7,7 +7,7 @@ Support has only been testing on DSM 5 and 6 and relies on availability of
 - `synoshare`
 - `synoacltool`
 
-Please first refer to [complete documentation|Service-Support].
+Please first refer to [[complete documentation|Service-Support]].
 
 ## Common actions
 
