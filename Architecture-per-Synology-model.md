@@ -15,8 +15,11 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **rtd1296 (armv8)**
 * **x18 Series**
-    * DS418j - synology_rtd1296_ds418j
+    * DS418j - synology_rtd1293_ds418j
     * DS418 - synology_rtd1296_ds418
+    * DS218 - synology_rtd1296_ds218
+    * DS218play - synology_rtd1296_ds218play
+    * DS118 - synology_rtd1296_ds118
 
 **grantley (x86_64)**
 * **x17 Series**
