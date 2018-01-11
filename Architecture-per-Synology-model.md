@@ -10,6 +10,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 **apollolake (x86_64)**
 * **x18 Series**
     * DS218+
+    * DS418play
     * DS718+
     * DS918+
 
