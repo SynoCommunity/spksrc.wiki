@@ -7,6 +7,11 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 **Models not yet identified**
 
+**broadwellnk (x86_64)**
+* **x18 Series**
+    * DS3018xs
+    * FS1018
+
 **apollolake (x86_64)**
 * **x18 Series**
     * DS218+
