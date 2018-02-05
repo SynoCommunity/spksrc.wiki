@@ -6,3 +6,4 @@
 * [Subliminal](https://github.com/SynoCommunity/spksrc/blob/master/spk/subliminal/src/app/help/enu/index.html)
 * [Duplicity](https://github.com/SynoCommunity/spksrc/wiki/Duplicity)
 * [Mosquitto](https://github.com/SynoCommunity/spksrc/wiki/FAQ-Mosquitto)
+* [FFmpeg](https://github.com/SynoCommunity/spksrc/wiki/FAQ-FFmpeg)
