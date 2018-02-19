@@ -272,7 +272,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RT2600ac - synology_ipq806x_rt2600ac
 
 
-### northstarplus**
+### northstarplus
 * **RT Series**
     * RT1900ac - synology_northstarplus_rt1900ac
 
