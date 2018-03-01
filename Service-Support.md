@@ -216,6 +216,18 @@ variables in `SERVICE_SETUP` script:
 
 ## Run service process in background
 
+In `service-setup.sh`, set `SVC_BACKGROUND=y` in addition to `SERVICE_COMMAND`
+to get it started as background process (from shell thanks to `&`)
+
+In case process is not able to write its own PID in a file thanks to command
+line option, then set also `SVC_WRITE_PID=y` so that generic
+`start-stop-status` script generates `PID_FILE` itself. This option only make
+sense if `SVC_BACKGROUND=y` is set.
+
+
+## Custom service process startup
+
+
 In case application binary does not support background execution, a work-around
 is to execute command from `service_prestart` instead of setting
 `SERVICE_COMMAND`. This prevents to create an additional script to do so.
@@ -306,3 +318,14 @@ service_prestart ()
     ${COMMAND} >> ${LOG_FILE} 2>&1
 }
 ```
+
+
+## Service running thanks to BusyBox `start-stop-daemon`
+
+It is possible to replace generic `start-stop-status` support by usage of
+BusyBox `start-stop-daemon` (for instance provided by Python package).
+
+In package `Makefile`, provide following variables:
+* `SERVICE_EXE` is process executable absolute path
+* `SERVICE_OPTIONS` is optional set of command line options to pass to process
+* Do not set `SERVICE_COMMAND`

@@ -53,3 +53,29 @@ service_postinst ()
 ```
 
 Example with `mosquitto` update PR: #3025
+
+
+## Application storage locations
+
+As a generic principal, application must produce files to user in DSM share
+folder configured thanks to `SERVICE_WIZARD_SHARE` wizard variable or
+`SHARE_PATH` in `SERVICE_SETUP` script.
+
+By defaults, `var` folder is expected to be the only package location where
+application can write its log, configuration or any other content.
+
+Generic installer handles backup and restore process for `var` content
+only. Other location content is discard by DSM upgrade process which simply
+consists in an uninstall/install sequence with additional `preupgrade` and
+`postupgrade` scripts.
+
+In case an application write any persistent content out of `var` because
+locations cannot be configured, please select either of these options:
+
+* Create target folder in `var` and use `service_postinst` to create
+  symbolic links from original location
+
+* Extend `service_postinst` function to set proper permission and
+  backup/restore process with `service_preupgrade` and `service_postupgrade` to
+  handle modified files out of `var`.
+
