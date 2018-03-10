@@ -24,10 +24,10 @@ of file leaking in case of security hole or misconfiguration.
 
 Access to content is control thanks to group permissions.
 
-- Technical or protocol applications will have no group membership, prevent
+- Technical or protocol applications will have no group membership, preventing
   access to publicly accessible content.
 
-- Producer application (download) will write files to dedicated folders with
+- Producer application (downloader) will write files to dedicated folders with
   permissions granted thanks to "output groups" (`sc-download` and `users` by
   default)
 
@@ -35,8 +35,11 @@ Access to content is control thanks to group permissions.
   from folders granted thanks to "input groups" (`sc-download` and `users` by
   default)
 
+- If an application mixes these two roles, both "input groups" and "ouput
+  groups" can be configured seperately.
+
 For advanced usages, wizard step proposed package installer to adapt default
-"input groups" and/or "output groups" list, like removing `users` or tune per
+"input groups" and/or "output groups" lists, like removing `users` or tune per
 application group membership.
 
 
@@ -45,12 +48,15 @@ application group membership.
 Package will create standard `sc-download` group for media/content related
 applications.
 
-Because of transition from previous situtation, applications are enlisted in
-both `sc-download` and `users` groups by defaults.
+Because of transition from previous situtation, installation wizard proposes to
+enlist application in both `sc-download` and `users` groups by defaults.
 
-If `users` group is not granted for some applications, DSM administrators can
+If `users` group is not granted for some applications, DSM administrator can
 enlist human user accounts in `sc-download` from DSM Control Panel Groups, for
 them to gain access to files written by these applications.
+
+If `users` group is not part of an application "input group", DSM administrator
+can apply application specific group to folders it expects to browse and read.
 
 
 ## Advanced usage
