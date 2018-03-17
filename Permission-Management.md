@@ -65,3 +65,21 @@ For any parent folder, up to Shared Folder root, add a permission with
 
 ![Folder parent permission in File Station](files/Permissions_FileStation_ParentFolder.png "Folder parent permission in File Station")
 
+## Troubleshooting
+
+Please refer to [Synology documentation: How to manage ACL settings](https://www.synology.com/en-global/knowledgebase/DSM/tutorial/File_Sharing/How_to_manage_ACL_settings_on_your_Synology_NAS)
+
+### Enable ACL support
+
+For Share Folder created with DSM version before DSM 5, it is required to
+convert file system to support ACL.
+
+If Action "Convert to Windows ACL" is available for your Share Folder and you
+expect SynoCommunity applications to access them, then proceed with conversion
+wizard before granting permissions to `sc-download` group.
+
+![Control Panel Shared Folder Actions](files/ControlPanel_SharedFolder_Convert.jpg "Control Panel Shared Folder Actions")
+
+![Shared Folder Conversion Wizard](files/SharedFolder_Conversion_Wizard.jpg "Shared Folder Conversion Wizard")
+
+![Shared Folder Conversion Warning](files/SharedFolder_Conversion_Warning.jpg "Shared Folder Conversion Warning")
