@@ -15,7 +15,7 @@ Here is this *work-in-progress* package list:
 ## Publish
 
 Following packages requires to be built and published for both DSM 5.2 and DSM
-6.1 because of C++ and distinct libstd++ versions:
+6.1 because of C++ and incompatible `libstdc++` versions:
 
 * mono
 * ffmpeg
