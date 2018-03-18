@@ -1,4 +1,4 @@
-- [Home]  
+- [[Home]]
 - [Packages](Package-Documentation-Index)
   - [[Adminer]]
   - [[Comskip]]
