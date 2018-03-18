@@ -131,33 +131,16 @@ Both generic `installer` and `start-stop-status` scripts source `service-setup`
 script which is generated aggregating following variables and `SERVICE_SETUP`
 script if set in `spk` `Makefile`
 
-`GROUP` and `SHARE_PATH` are set from wizard variable names declared in
-Makefile variables `SERVICE_WIZARD_GROUP` and `SERVICE_WIZARD_SHARE`
+`GROUP` and `SHARE_PATH` can be set from wizard variable names declared in
+Makefile variables `SERVICE_WIZARD_GROUP` and `SERVICE_WIZARD_SHARE` or
+enforced in `SERVICE_SETUP` script.
 
-```
-# Base service USER to run background process prefixed according to DSM
-USER="demoservice"
-PRIV_PREFIX=sc-
-SYNOUSER_PREFIX=svc-
-if [ ${SYNOPKG_DSM_VERSION_MAJOR} -lt 6 ]; then EFF_USER="${SYNOUSER_PREFIX}${USER}"; else EFF_USER="${PRIV_PREFIX}${USER}"; fi
+When an application requires a storage location, use `SHARE_PATH` and
+`GROUP=sc-download`
 
-# Group name from UI if provided
-if [ -n "${wizard_group}" ]; then GROUP="${wizard_group}"; fi
+Open `work-ARCH-TC/scripts/service-setup` to read generated content if
+interested in.
 
-# Share download location from UI if provided
-if [ -n "${wizard_download_dir}" ]; then SHARE_PATH="${wizard_download_dir}"; fi
-
-# Service port
-SERVICE_PORT=8888
-# start-stop-status script redirect stdout/stderr to LOG_FILE
-LOG_FILE="${SYNOPKG_PKGDEST}/var/${SYNOPKG_PKGNAME}.log"
-
-# Service command has to deliver its pid into PID_FILE
-PID_FILE="${SYNOPKG_PKGDEST}/var/${SYNOPKG_PKGNAME}.pid"
-
-# Service command to execute (either with shell or as is)
-SERVICE_COMMAND="${SYNOPKG_PKGDEST}/bin/demoservice.sh ${SERVICE_PORT} ${PID_FILE}"
-```
 
 #### Installer
 
@@ -205,12 +188,21 @@ Process standard output and error streams are aggregated into log file
 `/var/packages/${SPK_NAME}/target/var/${SPK_NAME}.log` which is readable thanks
 to Package Center "View Log" package action.
 
+#### Logging
+
 Script is verbose by default. This behavior can be switched off setting
 variables in `SERVICE_SETUP` script:
 - `SVC_NO_REDIRECT=y` prevents process streams to be collected in package log
 - `SVC_QUIET=y` prevents logging start/stop date and action
 - `SVC_KEEP_LOG=y` prevent log content to be cleared before each startup
+
+#### Advanced tuning options
+
+Following options can be set in `SERVICE_SETUP` script:
+
 - `SERVICE_SHELL` can be used to replace default `/bin/sh` on DSM 5 only
+- `SVC_WAIT_TIMEOUT` is the delay for script to wait for `PID_FILE` to appear
+  at process startup (and disappear when stopping). Default value is 20 seconds
 
 # Advanced use cases
 

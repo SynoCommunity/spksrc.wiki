@@ -94,3 +94,18 @@ Make sure you have set the path correctly, or use the full path to the binary. F
 Examples:
 * `PATH=/usr/local/git/bin:$PATH git`
 * `/usr/local/git/bin/git`
+
+### How to query package status from command line?
+
+Recommended option is `synopkg status packagename`
+
+If you find it too slow to answer, here is a more technical work-around:
+
+```
+SYNOPKG_PKGNAME="packagename"
+SYNOPKG_PKGDEST=/var/packages/${SYNOPKG_PKGNAME}/target
+SYNOPKG_DSM_VERSION_MAJOR=6
+export SYNOPKG_PKGNAME SYNOPKG_PKGDEST SYNOPKG_DSM_VERSION_MAJOR
+/var/packages/${SYNOPKG_PKGNAME}/scripts/start-stop-status status
+```
+

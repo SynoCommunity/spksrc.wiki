@@ -22,6 +22,7 @@ Following packages requires to be built and published for both DSM 5.2 and DSM
 * chromaprint
 * mediainfo
 * Sonarr/Radarr because of embedded mediainfo dependency
+* Deluge because of Boost
 
 ## Constraints
 

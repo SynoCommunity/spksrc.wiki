@@ -67,7 +67,7 @@ For any parent folder, up to Shared Folder root, add a permission with
 
 ## Troubleshooting
 
-Please refer to [Synology documentation: How to manage ACL settings](https://www.synology.com/en-global/knowledgebase/DSM/tutorial/File_Sharing/How_to_manage_ACL_settings_on_your_Synology_NAS)
+For more details, please refer to [Synology documentation: How to manage ACL settings](https://www.synology.com/en-global/knowledgebase/DSM/tutorial/File_Sharing/How_to_manage_ACL_settings_on_your_Synology_NAS)
 
 ### Enable ACL support
 
