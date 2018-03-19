@@ -1,6 +1,7 @@
 * [Adminer](https://github.com/SynoCommunity/spksrc/wiki/Adminer)
 * [Comskip](https://github.com/SynoCommunity/spksrc/wiki/Comskip)
 * [Debian Chroot](https://github.com/SynoCommunity/spksrc/wiki/Debian-Chroot)
+* [Gentoo Chroot](https://rawgit.com/SynoCommunity/spksrc/master/spk/gentoo-chroot/src/app/help/enu/index.html)
 * [HAProxy](https://rawgit.com/SynoCommunity/spksrc/master/spk/haproxy/src/app/help/enu/index.html)
 * [Firefox Sync Server 1.5](https://github.com/SynoCommunity/spksrc/wiki/Firefox-Sync-Server-1.5)
 * [Subliminal](https://rawgit.com/SynoCommunity/spksrc/master/spk/subliminal/src/app/help/enu/index.html)
