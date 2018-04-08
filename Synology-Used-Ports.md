@@ -7,7 +7,7 @@ FTP | TCP | 20, 21, 55536, 55537
 SSH | TCP | 22
 Telnet | TCP | 23
 SMTP | TCP | 25
-DNS | UDP | 53
+DNS | Both | 53
 DHCP | UDP | 67-68
 TFTP | TCP | 69
 HTTP | TCP | 80
