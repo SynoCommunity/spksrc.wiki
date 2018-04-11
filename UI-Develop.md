@@ -18,3 +18,5 @@ UI Develop is shipped with a default UI to help you with the basis. You should o
 3. You can start editing stuff here and see the result directly in DSM after a full reload of the page (pressing CTRL+R).
 
 *Note:* Firefox is fine for that, I tried Chromium but it fails completely reloading the cache and thus you cannot see latest changes you made.
+
+For the file syntax please see Synology's documentation: https://developer.synology.com/developer-guide/synology_package/WIZARD_UIFILES.html
