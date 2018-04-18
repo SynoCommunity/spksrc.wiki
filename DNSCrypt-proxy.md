@@ -22,17 +22,18 @@ If you don't have the DNS Server package installed and DHCP is off (if you are d
 
 If you installed DNSCrypt-proxy on a router or you have DHCP is enabled than you have the option of making all local network devices point to DNSCrypt-proxy. Unfortunately there is to GUI way to do this at the moment. If you still like to continue here are the instructions:
 
-* Make sure that DNSCrypt-proxy is listening on the localhost IP: `127.0.0.1` and is on a port higher than 1024
 * [Enable ssh](https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/admin_services#t1_1)
 * ssh into the device
   * `ssh root@192.168.1.1`
 * Modify dhcpd.config / dnsmasq (you have 2 options)
   * Add `127.0.0.1#{Port-Number}` to the `/etc/dhcpd/dhcpd.conf` file (forward queries)
     * `echo 'server=127.0.0.1#1054' >> /etc/dhcpd/dhcpd-custom-custom.conf` 
-    * `echo 'enable="yes"' > /etc/dhcpd/dhcpd-custom-custom.info` 
+    * `echo 'enable="yes"' > /etc/dhcpd/dhcpd-custom-custom.info`
+    * Make sure that DNSCrypt-proxy is listening on the localhost IP: `127.0.0.1` and is on a port higher than 1024
   * Or add `port=0` to the `/etc/dhcpd/dhcpd.conf` file (free port 53 and set dnscrypt-proxy to run on this port as root)
     * `echo 'port=0' >> /etc/dhcpd/dhcpd-custom-custom.conf` 
-    * `echo 'enable="yes"' > /etc/dhcpd/dhcpd-custom-custom.info` 
+    * `echo 'enable="yes"' > /etc/dhcpd/dhcpd-custom-custom.info`
+    * Make sure that DNSCrypt-proxy is listening on LAN IP: e.g. `192.168.1.1` or `0.0.0.0` and is on port 53
 * Restart dnsmasq
   * `ps | grep /etc/dhcpd/dhcpd.conf`
   * `kill {Process ID}`
