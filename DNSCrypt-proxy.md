@@ -36,7 +36,7 @@ If you installed DNSCrypt-proxy on a router or you have DHCP is enabled than you
     * Make sure that DNSCrypt-proxy is listening on LAN IP: e.g. `192.168.1.1` or `0.0.0.0` and is on port 53
 * Restart dnsmasq
   * Change any setting in the Local Network tab in the Network Center and hit apply
-  * Start/Restart DNSCrypt-proxy
+* Start/Restart DNSCrypt-proxy
 
 ## Network devices configuration
 
