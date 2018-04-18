@@ -35,9 +35,7 @@ If you installed DNSCrypt-proxy on a router or you have DHCP is enabled than you
     * `echo 'enable="yes"' > /etc/dhcpd/dhcpd-custom-custom.info`
     * Make sure that DNSCrypt-proxy is listening on LAN IP: e.g. `192.168.1.1` or `0.0.0.0` and is on port 53
 * Restart dnsmasq
-  * `ps | grep /etc/dhcpd/dhcpd.conf`
-  * `kill {Process ID}`
-  * `dnsmasq --strict-order --user=root --cache-size=200 --conf-file=/etc/dhcpd/dhcpd.conf --pid-file=/var/run/dhcp-server.pid --dhcp-lease-max=2147483648 -K`
+  * Change any setting in the Local Network tab in the Network Center.
   * Start/Restart DNSCrypt-proxy
 
 ## Network devices configuration
