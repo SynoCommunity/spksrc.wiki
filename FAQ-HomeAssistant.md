@@ -1,8 +1,6 @@
 # SynoCommunity package Home Assistant specific FAQ
 
-As requirements, enable SSH service to gain access to your system:
-- In Control Panel, section "Terminal and SNMP", check "Enable SSH service" and Apply
-- Synology KB: [How to login to DSM with root permission via SSH Telnet](https://www.synology.com/en-us/knowledgebase/DSM/tutorial/General/How_to_login_to_DSM_with_root_permission_via_SSH_Telnet)
+As requirements, [enable SSH service](FAQ-ssh) to gain access to your system:
 
 Installation of `nano` is recommended for beginners: https://synocommunity.com/package/nano
 
