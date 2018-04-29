@@ -44,4 +44,10 @@ You would need to satisfy dependencies first. If your service needs others runni
 * Create the SSH Server entry with: `INSERT INTO services VALUES ('0', 'SSHD', '/etc/init.d/ssh','ps -p $(cat /var/run/sshd.pid)');`
 * Verify with: `SELECT * FROM services;`
 
+[** rmarabini note: for me the right insert comamnd was: 
+
+> INSERT INTO services VALUES ('0', 'SSHD', '/etc/init.d/ssh start','ps -p $(ps  aux | grep -e /usr/sbin/sshd  | grep -v grep | tr -s " " | cut -d " " -f2)');
+
+]
+
 Proceed likewise with additional services to start. Don’t forget to raise the row ID (`0` in the example above) for each entry. Double check the status command; if it does not return a valid process number, the chroot app WILL hang. To verify services, stop and start the chroot app via the Synology Package Center.
