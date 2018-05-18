@@ -107,8 +107,8 @@ provide its own `conf/privilege` file as far as `CONF_DIR` variable is set.
 
 #### Worker: service configuration for port
 
-`conf/resource/SPK_NAME.sc` is generated except if `FWPORTS_FILE` is provide in
-Makefile. By defaults, it configure `SERVICE_PORT` as tcp with port forwarding
+`conf/resource/SPK_NAME.sc` is generated except if `FWPORTS` is provided in the
+Makefile. By default, it configures `SERVICE_PORT` as tcp with port forwarding
 enabled.
 
 ```
@@ -120,7 +120,7 @@ dst.ports="SERVICE_PORT/tcp"
 ```
 
 If that default behaviour do not suit your need (for instance to declare two
-ports), provide a package specific file relative path as `FWPORTS_FILE`
+ports), provide a package specific file relative path as `FWPORTS`
 variable. File is then copied as `conf/resource/SPK_NAME.sc` and handled by
 `installer` script as standard one.
 
