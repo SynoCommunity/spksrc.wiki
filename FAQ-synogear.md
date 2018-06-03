@@ -1,4 +1,4 @@
-# Synology synogear FAQ
+# Synology synogear "Diagnosis Tool" FAQ
 
 This does not concern a SynoCommunity package but diagnostic tools provided by Synology. Reference in German is available at: http://www.synology-wiki.de/index.php/Synogear:_weitere_Tools
 

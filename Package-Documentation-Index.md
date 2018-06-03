@@ -8,4 +8,5 @@
 * [Duplicity](Duplicity)
 * [Mosquitto](FAQ-Mosquitto)
 * [FFmpeg](FAQ-FFmpeg)
-* [Synology synogear](FAQ-synogear)
+* [Synology synogear "Diagnosis Tool"](FAQ-synogear)
+* [DNSCrypt-proxy](FAQ-DNSCrypt-proxy)
