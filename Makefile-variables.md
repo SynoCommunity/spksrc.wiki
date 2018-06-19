@@ -43,7 +43,7 @@ Variable name|Explanation|Example
 `FIRMWARE`|The minimum DSM version|`FIRMWARE = 4.3-3776`
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
 `MAINTAINER`|The creator of the package or current maintainer|`MAINTAINER = Diaoul`
-`DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported|`DESCRIPTION = "Description of app"`, `DESCRIPTION_FRE = "Description of app in French"`
+`DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Quotes and parentheses must be escaped by backslash. |`DESCRIPTION = It\'s a \"great\" package`, `DESCRIPTION_FRE = C\'est un \"super\" package in French`
 `ADMIN_PORT`|Port for web based management interface of package|`ADMIN_PORT = 9091`
 `RELOAD_UI`| |`RELOAD_UI = yes`
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
