@@ -31,8 +31,8 @@ Access to content is controlled thanks to `sc-download` group ACL permissions.
   to publicly accessible content.
 
 - "Producer" application like downloaders are configured to write in dedicated
-  folders (recommended to be located in a Shared Folder) which is configured
-  with `sc-download` group permission.
+  folders (located necessarily in an ACL-enabled Shared Folder) which is
+  configured with `sc-download` group permission.
 
 - "Consumer" application like indexer, media reader... can read folders thanks
   to `sc-download` group permission (or `sc-media`, refer to application
@@ -71,7 +71,7 @@ For any parent folder, up to Shared Folder root, add a permission with
 
 For more details, please refer to [Synology documentation: How to manage ACL settings](https://www.synology.com/en-global/knowledgebase/DSM/tutorial/File_Sharing/How_to_manage_ACL_settings_on_your_Synology_NAS)
 
-SynoCommunity packages now requires ACL support to access DSM Shared
+SynoCommunity packages now require ACL support to access DSM Shared
 Folders. ACL is a file system permission management concept which is not
 limited to "Windows ACL" or "Samba / CIFS remote access".
 
