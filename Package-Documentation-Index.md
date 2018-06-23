@@ -10,3 +10,4 @@
 * [FFmpeg](FAQ-FFmpeg)
 * [Synology synogear "Diagnosis Tool"](FAQ-synogear)
 * [DNSCrypt-proxy](FAQ-DNSCrypt-proxy)
+* [SickBeard-custom](FAQ-SickBeard-custom)
