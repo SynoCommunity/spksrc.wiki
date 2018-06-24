@@ -266,12 +266,12 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 # Models no longer recieving packages updates
 
-### ipq806x
+### ipq806x (ARMv7)
 * **RT Series**
     * RT2600ac - synology_ipq806x_rt2600ac
 
 
-### northstarplus
+### northstarplus (ARMv7)
 * **RT Series**
     * RT1900ac - synology_northstarplus_rt1900ac
 
