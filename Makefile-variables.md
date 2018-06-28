@@ -26,6 +26,7 @@ Variable name|Explanation|Example
 
 
 ## Available Variables in spk/ Makefiles
+
 Variable name|Explanation|Example
 -----------------------|-----------|----
 `SPK_NAME`|Package name|`SPK_NAME = deluge`
@@ -33,28 +34,47 @@ Variable name|Explanation|Example
 `SPK_REV`|Package Revision number. Starts at `1`, goes up 1 for every subsequent release|`SPK_REV = 5`
 `SPK_ICON`|Icon to be used in DSM|`SPK_ICON = src/deluge.png`
 `DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`|`DSM_UI_DIR = app`
-`BETA`|Marks a package as beta|`BETA=1`
+`BETA`|Marks a package as beta. Remove variable if not|`BETA=1`
+`REPORT_URL`|Link to beta package feedback submission. In `local.mk`|`REPORT_URL = https://github.com/SynoCommunity/spksrc/issues`
 `ARCH`|Sets the arch to the specified value. Omitting a value sets `noarch`|`ARCH = `
 `BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.|`BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel`
 `DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
-`WHEELS`|See [Using Python wheels](https://github.com/SynoCommunity/spksrc/wiki/Using-wheels-to-distribute-Python-solutions)|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
+`WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-solutions)|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
 `SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python>=2.7.6-8"`
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.0`
-`FIRMWARE`|The minimum DSM version|`FIRMWARE = 4.3-3776`
+`FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
+`OS_MIN_VERS`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VERS = 6.2-23739`
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
 `MAINTAINER`|The creator of the package or current maintainer|`MAINTAINER = Diaoul`
 `DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Quotes and parentheses must be escaped by backslash. |`DESCRIPTION = It\'s a \"great\" package`, `DESCRIPTION_FRE = C\'est un \"super\" package in French`
 `ADMIN_PORT`|Port for web based management interface of package|`ADMIN_PORT = 9091`
+`ADMIN_PROTOCOL`|Protocol for web based management interface. Optional|`ADMIN_PROTOCOL = http`
+`ADMIN_URL`|URL context for web based management interface. Optional|`ADMIN_URL = /`
 `RELOAD_UI`| |`RELOAD_UI = yes`
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
 `CHANGELOG`|For every SPK_REV, a changelog is added|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br>2. Second entry"`
 `HOMEPAGE`|Software homepage|`HOMEPAGE = http://www.transmissionbt.com`
 `LICENSE`|Software license|`LICENSE  = GPLv2/GPLv3`
 `WIZARDS_DIR`|Location of the wizard files|`WIZARDS_DIR = src/wizard`
-`INSTALLER_SCRIPT`|Location of the installer script|`INSTALLER_SCRIPT = src/installer.sh`
-`SSS_SCRIPT`|Location of the start-stop-script|`SSS_SCRIPT = src/dsm-control.sh`
-`FWPORTS`|Location of service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
-`INSTALL_PREFIX`| |`INSTALL_PREFIX = /usr/local/$(SPK_NAME)`
-`POST_STRIP_TARGET`| |`POST_STRIP_TARGET = deluge_extra_install`
+`CONF_DIR`|Location of the conf/ directory to include in package|`CONF_DIR = src/conf`
+`STARTABLE`|Required. Declares if package starts a service|`STARTABLE = no`
+`SERVICE_USER`|Runtime user account for [generic service support](Service-Support). `auto` is recommended|`SERVICE_USER=auto`
+`SERVICE_SETUP`|Shell script functions and variables for package [specific installation or service startup/stop process](Service-Support). Is not DSM `start-stop-status` script|`SERVICE_SETUP = src/service-setup.sh`
+`SERVICE_PORT`|TCP port of [generic service support](Service-Support) for firewall and DSM shortcut. May be identical to `ADMIN_PORT`|`SERVICE_PORT = $(ADMIN_PORT)`
+`SERVICE_PORT_TITLE`|Protocol name for firewall interface. Default is package name|`SERVICE_PORT_TITLE=imaps`
+`SERVICE_PORT_PROTOCOL`|Protocol for DSM shortcut. Default is `http`|`SERVICE_PORT_PROTOCOL=https`
+`SERVICE_PORT_URL`|URL context path to access application from DSM shortcut. Default is `/`|`SERVICE_PORT_URL=/myapp`
+`SERVICE_PORT_ALL_USERS`|Grant access to DSM shortcut for all users. Default is `true`|`SERVICE_PORT_ALL_USERS = true`
+`NO_SERVICE_SHORTCUT`|Prevents DSM shortcut generation if set, when `SERVICE_PORT` does not provide http|`NO_SERVICE_SHORTCUT = true`
+`SERVICE_WIZARD_SHARE`|Variable name from wizard which holds service storage on Shared Folder|`SERVICE_WIZARD_SHARE = wizard_share`
+`SERVICE_WIZARD_GROUP`|Variable name from wizard which holds group name which controls service permissions to files on Shared Folder|`SERVICE_WIZARD_GROUP = wizard_group`
+`SERVICE_COMMAND`|Service complete command line to fork with [generic service support](Service-Support)|`SERVICE_COMMAND = $${SYNOPKG_PKGDEST}/bin/myservice --port $${SERVICE_PORT}`
+`SERVICE_EXE`|Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
+`SERVICE_OPTIONS`|Process options for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_OPTIONS = --configuration $${SYNOPKG_PKGDEST}/var/myservice.conf --port $${SERVICE_PORT}`
+`INSTALLER_SCRIPT`|Location of package specific installer script. Replace generic installer|`INSTALLER_SCRIPT = src/installer.sh`
+`SSS_SCRIPT`|Location of package specific DSM `start-stop-status`|`SSS_SCRIPT = src/dsm-control.sh`
+`FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
+`INSTALL_PREFIX`|Override default binary install prefix location|Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target`
+`POST_STRIP_TARGET`| |`POST_STRIP_TARGET = deluge_extra_post_strip`
 `include`| |`include ../../mk/spksrc.spk.mk`
 
