@@ -106,7 +106,13 @@ make publish-arch-qoriq-5.2 publish-arch-x64-5.2 publish-arch-evansport-5.2 publ
      publish-arch-comcerto2k-5.2 publish-arch-monaco-5.2 publish-arch-ppc853x-5.2 publish-arch-rtd1296-6.1
 ```
 
-Just after publish, install or upgrade package from DSM Package Center to confirm package is properly signed
+After publish, go into repository:
+- login at https://synocommunity.com/login
+- check all builds are available https://synocommunity.com/admin/buildview/
+- activate the Build required for your test system
+- install and/or upgrade package from DSM Package Center to confirm package is properly signed
+- if KO, deactivate your build and investigate
+- if OK, active package Version https://synocommunity.com/admin/versionview/
 
 
 #### Optional: DSM 5.2 binaries incompatible with DSM 6.1
@@ -130,7 +136,7 @@ make publish-arch-qoriq-6.1 publish-arch-x64-6.1 publish-arch-evansport-6.1 publ
      publish-arch-comcerto2k-6.1 publish-arch-monaco-6.1 publish-arch-rtd1296-6.1
 ```
 
-After publish, install package from Package Center.
+After publish, activate your build to install package from Package Center, and if OK activate package Version.
 
 #### Specific process
 
