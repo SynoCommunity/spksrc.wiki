@@ -31,6 +31,8 @@ On routers you need to download the spk file for the correct [architecture](http
 
 ## Optional: Test that everything is working as expected.
 
+Also see the dnscrypt-proxy wiki on the topic. [Checking that your DNS traffic is encrypted and authenticated](https://github.com/jedisct1/dnscrypt-proxy/wiki/Checking#checking-that-your-dns-traffic-is-encrypted-and-authenticated)
+
 To see which servers are resolving your queries you can visit [dnsleaktest.com](https://www.dnsleaktest.com)
 
 If you prefer the command line you can use `dig whoami.akamai.net`, `drill resolver.dnscrypt.org` or `nslookup whoami.ultradns.net` to find out which resolver is currently in use. 
