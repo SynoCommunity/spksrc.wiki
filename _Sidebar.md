@@ -7,7 +7,7 @@
   - [FFmpeg](FAQ-FFmpeg)
   - [FFsync](Firefox-Sync-Server-1.5)
   - [Mosquitto](FAQ-Mosquitto)
-  - [DNSCrypt proxy](FAQ-DNSCrypt-proxy)
+  - [DNSCrypt-proxy](FAQ-DNSCrypt-proxy)
 - Concepts
   - [Users and Permissions](Permission-Concept)
   - [Permission Management](Permission-Management)
