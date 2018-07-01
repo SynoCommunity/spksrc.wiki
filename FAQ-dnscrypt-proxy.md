@@ -1,5 +1,5 @@
 ## Introduction
-[DNSCrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy) is a DNS proxy that implements the [dnscrypt](https://dnscrypt.info/protocol) and [DNS-over-HTTPS (doh)](https://tools.ietf.org/html/draft-ietf-doh-dns-over-https) protocols
+[dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy) is a DNS proxy that implements the [dnscrypt](https://dnscrypt.info/protocol) and [DNS-over-HTTPS (doh)](https://tools.ietf.org/html/draft-ietf-doh-dns-over-https) protocols
 
 ## Installation
 
@@ -23,7 +23,7 @@ On routers you need to download the spk file for the correct [architecture](http
 ![](https://user-images.githubusercontent.com/5497998/39400963-bc7436a4-4b7d-11e8-86ad-2c4835b5733b.png)
 
 - **Generate Blacklist**: will fetch provided lists and update the var/blacklist.txt file using the [generate-domains-blacklist.py](https://github.com/jedisct1/dnscrypt-proxy/wiki/Public-blacklists) script
-- **Save**: Saves the file to disk. You need to manually restart DNSCrypt-proxy to apply changes
+- **Save**: Saves the file to disk. You need to manually restart dnscrypt-proxy to apply changes
 
 ## Optional: Network devices configuration
 
@@ -35,7 +35,7 @@ To see which servers are resolving your queries you can visit [dnsleaktest.com](
 
 If you prefer the command line you can use `dig whoami.akamai.net`, `drill resolver.dnscrypt.org` or `nslookup whoami.ultradns.net` to find out which resolver is currently in use. 
 
-Using the output the `SERVER` should be the IP address of the device running DNSCrypt-Proxy. The IP address in the `ANSWER SECTION` should be your preferred DNS resolver. Note that on anycast networks like `1.1.1.1` or `8.8.8.8` the IPs will differ and can checked by the [ASN](https://iptoasn.com/)
+Using the output the `SERVER` should be the IP address of the device running dnscrypt-proxy. The IP address in the `ANSWER SECTION` should be your preferred DNS resolver. Note that on anycast networks like `1.1.1.1` or `8.8.8.8` the IPs will differ and can checked by the [ASN](https://iptoasn.com/)
 
 Example:
 ```
