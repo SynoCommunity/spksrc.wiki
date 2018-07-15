@@ -74,6 +74,13 @@ Heavy packages with C++ compatibliity issue may not be published systematically
 for DSM 5.2 - for instance `ffmpeg`, `chromaprint`... we may wait for user
 specific DSM 5.2 request to publish these variants.
 
+For some low memory applications, often command lines, interesting for SRM
+users, it is possible to upload packages in repository with targets
+`publish-arch-northstarplus-1.1 publish-arch-ipq806x-1.1`. As SRM has no
+"custom repository" support in Package Center, users have to download package
+from https://synocommunity.com/packages and install it manually.
+
+
 ### Build
 
 Generate package with following Make targets, with `-j 6` or more if you have
@@ -82,7 +89,7 @@ enough cores.
 ```
 make arch-qoriq-5.2 arch-x64-5.2 arch-evansport-5.2 arch-88f6281-5.0 arch-alpine-5.2 \
      arch-armada370-5.2 arch-armada375-5.2 arch-armada38x-5.2 arch-armadaxp-5.2 \
-     arch-comcerto2k-5.2 arch-monaco-5.2 arch-ppc853x-5.2 arch-rtd1296-6.1
+     arch-comcerto2k-5.2 arch-monaco-5.2 arch-ppc853x-5.2 arch-rtd1296-6.1 arch-hi3535-6.1
 ```
 
 ### Testing
@@ -103,7 +110,7 @@ try to parallelize, `spkrepo` will not appreciate.
 ```
 make publish-arch-qoriq-5.2 publish-arch-x64-5.2 publish-arch-evansport-5.2 publish-arch-88f6281-5.0 publish-arch-alpine-5.2 \
      publish-arch-armada370-5.2 publish-arch-armada375-5.2 publish-arch-armadaxp-5.2 publish-arch-armada38x-5.2 \
-     publish-arch-comcerto2k-5.2 publish-arch-monaco-5.2 publish-arch-ppc853x-5.2 publish-arch-rtd1296-6.1
+     publish-arch-comcerto2k-5.2 publish-arch-monaco-5.2 publish-arch-ppc853x-5.2 publish-arch-rtd1296-6.1 publish-arch-hi3535-6.1
 ```
 
 After publish, go into repository:
@@ -123,7 +130,7 @@ packages specific for DSM 6.1 and upper:
 ```
 make arch-qoriq-6.1 arch-x64-6.1 arch-evansport-6.1 arch-88f6281-6.1 arch-alpine-6.1 \
      arch-armada370-6.1 arch-armada375-6.1 arch-armada38x-6.1 arch-armadaxp-6.1 \
-     arch-comcerto2k-6.1 arch-monaco-6.1 arch-rtd1296-6.1
+     arch-comcerto2k-6.1 arch-monaco-6.1
 ```
 
 Apply test process either on DSM 6.1 (XPEnology for instance) or DSM 6.2.
@@ -133,7 +140,7 @@ Publish without parallelization:
 ```
 make publish-arch-qoriq-6.1 publish-arch-x64-6.1 publish-arch-evansport-6.1 publish-arch-88f6281-6.1 publish-arch-alpine-6.1 \
      publish-arch-armada370-6.1 publish-arch-armada375-6.1 publish-arch-armada38x-6.1 publish-arch-armadaxp-6.1 \
-     publish-arch-comcerto2k-6.1 publish-arch-monaco-6.1 publish-arch-rtd1296-6.1
+     publish-arch-comcerto2k-6.1 publish-arch-monaco-6.1
 ```
 
 After publish, activate your build to install package from Package Center, and if OK activate package Version.
@@ -146,7 +153,7 @@ libraries linkage (reuse, reduce efforts and bandwidth), as a example with
 before in same working-copy:
 
 ```
-for a in evansport 88f6281 alpine armada370 armada375 armadaxp armada38x comcerto2k monaco rtd1296; do make publish ARCH=$a TCVERSION=6.1; done
+for a in evansport 88f6281 alpine armada370 armada375 armadaxp armada38x comcerto2k monaco rtd1296 hi3535; do make publish ARCH=$a TCVERSION=6.1; done
 ```
 
 Logic is implemented thanks to:
