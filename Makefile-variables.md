@@ -55,7 +55,7 @@ Variable name|Explanation|Example
 `CHANGELOG`|For every SPK_REV, a changelog is added|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br>2. Second entry"`
 `HOMEPAGE`|Software homepage|`HOMEPAGE = http://www.transmissionbt.com`
 `LICENSE`|Software license|`LICENSE  = GPLv2/GPLv3`
-`WIZARDS_DIR`|Location of the wizard files|`WIZARDS_DIR = src/wizard`
+`WIZARDS_DIR`|Location of the [wizard UI files](https://developer.synology.com/developer-guide/synology_package/WIZARD_UIFILES.html)|`WIZARDS_DIR = src/wizard`
 `CONF_DIR`|Location of the conf/ directory to include in package|`CONF_DIR = src/conf`
 `STARTABLE`|Required. Declares if package starts a service|`STARTABLE = no`
 `SERVICE_USER`|Runtime user account for [generic service support](Service-Support). `auto` is recommended|`SERVICE_USER=auto`
