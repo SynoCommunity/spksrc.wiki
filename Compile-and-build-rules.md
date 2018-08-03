@@ -20,8 +20,24 @@ Rule name|Explanation|Example
 `latest-arch-%`<br>`publish-latest-arch-%`|Builds packages for the latest available version of the specified architecture. This rule has no other purpose than to support other rules.|`make latest-arch-bromolow`
 `make dependency-tree`|Generates a list of all dependencies of the package.
 
-# Notes
+## Notes
 - Publishing rules (where `publish-` is prepended to the rule) are used to easily publish packages on a repository after building. To use these rules, `PUBLISH_URL` and `PUBLISH_API_KEY` should be specified in `local.mk`, and publish permissions are needed on the repository.
 - If an architecture is added to [`UNSUPPORTED_ARCHS`](https://github.com/SynoCommunity/spksrc/blob/master/mk/spksrc.cross-cc.mk#L30) in the Makefile, that architecture is skipped during compilation and building. Example: By specifying `UNSUPPORTED_ARCHS = powerpc`, spksrc will show an error when running `make arch-powerpc`.
 - If [`REQUIRED_DSM`](https://github.com/SynoCommunity/spksrc/blob/master/mk/spksrc.cross-cc.mk#L37) is set in the Makefile, older toolchains are skipped during compilation. Example: `REQUIRED_DSM = 5.0` means that packages will not be built with toolchain version 4.3 and older. spksrc will show an error when running `make arch-bromolow-4.3`.
 - To get `<platform>_ARCHES` group aliases available, it is required to `include ../../mk/spksrc.common.mk` before usage in Makefile. Refer to [#2530](https://github.com/SynoCommunity/spksrc/issues/2530#issuecomment-362900443)
+
+## Recommended setup
+
+To publish package, `local.mk` should contain:
+
+```
+PUBLISH_URL=https://api.synocommunity.com
+PUBLISH_API_KEY=<yourkeyfromspkrepo>
+MAINTAINER?=
+MAINTAINER_URL=
+DISTRIBUTOR=SynoCommunity
+DISTRIBUTOR_URL=https://synocommunity.com/
+REPORT_URL=https://github.com/SynoCommunity/spksrc/issues
+SUPPORT_URL=https://github.com/SynoCommunity/spksrc/issues
+DEFAULT_TC=5.2
+```
