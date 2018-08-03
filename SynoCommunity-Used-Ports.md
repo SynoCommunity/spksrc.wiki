@@ -42,7 +42,7 @@ Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
 plexivity | 6060
 BitlBee | 6667 (irc)
 Nzbget | 6789
-Syncthing | tcp/7070 (http gui), udp/22000, udp/21025
+[Syncthing](https://docs.syncthing.net/users/firewall.html) | tcp/8384 (http gui), tcp/22000, udp/21027
 PlexPy Custom | 8010
 Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080
