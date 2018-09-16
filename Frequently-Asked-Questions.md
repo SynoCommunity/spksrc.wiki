@@ -95,11 +95,11 @@ Examples:
 * `PATH=/usr/local/git/bin:$PATH git`
 * `/usr/local/git/bin/git`
 
-### How to query package status or start from command line?
+### How to query package status or start it from command line?
 
-Recommended option is `synopkg status packagename` or `synopkg start packagename`
+Only tested option is `synopkg status packagename` and `synopkg start packagename`
 
-If you find it too slow to answer, here is a more technical work-around:
+If you find `status` too slow to answer, here is a more technical work-around as `root`:
 
 ```
 SYNOPKG_PKGNAME="packagename"
@@ -107,6 +107,5 @@ SYNOPKG_PKGDEST=/var/packages/${SYNOPKG_PKGNAME}/target
 SYNOPKG_DSM_VERSION_MAJOR=6
 export SYNOPKG_PKGNAME SYNOPKG_PKGDEST SYNOPKG_DSM_VERSION_MAJOR
 /var/packages/${SYNOPKG_PKGNAME}/scripts/start-stop-status status
-/var/packages/${SYNOPKG_PKGNAME}/scripts/start-stop-status start
 ```
-
+Notice that because of use of non-privileged service account for most DSM 6 packages, `start` and `stop` cannot be used to same way with `start-stop-status` package script.
