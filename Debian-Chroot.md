@@ -54,10 +54,15 @@ You would need to satisfy dependencies first. If your service needs others runni
 
 > ps aux | grep /path/to/binary | grep -v grep
 
-For the sshd example above:
+Note that this will pick up processes running outside of the chroot as well, so if there is a /path/to/binary on the NAS as well as the chroot then this method will not be accurate, so you may need to do something like, for example, use a fairly innocuous command line parameter so you can differentiate the chroot process from the NAS one, e.g.
 
-> INSERT INTO services VALUES ('0', 'SSHD', '/etc/init.d/ssh start','ps aux | grep /usr/sbin/sshd | grep -v grep');
+> ps aux | grep "/path/to/binary -log-file /var/log/binary.log" | grep -v grep 
 
+The third parameter should also be command which accepts one parameter with the value of "stop" or "start".
+
+For the sshd example:
+
+> INSERT INTO services VALUES ('0', 'SSHD', '/etc/init.d/ssh','ps aux | grep /usr/sbin/sshd | grep -v grep');
 ]
 
 Proceed likewise with additional services to start. Don’t forget to raise the row ID (`0` in the example above) for each entry. Double check the status command; if it does not return an exit code of 0 for a running service or 1 for a stopped service, the chroot app WILL hang. To verify services, stop and start the chroot app via the Synology Package Center.
