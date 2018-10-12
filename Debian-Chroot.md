@@ -50,7 +50,7 @@ You would need to satisfy dependencies first. If your service needs others runni
 
 ]
 
-[** snaunton note: regarding rmarabini note above, ps -p  is not valid on current DSM (6.2), if it ever was, so if it works it is a fluke. An easy way of returning an exit code of 0 for a running or 1 for a non-running process is to use:
+[** snaunton note: regarding rmarabini note above, an easy way of returning an exit code of 0 for a running or 1 for a non-running process is just to use:
 
 > ps aux | grep /path/to/binary | grep -v grep
 
