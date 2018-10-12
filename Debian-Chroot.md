@@ -63,6 +63,7 @@ The third parameter should also be command which accepts one parameter with the 
 For the sshd example:
 
 > INSERT INTO services VALUES ('0', 'SSHD', '/etc/init.d/ssh','ps aux | grep /usr/sbin/sshd | grep -v grep');
+
 ]
 
 Proceed likewise with additional services to start. Don’t forget to raise the row ID (`0` in the example above) for each entry. Double check the status command; if it does not return an exit code of 0 for a running service or 1 for a stopped service, the chroot app WILL hang. To verify services, stop and start the chroot app via the Synology Package Center.
