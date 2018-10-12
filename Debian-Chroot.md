@@ -50,4 +50,4 @@ You would need to satisfy dependencies first. If your service needs others runni
 
 ]
 
-Proceed likewise with additional services to start. Don’t forget to raise the row ID (`0` in the example above) for each entry. Double check the status command; if it does not return a valid process number, the chroot app WILL hang. To verify services, stop and start the chroot app via the Synology Package Center.
+Proceed likewise with additional services to start. Don’t forget to raise the row ID (`0` in the example above) for each entry. Double check the status command; if it does not return an exit code of 0 for a running service or 1 for a stopped service, the chroot app WILL hang. To verify services, stop and start the chroot app via the Synology Package Center.
