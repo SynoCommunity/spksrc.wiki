@@ -50,4 +50,14 @@ You would need to satisfy dependencies first. If your service needs others runni
 
 ]
 
+[** snaunton note: regarding rmarabini note above, ps -p  is not valid on current DSM (6.2), if it ever was, so if it works it is a fluke. An easy way of returning an exit code of 0 for a running or 1 for a non-running process is to use:
+
+> ps aux | grep /path/to/binary | grep -v grep
+
+For the sshd example above:
+
+> INSERT INTO services VALUES ('0', 'SSHD', '/etc/init.d/ssh start','ps aux | grep /usr/sbin/sshd | grep -v grep');
+
+]
+
 Proceed likewise with additional services to start. Don’t forget to raise the row ID (`0` in the example above) for each entry. Double check the status command; if it does not return an exit code of 0 for a running service or 1 for a stopped service, the chroot app WILL hang. To verify services, stop and start the chroot app via the Synology Package Center.
