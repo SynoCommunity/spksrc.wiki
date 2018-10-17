@@ -25,7 +25,7 @@ On routers you need to download the spk file for the correct [architecture](http
 - **Save**: Saves the file to disk. You need to manually restart dnscrypt-proxy to apply changes
 
 
-## To change the default DNS Server for your network (with DHCP):
+## To change the default DNS Server for your network (via DHCP):
 
 * RSM 1.1
   * Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>
@@ -35,12 +35,19 @@ On routers you need to download the spk file for the correct [architecture](http
   * With RSM 1.2 the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent bypassing the routers security controls (blocklists etc.)
   * ~~Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>~~
 
+* DSM via DHCP <sup>[3]</sup>
+  * Note this is an uncommon setup, usually your gateway is also your DHCP server.
+  1. Go to `Control Panel > DHCP Server > Network Interface`
+  2. Select a network interface (e.g. LAN 1) to assign IP addresses to, and click `Edit`
+  3. On the pop-up window, click DHCP Server tab and change the Primary DNS to the NASs IP
+
 [1]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/internet_connection#t1c
 [2]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/localnetwork#t1a
+[3]: https://www.synology.com/en-global/knowledgebase/DSM/help/DSM/AdminCenter/connection_network_dhcp_server
 
 ## Optional: Network devices configuration
 
-[Cloudflare](https://1.1.1.1/#setup-instructions) has some good instructions on how to change your dns settings to point to a custom dns server. Instead of `1.1.1.1` you need to use your Synology's IP address. e.g. `192.168.1.1`
+[Cloudflare](https://1.1.1.1/#setup-instructions) has some good instructions on how to change your DNS settings to point to a custom DNS server. Instead of `1.1.1.1` you need to use your Synology's IP address. e.g. `192.168.1.1`
 
 ## Optional: Test that everything is working as expected.
 
