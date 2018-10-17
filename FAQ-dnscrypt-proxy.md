@@ -25,7 +25,7 @@ On routers you need to download the spk file for the correct [architecture](http
 - **Save**: Saves the file to disk. You need to manually restart dnscrypt-proxy to apply changes
 
 
-## To change the default DNS Server for your network (via DHCP):
+## Change the default DNS Server for your network (via DHCP)
 
 * RSM 1.1
   * Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>
