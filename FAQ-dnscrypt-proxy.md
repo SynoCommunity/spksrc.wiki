@@ -5,7 +5,7 @@
 
 **NOTE: This package is incompatible with the DNS server package from Synology!**
 
-For the NAS devices please follow the instructions here: https://synocommunity.com/
+~~For the NAS devices please follow the instructions here: https://synocommunity.com/~~ Not yet published as of 18/10/18
 
 On routers you need to download the spk file for the correct [architecture](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model). The spk files can be found here: https://github.com/publicarray/spksrc/releases. Next you need to change the trust level in your Package Center settings to `Any publisher`. If you have the know how I suggest unzipping and inspecting the scripts inside of the spk file. This is to make sure that there is nothing malicious going on. Finally click the 'Manual Install' button in the Package Center and Install the spk file.
 
@@ -14,7 +14,6 @@ On routers you need to download the spk file for the correct [architecture](http
 
 ![](https://user-images.githubusercontent.com/5497998/39400962-bc420c60-4b7d-11e8-91e9-7ce51a65e755.png)
 
-- **Listen Addresses**: List of local addresses and ports to listen to. Can be IPv4 and/or IPv6.
 - **IPv6 Servers**: Use servers reachable over IPv6 -- Do not enable if you don't have IPv6 connectivity
 - **Server Names**: List of [servers](https://dnscrypt.info/public-servers) to use. If empty, all registered servers matching the `require_*` filters will be used, The proxy will automatically pick the fastest, working servers from the list.
 
@@ -24,6 +23,20 @@ On routers you need to download the spk file for the correct [architecture](http
 
 - **Generate Blacklist**: will fetch provided lists and update the var/blacklist.txt file using the [generate-domains-blacklist.py](https://github.com/jedisct1/dnscrypt-proxy/wiki/Public-blacklists) script
 - **Save**: Saves the file to disk. You need to manually restart dnscrypt-proxy to apply changes
+
+
+## To change the default DNS Server for your network (with DHCP):
+
+* RSM 1.1
+  * Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>
+
+* RSM 1.2
+  * Change `Network Center > Internet > Connection > DNS server` to your router's IP address. <sup>[1]</sup>
+  * With RSM 1.2 the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent bypassing the routers security controls (blocklists etc.)
+  * ~~Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>~~
+
+[1]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/internet_connection#t1c
+[2]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/localnetwork#t1a
 
 ## Optional: Network devices configuration
 
@@ -35,7 +48,7 @@ Also see the dnscrypt-proxy wiki on the topic. [Checking that your DNS traffic i
 
 To see which servers are resolving your queries you can visit [dnsleaktest.com](https://www.dnsleaktest.com)
 
-If you prefer the command line you can use `dig whoami.akamai.net`, `drill resolver.dnscrypt.org` or `nslookup whoami.ultradns.net` to find out which resolver is currently in use. 
+If you prefer the command line you can use `dig whoami.akamai.net`, `drill resolver.dnscrypt.org`, `kdig txt whoami.v4.powerdns.org`, `kdig txt whoami.v6.powerdns.org` or `nslookup whoami.ultradns.net` to find out which resolver is currently in use. 
 
 Using the output the `SERVER` should be the IP address of the device running dnscrypt-proxy. The IP address in the `ANSWER SECTION` should be your preferred DNS resolver. Note that on anycast networks like `1.1.1.1` or `8.8.8.8` the IPs will differ and can checked by the [ASN](https://iptoasn.com/)
 
