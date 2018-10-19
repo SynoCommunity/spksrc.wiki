@@ -12,14 +12,14 @@ On routers you need to download the spk file for the correct [architecture](http
  * RT2600ac = ipq806x
  * RT1900ac = northstarplus
 
-![](https://user-images.githubusercontent.com/5497998/39400962-bc420c60-4b7d-11e8-91e9-7ce51a65e755.png)
+![Install](https://user-images.githubusercontent.com/5497998/47244700-2ba58d00-d442-11e8-8fc6-0d436163195c.png)
 
 - **IPv6 Servers**: Use servers reachable over IPv6 -- Do not enable if you don't have IPv6 connectivity
 - **Server Names**: List of [servers](https://dnscrypt.info/public-servers) to use. If empty, all registered servers matching the `require_*` filters will be used, The proxy will automatically pick the fastest, working servers from the list.
 
 ## Configuration
 
-![](https://user-images.githubusercontent.com/5497998/39400963-bc7436a4-4b7d-11e8-86ad-2c4835b5733b.png)
+![GUI](https://user-images.githubusercontent.com/5497998/39400963-bc7436a4-4b7d-11e8-86ad-2c4835b5733b.png)
 
 - **Generate Blacklist**: will fetch provided lists and update the var/blacklist.txt file using the [generate-domains-blacklist.py](https://github.com/jedisct1/dnscrypt-proxy/wiki/Public-blacklists) script
 - **Save**: Saves the file to disk. You need to manually restart dnscrypt-proxy to apply changes
