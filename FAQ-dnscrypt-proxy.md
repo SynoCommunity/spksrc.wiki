@@ -27,12 +27,12 @@ On routers you need to download the spk file for the correct [architecture](http
 
 ## Change the default DNS Server for your network (via DHCP)
 
-* RSM 1.1
+* SRM 1.1
   * Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>
 
-* RSM 1.2
+* SRM 1.2
   * Change `Network Center > Internet > Connection > DNS server` to your router's IP address. <sup>[1]</sup>
-  * With RSM 1.2 the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent bypassing the routers security controls (blocklists etc.)
+  * With SRM 1.2 the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent bypassing the routers security controls (blocklists etc.)
   * ~~Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>~~ This option is not relevant see above.
 
 * DSM via DHCP <sup>[3]</sup>
