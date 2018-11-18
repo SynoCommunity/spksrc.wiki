@@ -12,6 +12,9 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 ----------
 
+### armada37xx (armv8)
+* **x19 Series**
+    * DS229j
 
 ### broadwellnk (x64)
 * **x18 Series**
@@ -105,8 +108,13 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 
 ### avoton (x64)
-* **X17 Series**
-    * DS1817+ - synology_avoton_1817+
+* **x19 Series**
+    * RS1219+
+* **x18 Series**
+    * RS818+/RS818RP+
+* **x17 Series**
+    * DS1817+
+    * DS1517+
 * **x16 Series**
     * RS2416(RP)+ - synology_avoton_rs2416(rp)+
 * **x15 Series**
