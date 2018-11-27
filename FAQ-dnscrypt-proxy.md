@@ -31,9 +31,11 @@ On routers you need to download the spk file for the correct [architecture](http
   * Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>
 
 * SRM 1.2
-  * Change `Network Center > Internet > Connection > DNS server` to your router's IP address. <sup>[1]</sup>
-  * With SRM 1.2 the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent bypassing the routers security controls (blocklists etc.)
-  * ~~Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>~~ This option is not relevant see above.
+  * If you have Safe Access enabled in your router:
+    * Change `Network Center > Internet > Connection > DNS server` to your router's IP address. <sup>[1]</sup>
+    * With SRM 1.2 and Safe Access enabled the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent bypassing the routers security controls (blocklists etc.) <sup>[4]</sup>
+  * Without Safe Access you can use the same procedure from SRM 1.1:
+    * Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>
 
 * DSM via DHCP <sup>[3]</sup>
   * Note this is an uncommon setup, usually your gateway is also your DHCP server.
@@ -44,6 +46,7 @@ On routers you need to download the spk file for the correct [architecture](http
 [1]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/internet_connection#t1c
 [2]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/localnetwork#t1a
 [3]: https://www.synology.com/en-global/knowledgebase/DSM/help/DSM/AdminCenter/connection_network_dhcp_server
+[4]: https://community.synology.com/forum/2/post/120551
 
 ## Optional: Network devices configuration
 
