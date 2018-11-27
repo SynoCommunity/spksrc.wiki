@@ -33,7 +33,7 @@ On routers you need to download the spk file for the correct [architecture](http
 * SRM 1.2
   * If you have Safe Access enabled in your router:
     * Change `Network Center > Internet > Connection > DNS server` to your router's IP address. <sup>[1]</sup>
-    * With SRM 1.2 and Safe Access enabled the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent simple bypassing of the routers security/parental controls (blocklists etc.) <sup>[4]</sup>
+    * With SRM 1.2 and Safe Access enabled the router intercepts all DNS queries so the above setting is the networks sole DNS server. I assume it's done to prevent trivial bypasses of the routers security/parental controls (blocklists etc.) <sup>[4]</sup>
   * Without Safe Access you can use the same procedure from SRM 1.1:
     * Change `Network Center > Local Network > General > Primary DNS` to your router's IP address, you can leave the secondary blank. <sup>[2]</sup>
 
