@@ -9,7 +9,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS1219+	| Intel Atom C2538	| Avoton	| 	| 	|
-| DS119j	| Marvell A3720	| armada37xx	| 	| 	|
+| DS119j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (ARMv8)	|
 ---
 ### x18 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
@@ -20,8 +20,8 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS218+, DS418play	| Intel Celeron J3355	| Apollolake	| 	| 	|
 | RS2818RP+, RS2418+, RS2418RP+, DS1618+	| Intel Atom C3538	| Denverton	| 	| 	|
 | RS818+, RS818RP+	| Intel Atom C2538	| Avoton	| 	| 	|
-| DS118, DS218, DS218play, DS418	| Realtek RTD1296	| rtd1296	| 	| 	|
-| DS418j	| Realtek RTD1293	| rtd1296	| 	| 	|
+| DS118, DS218, DS218play, DS418	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (ARMv8)	|
+| DS418j	| Realtek RTD1293	| rtd1296	| rtd1296	| aarch64 (ARMv8)	|
 | DS218j	| Marvell Armada 385 88F6820	| Armada38x	| 	| 	|
 ---
 ### x17 Series
