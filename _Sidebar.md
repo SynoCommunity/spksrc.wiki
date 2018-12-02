@@ -24,6 +24,7 @@
     - [UI wizard](UI-Develop)
   - [Documentation](Create-documentation)
 - Resources
+  - [Package Archs](Synology-and-SynoCommunity-Package-Architectures)
   - [CPU Models](Architecture-per-Synology-model)
   - [Ports by Synology](Synology-Used-Ports)
   - [Ports by SynoCommunity packages](SynoCommunity-Used-Ports)
