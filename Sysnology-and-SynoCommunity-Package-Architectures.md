@@ -1,0 +1,116 @@
+This list is adopted from the one found on the [Synology Wiki](https://www.synology.com/en-us/knowledgebase/DSM/tutorial/General/What_kind_of_CPU_does_my_NAS_have) showing the CPU Models of current Synology Models.
+
+Similar CPU Models are shown here on the same line disregarding specific Cores/Threads and Diskstation Model specific RAM.
+
+The Generic Architecture may be used for Packages that do not depend on Kernel modules.
+
+---
+### x19 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RS1219+	| Intel Atom C2538	| Avoton	| 	| 	|
+| DS119j	| Marvell A3720	| armada37xx	| 	| 	|
+---
+### x18 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| FS1018, DS3018xs	| Intel Pentium D1508	| Broadwellnk	| 	| 	|
+| RS3618xs	| Intel Xeon D-1521	| Broadwell	| 	| 	|
+| DS718+, DS918+	| Intel Celeron J3455	| Apollolake	| 	| 	|
+| DS218+, DS418play	| Intel Celeron J3355	| Apollolake	| 	| 	|
+| RS2818RP+, RS2418+, RS2418RP+, DS1618+	| Intel Atom C3538	| Denverton	| 	| 	|
+| RS818+, RS818RP+	| Intel Atom C2538	| Avoton	| 	| 	|
+| DS118, DS218, DS218play, DS418	| Realtek RTD1296	| rtd1296	| 	| 	|
+| DS418j	| Realtek RTD1293	| rtd1296	| 	| 	|
+| DS218j	| Marvell Armada 385 88F6820	| Armada38x	| 	| 	|
+---
+### x17 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| FS3017	| Intel Xeon E5-2620 v3 x 2	| Grantley	| 	| 	|
+| FS2017, RS4017xs+	| Intel Xeon D-1541	| Broadwell	| 	| 	|
+| RS18017xs+, RS3617xs+	| Intel Xeon D-1531	| Broadwell	| 	| 	|
+| DS3617xs	| Intel Xeon D-1527	| Broadwell	| 	| 	|
+| RS3617RPxs	| Intel Xeon D-1521	| Broadwell	| 	| 	|
+| RS3617xs	| Intel Xeon E3-1230 v2	| Bromolow	| 	| 	|
+| DS1517+, DS1817+	| Intel Atom C2538	| Avoton	| 	| 	|
+| RS217	| Marvell Armada 385 88F6820	| Armada38x	| 	| 	|
+| DS1517, DS1817	| Annapurna Labs Alpine AL-314	| Alpine	| 	| 	|
+---
+### x16 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RS18016xs+	| Intel Xeon E3-1230 v2	| Bromolow	| 	| 	|
+| RS2416+, RS2416RP+	| Intel Atom C2538	| Avoton	| 	| 	|
+| DS916+	| Intel Pentium N3710	| Braswell	| 	| 	|
+| DS716+II	| Intel Celeron N3160	| Braswell	| 	| 	|
+| DS716+	| Intel Celeron N3150	| Braswell	| 	| 	|
+| DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| 	| 	|
+| DS216+	| Intel Celeron N3050	| Braswell	| 	| 	|
+| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| 	| 	|
+| DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| 	| 	|
+| DS416j	| Marvell Armada 388 88F6828	| Armada38x	| 	| 	|
+| DS216se	| Marvell Armada 370 88F6707	| Armada370	| 	| 	|
+| DS216play	| STM STiH412	| Monaco	| 	| 	|
+---
+### x15 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RC18015xs+	| Intel Xeon E3-1230 v2	| Bromolow	| 	| 	|
+| DS3615xs	| Intel Core i3-4130	| Bromolow	| 	| 	|
+| DS415+, DS1515+, DS2415+, DS1815+, RS815+, RS815RP+	| Intel Atom C2538	| Avoton	| 	| 	|
+| DS415play	| Intel Atom CE5335	| Evansport	| 	| 	|
+| DS2015xs	| Annapurna Labs Alpine AL-514	| Alpine	| 	| 	|
+| DS715, DS1515	| Annapurna Labs Alpine AL-314	| Alpine	| 	| 	|
+| DS215+	| Annapurna Labs Alpine AL-212	| Alpine4k	| 	| 	|
+| RS815	| Marvell Armada XP MV78230	| Armadaxp	| 	| 	|
+| DS115, DS215j	| Marvell Armada 375 88F6720	| Armada375	| 	| 	|
+| DS115j	| Marvell Armada 370 88F6707	| Armada370	| 	| 	|
+---
+### x14 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RS3614xs+	| Intel Xeon E3-1230 v2	| Bromolow	| 	| 	|
+| RS3614xs, RS3614RPxs	| Intel Core i3-4130	| Bromolow	| 	| 	|
+| RS814+, RS814RP+, RS2414+, RS2414RP+	| Intel Atom D2700	| Cedarview	| 	| 	|
+| DS214, DS214+, DS414, RS814	| Marvell Armada XP MV78230	| Armadaxp	| 	| 	|
+| DS114, DS214se, DS414slim, RS214	| Marvell Armada 370 88F6707	| Armada370	| 	| 	|
+| DS414j	| Mindspeed Comcerto C2000	| Comcerto2k	| 	| 	|
+| DS214play	| Intel Atom CE5335	| Evansport	| 	| 	|
+---
+### x13 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| 	| 	|
+| DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| 	| 	|
+| DS213+, DS413	| Freescale P1022	| Qoriq	| 	| 	|
+| DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 	| 	|
+| DS213j	| Marvell Armada 370 88F6707	| Armada370	| 	| 	|
+---
+### x12 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS3612xs, RS3412xs, RS3412RPxs	| Intel Core i3-2100	| Bromolow	| 	| 	|
+| DS412+, DS1512+, DS1812+, RS812+, RS812RP+, RS2212+, RS2212RP+	| Intel Atom D2700	| Cedarview	| 	| 	|
+| DS712+	| Intel Atom D425	| X86	| 	| 	|
+| DS112, DS112+, DS212, DS212+, RS212, RS812	| Marvell Kirkwood 88F6282	| 88f628x	| 	| 	|
+| DS212j	| Marvell Kirkwood 88F6281	| 88f628x	| 	| 	|
+| DS112j	| Marvell Kirkwood 88F6702	| 88f628x	| 	| 	|
+---
+### x11 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS3611xs, RS3411xs, RS3411RPxs	| Intel Core i3-2100	| Bromolow	| 	| 	|
+| DS411+II, DS1511+, DS2411+, RS2211+, RS2211RP+	| Intel Atom D525	| X86	| 	| 	|
+| DS411+	| Intel Atom D510	| X86	| 	| 	|
+| DS111, DS211, DS211+, DS411slim, DS411, RS411	| Marvell Kirkwood 88F6282	| 88f628x	| 	| 	|
+| DS211j, DS411j	| Marvell Kirkwood 88F6281	| 88f628x	| 	| 	|
+---
+### x10 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS1010+, RS810+, RS810RP+	| Intel Atom D510	| X86	| 	| 	|
+| DS710+	| Intel Atom D410	| X86	| 	| 	|
+| DS110+, DS210+, DS410	| Freescale MPC8533E	| Ppc853x	| 	| 	|
+| DS110j, DS210j, DS410j	| Marvell Kirkwood 88F6281	| 88f628x	| 	| 	|
+---
