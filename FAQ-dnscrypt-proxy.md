@@ -93,4 +93,4 @@ If you like to run some more tests: https://github.com/publicarray/dns-resolver-
 
 ## Author notice
 
-If you find an issue with this package please mention me (`@publicarray`) when you create an issue.
+If you find an issue with this package please mention me (`@publicarray`).
