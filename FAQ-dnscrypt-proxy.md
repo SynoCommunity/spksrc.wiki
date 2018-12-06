@@ -90,3 +90,7 @@ whoami.akamai.net.	119	IN	A	35.201.20.179
 If the selected DNS servers support DNSSEC you can test it [here](https://dnssec.vs.uni-due.de/).
 
 If you like to run some more tests: https://github.com/publicarray/dns-resolver-infra/wiki/DNS-Tests
+
+## Author notice
+
+If you find an issue with this package please mention me (`@publicarray`) when you create an issue.
