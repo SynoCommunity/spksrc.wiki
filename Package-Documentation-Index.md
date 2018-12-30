@@ -11,3 +11,4 @@
 * [Synology synogear "Diagnosis Tool"](FAQ-synogear)
 * [DNSCrypt-proxy](FAQ-DNSCrypt-proxy)
 * [SickBeard-custom](FAQ-SickBeard-custom)
+* [SynoCli Network](FAQ-SynoCliNet)
