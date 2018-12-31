@@ -14,7 +14,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 
 ### armada37xx (armv8)
 * **x19 Series**
-    * DS229j
+    * DS119j
 
 ### denverton (x64)
 * **x18 Series**
@@ -278,7 +278,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS509+
 
 
-# Models no longer recieving packages updates
+# Models no longer receiving packages updates
 
 ### ipq806x (ARMv7)
 * **RT Series**
