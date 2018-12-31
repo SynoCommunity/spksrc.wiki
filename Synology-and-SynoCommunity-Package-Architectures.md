@@ -9,6 +9,8 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS1219+	| Intel Atom C2538	| Avoton	| 	| 	|
+| RS1619xs+	| Intel Xeon D-1527	| Broadwell	| 	| 	|
+| DS1819+	| Intel Atom C3538	| Denverton	| 	| 	|
 | DS119j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (ARMv8)	|
 ---
 ### x18 Series
