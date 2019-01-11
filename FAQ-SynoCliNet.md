@@ -7,6 +7,7 @@ This package provides some network related tools to advanced Linux users:
 - [sshfs](https://github.com/libfuse/sshfs)
 - [mosh](https://mosh.org)
 - [socat](http://www.dest-unreach.org/socat/)
+- [fritzctl](https://github.com/bpicode/fritzctl)
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your
 system.
