@@ -40,4 +40,16 @@ DISTRIBUTOR_URL=https://synocommunity.com/
 REPORT_URL=https://github.com/SynoCommunity/spksrc/issues
 SUPPORT_URL=https://github.com/SynoCommunity/spksrc/issues
 DEFAULT_TC=5.2
+#PARALLEL_MAKE=max
 ```
+
+## Parallel build
+
+When working on a large package, build time may slow your work typically for large projects like ffmpeg or mono.
+
+It is possible to set number of parallel executions or "max" to use your number
+of cpus as value of variable `PARALLEL_MAKE`. If variable is unset or 0 or 1,
+there is no parallel execution.
+
+That variable may have no significant effect for small or non-compatible
+package like python for instance.
