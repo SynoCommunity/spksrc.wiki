@@ -32,6 +32,10 @@ The following explains how to configure Firefix for Android [How to connect Fire
 SSL is currently not directly supported from the package due to technical limitations. A reverse proxy, such as HAProxy (available as package from SynoCommunity) can be used to secure data transfer.
 
 ### SSL configuration with HAProxy
+
+Note: for DSM 6.x you don't need haproxy, do:
+*Control Panel / Application Portal / Reverse Proxy* - it can handle a lot of stuff that haproxy would do
+
 We start with the following assumptions: 
 - The Sync service is run on port 8132, as default. 
 - You want the service to be available internally and externally via the domain name `sync.example.com`.
