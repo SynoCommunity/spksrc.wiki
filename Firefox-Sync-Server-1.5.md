@@ -34,7 +34,7 @@ SSL is currently not directly supported from the package due to technical limita
 ### SSL configuration with HAProxy
 
 **Note:** for DSM 6.x you don't need haproxy, do:
-**Control Panel / Application Portal / Reverse Proxy** - it can handle a lot of stuff that haproxy would do
+**Control Panel / Application Portal / Reverse Proxy** - it can handle a lot of stuff that haproxy would do - by configuring it similar to below config.
 
 We start with the following assumptions: 
 - The Sync service is run on port 8132, as default. 
