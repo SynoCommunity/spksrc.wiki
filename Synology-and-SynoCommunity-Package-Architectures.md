@@ -15,53 +15,53 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 ### x19 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RS1219+	| Intel Atom C2538	| Avoton	| 	| 	|
-| RS1619xs+	| Intel Xeon D-1527	| Broadwell	| 	| 	|
-| DS1819+, DS2419+	| Intel Atom C3538	| Denverton	| 	| 	|
-| DS1019+	| Intel Celeron J3455	| Apollolake	| 	| 	|
-| DS119j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (ARMv8)	|
+| RS1219+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
+| RS1619xs+	| Intel Xeon D-1527	| Broadwell	| broadwell	| x86_64	|
+| DS1819+, DS2419+	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
+| DS1019+	| Intel Celeron J3455	| Apollolake	| apollolake	| x86_64	|
+| DS119j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (armv8)	|
 ---
 ### x18 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| FS1018, DS3018xs	| Intel Pentium D1508	| Broadwellnk	| 	| 	|
-| RS3618xs	| Intel Xeon D-1521	| Broadwell	| 	| 	|
-| DS718+, DS918+	| Intel Celeron J3455	| Apollolake	| 	| 	|
-| DS218+, DS418play	| Intel Celeron J3355	| Apollolake	| 	| 	|
-| RS2818RP+, RS2418+, RS2418RP+, DS1618+	| Intel Atom C3538	| Denverton	| 	| 	|
-| RS818+, RS818RP+	| Intel Atom C2538	| Avoton	| 	| 	|
-| DS118, DS218, DS218play, DS418	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (ARMv8)	|
-| DS418j	| Realtek RTD1293	| rtd1296	| rtd1296	| aarch64 (ARMv8)	|
-| DS218j	| Marvell Armada 385 88F6820	| Armada38x	| 	| 	|
+| FS1018, DS3018xs	| Intel Pentium D1508	| Broadwellnk	| broadwellnk	| x86_64	|
+| RS3618xs	| Intel Xeon D-1521	| Broadwell	| broadwell	| x86_64	|
+| DS718+, DS918+	| Intel Celeron J3455	| Apollolake	| apollolake	| x86_64	|
+| DS218+, DS418play	| Intel Celeron J3355	| Apollolake	| apollolake	| x86_64	|
+| RS2818RP+, RS2418+, RS2418RP+, DS1618+	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
+| RS818+, RS818RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
+| DS118, DS218, DS218play, DS418	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (armv8)	|
+| DS418j	| Realtek RTD1293	| rtd1296	| rtd1296	| aarch64 (armv8)	|
+| DS218j	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	|
 ---
 ### x17 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| FS3017	| Intel Xeon E5-2620 v3 x 2	| Grantley	| 	| 	|
-| FS2017, RS4017xs+	| Intel Xeon D-1541	| Broadwell	| 	| 	|
-| RS18017xs+, RS3617xs+	| Intel Xeon D-1531	| Broadwell	| 	| 	|
-| DS3617xs	| Intel Xeon D-1527	| Broadwell	| 	| 	|
-| RS3617RPxs	| Intel Xeon D-1521	| Broadwell	| 	| 	|
-| RS3617xs	| Intel Xeon E3-1230 v2	| Bromolow	| 	| 	|
-| DS1517+, DS1817+	| Intel Atom C2538	| Avoton	| 	| 	|
-| RS217	| Marvell Armada 385 88F6820	| Armada38x	| 	| 	|
-| DS1517, DS1817	| Annapurna Labs Alpine AL-314	| Alpine	| 	| 	|
+| FS3017	| Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
+| FS2017, RS4017xs+	| Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
+| RS18017xs+, RS3617xs+	| Intel Xeon D-1531	| Broadwell	| broadwell	| x86_64	|
+| DS3617xs	| Intel Xeon D-1527	| Broadwell	| broadwell	| x86_64	|
+| RS3617RPxs	| Intel Xeon D-1521	| Broadwell	| broadwell	| x86_64	|
+| RS3617xs	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
+| DS1517+, DS1817+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
+| RS217	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	|
+| DS1517, DS1817	| Annapurna Labs Alpine AL-314	| Alpine	| alpine	| armv7	|
 ---
 ### x16 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RS18016xs+	| Intel Xeon E3-1230 v2	| Bromolow	| 	| 	|
-| RS2416+, RS2416RP+	| Intel Atom C2538	| Avoton	| 	| 	|
-| DS916+	| Intel Pentium N3710	| Braswell	| 	| 	|
-| DS716+II	| Intel Celeron N3160	| Braswell	| 	| 	|
-| DS716+	| Intel Celeron N3150	| Braswell	| 	| 	|
-| DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| 	| 	|
-| DS216+	| Intel Celeron N3050	| Braswell	| 	| 	|
-| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| 	| 	|
-| DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| 	| 	|
-| DS416j	| Marvell Armada 388 88F6828	| Armada38x	| 	| 	|
-| DS216se	| Marvell Armada 370 88F6707	| Armada370	| 	| 	|
-| DS216play	| STM STiH412	| Monaco	| 	| 	|
+| RS18016xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
+| RS2416+, RS2416RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
+| DS916+	| Intel Pentium N3710	| Braswell	| braswell	| x86_64	|
+| DS716+II	| Intel Celeron N3160	| Braswell	| braswell	| x86_64	|
+| DS716+	| Intel Celeron N3150	| Braswell	| braswell	| x86_64	|
+| DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| braswell	| x86_64	|
+| DS216+	| Intel Celeron N3050	| Braswell	| braswell	| x86_64	|
+| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine4k	| 	|
+| DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	|
+| DS416j	| Marvell Armada 388 88F6828	| Armada38x	| armada38x	| armv7	|
+| DS216se	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
+| DS216play	| STM STiH412	| Monaco	| monaco	| armv7	|
 ---
 ### x15 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
