@@ -137,3 +137,9 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | NVR1218	| 	| hi3535	| hi3535	| armv7	|
 | NVR216	| 	| hi3535	| hi3535	| armv7	|
 ---
+### Video Stations
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| VS960HD	| 	| hi3536	| 	| 	|
+| VS360HD	| 	| hi3535	| hi3535	| armv7	|
+---
