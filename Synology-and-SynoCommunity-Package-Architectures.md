@@ -5,6 +5,13 @@ Similar CPU Models are shown here on the same line disregarding specific Cores/T
 The Generic Architecture may be used for Packages that do not depend on Kernel modules.
 
 ---
+### Common package architectures for multiple models
+| Arch	| Description |
+| :-----------	| :--------	|
+| noarch	| Suitable for all models, independent of the CPU architecture.	|
+| dockerx64	| For virtual DSM running as docker container. 	|
+| kvmx64	| For virtual DSM running as virtual machine. 	|
+---
 ### x19 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
