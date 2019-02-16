@@ -57,7 +57,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS716+	| Intel Celeron N3150	| Braswell	| braswell	| x86_64	|
 | DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| braswell	| x86_64	|
 | DS216+	| Intel Celeron N3050	| Braswell	| braswell	| x86_64	|
-| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| 	| 	|
+| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	|
 | DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	|
 | DS416j	| Marvell Armada 388 88F6828	| Armada38x	| armada38x	| armv7	|
 | DS216se	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
@@ -72,7 +72,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS415play	| Intel Atom CE5335	| Evansport	| evansport	| x86	|
 | DS2015xs	| Annapurna Labs Alpine AL-514	| Alpine	| alpine	| armv7	|
 | DS715, DS1515	| Annapurna Labs Alpine AL-314	| Alpine	| alpine	| armv7	|
-| DS215+	| Annapurna Labs Alpine AL-212	| Alpine4k	| 	| 	|
+| DS215+	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	|
 | RS815	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	|
 | DS115, DS215j	| Marvell Armada 375 88F6720	| Armada375	| armada375	| armv7	|
 | DS115j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
@@ -94,7 +94,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
 | DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	|
 | DS213+, DS413	| Freescale P1022	| Qoriq	| qoriq	| ppc	|
-| DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 	| armv5	|
+| DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	|
 | DS213j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
 ---
 ### x12 Series
@@ -103,9 +103,9 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS3612xs, RS3412xs, RS3412RPxs	| Intel Core i3-2100	| Bromolow	| bromlow	| x86_64	|
 | DS412+, DS1512+, DS1812+, RS812+, RS812RP+, RS2212+, RS2212RP+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	|
 | DS712+	| Intel Atom D425	| X86	| x86	| x86	|
-| DS112, DS112+, DS212, DS212+, RS212, RS812	| Marvell Kirkwood 88F6282	| 88f628x	| 	| armv5	|
+| DS112, DS112+, DS212, DS212+, RS212, RS812	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	|
 | DS212j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
-| DS112j	| Marvell Kirkwood 88F6702	| 88f628x	| 	| armv5	|
+| DS112j	| Marvell Kirkwood 88F6702	| 88f628x	| 88f6281	| armv5	|
 ---
 ### x11 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
@@ -113,7 +113,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS3611xs, RS3411xs, RS3411RPxs	| Intel Core i3-2100	| Bromolow	| bromlow	| x86_64	|
 | DS411+II, DS1511+, DS2411+, RS2211+, RS2211RP+	| Intel Atom D525	| X86	| x86	| x86	|
 | DS411+	| Intel Atom D510	| X86	| x86	| x86	|
-| DS111, DS211, DS211+, DS411slim, DS411, RS411	| Marvell Kirkwood 88F6282	| 88f628x	| 	| armv5	|
+| DS111, DS211, DS211+, DS411slim, DS411, RS411	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	|
 | DS211j, DS411j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
 ---
 ### x10 Series
