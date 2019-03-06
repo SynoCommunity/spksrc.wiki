@@ -10,7 +10,7 @@ At this point, the default configuration will be used located at /volume1/@appst
 After Comskip has finished you should test if it detects the commercial brakes correctly and when needed make adjustments to the config (comskip.ini).
 A more optimized comskip.ini can be found [here (pastebin.com)](http://pastebin.com/ExhsYNsq). 
 
-More information about configuring Comskip can be found [here(pastebin.com)](http://www.kaashoek.com/files/tuning.htm).
+More information about configuring Comskip can be found [here (pastebin.com)](http://www.kaashoek.com/files/tuning.htm).
 
 ## Post-processing using TVHeadend
 Comskip is an excellent tool to use in combination with TVHeadend for post-processing a recording.
