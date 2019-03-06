@@ -8,28 +8,28 @@ During installation, the wizard will ask you to enter the MySQL root password an
 In the next step, a public URL will be asked. This will usually take the form of a domain name, e.g `sync.example.com`. 
 A DNS record should exist to resolve the provided name to the IP of your Synology.
 
-After installation, the service will be available as * `http://sync.example.com:8132/token/1.0/sync/1.5`.
+After installation, the service will be available as: * `http://sync.example.com:8132/token/1.0/sync/1.5`.
 
 For testing purposes, entering that URL in a browser should show the following text:
 
 `{"status": "error", "errors": [{"location": "body", "name": "", "description": "Unauthorized"}]}`
 
-## Configuring your Firefox clients
+## Configuring your Firefox Browser
 ### Desktop clients
 1. To configure Firefox to talk to your new Sync server, go to “about:config”. Search for “services.sync.tokenServerURI” and change its value to the URL mentioned above:
 
  `services.sync.tokenServerURI: http://sync.example.com/token/1.0/sync/1.5`
 
- * For Firefox 42 and later the preference is called `identity.sync.tokenserver.uri`. The old preference name is still supported, but will be reset when the user signs out from Sync.
+ * For Firefox 42 and later the preference is called `identity.sync.tokenserver.uri`. The old preference name is still supported but will be reset when the user signs out from Sync.
 
 2. Open the menu in Firefox, and click `Sign in to Sync`. Follow the instructions to create a Firefox account, and select which items you want to sync.
 Additional clients can be configured by first changing `services.sync.tokenServerURI` to the same value, and signing in with the credentials of the existing account.
 
 ### Android clients
-The following explains how to configure Firefix for Android [How to connect Firefox for Android to self-hosted Firefox Account and Firefox Sync servers](http://www.ncalexander.net/blog/2014/07/05/how-to-connect-firefox-for-android-to-self-hosted-services/).
+The following explains how to configure Firefox for Android [How to connect Firefox for Android to self-hosted Firefox Account and Firefox Sync servers](http://www.ncalexander.net/blog/2014/07/05/how-to-connect-firefox-for-android-to-self-hosted-services/).
 
 ## SSL
-SSL is currently not directly supported from the package due to technical limitations. A reverse proxy, such as HAProxy (available as package from SynoCommunity) can be used to secure data transfer.
+SSL is currently not directly supported by the package due to technical limitations. A reverse proxy, such as HAProxy (available as a package from SynoCommunity) can be used to secure data transfer.
 
 ### SSL configuration with HAProxy
 
@@ -53,7 +53,7 @@ We start with the following assumptions:
 - Restart the Firefox Sync package. 
 The service should now be available internally.
 
-#### Firefox client changes
+#### Firefox Browser changes
 Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/token/1.0/sync/1.5`
 
 #### Router/Firewall changes
