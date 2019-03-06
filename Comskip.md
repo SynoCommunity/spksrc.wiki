@@ -6,7 +6,7 @@ After installation you can launch it from the command line like this:
 
 `comskip /volume1/@appstore/comskip/bin/comskip.ini "path to your video file"`
 
-At this point, the default configuration will be used located at /volume1/@appstore/comskip/bin/comskip.ini
+At this point, the default configuration will be used located under `/volume1/@appstore/comskip/bin/comskip.ini`.
 After Comskip has finished you should test if it detects the commercial brakes correctly and when needed make adjustments to the config (comskip.ini).
 A more optimized comskip.ini can be found [here (pastebin.com)](http://pastebin.com/ExhsYNsq). 
 
