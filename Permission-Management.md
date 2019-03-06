@@ -43,11 +43,9 @@ Access to content is controlled thanks to `sc-download` group ACL permissions.
 
 ### Option 1 - Full Shared Folder access
 
-Open DSM Control Panel, Shared Folder
-
-Edit Shared Folder, open "Permissions" tab and select "Local Groups" view
-
-Select either "Read only" on "Read/Write" for group `sc-download`
+* Open DSM Control Panel, Shared Folder
+* Edit Shared Folder, open "Permissions" tab and select "Local Groups" view
+* Select either "Read only" on "Read/Write" for group `sc-download`
 
 ![Share Folder permissions in Control Panel](files/Permissions_ControlPanel_SharedFolder.png "Share Folder permissions in Control Panel")
 
@@ -75,7 +73,7 @@ SynoCommunity packages now require ACL support to access DSM Shared
 Folders. ACL is a file system permission management concept which is not
 limited to "Windows ACL" or "Samba / CIFS remote access".
 
-Please do not try to "work-around" pointing application folders to Linux root
+Please do not try to "workaround" pointing application folders to Linux root
 file systems instead of Shared Folder locations.
 
 ### Enable ACL support
