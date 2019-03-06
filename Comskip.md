@@ -1,5 +1,5 @@
 ## Overview
-Comskip is a commercial detector. It is a console application that reads a mpeg or h.264 file and analyses the content based on a large amount of configurable parameters. After analysis it generates a file in various possible formats containing the location of the commercials inside the video file. The formats include input files for interactive video editors (VideoRedo, Cuttermaran,Mpeg2Schnitt...) command line video cutters (mpgtx, cuttermaran, mencoder) and video players (zoomplayer, mplayer, ...). Comskip can read MPEG PS, TS, DVR-MS and WTV files upto HD resolution (max 2000x1200) at various framerates (PAL and NTSC). Comskip can NOT read copy protected recordings.
+[Comskip](https://github.com/SynoCommunity/spksrc/wiki/Comskip) is a commercial detector. It is a console application that reads a mpeg or h.264 file and analyses the content based on a large amount of configurable parameters. After analysis, it generates a file in various possible formats containing the location of the commercials inside the video file. The formats include input files for interactive video editors (VideoRedo, Cuttermaran,Mpeg2Schnitt...) command line video cutters (mpgtx, cuttermaran, mencoder) and video players (zoomplayer, mplayer, etc.). Comskip can read MPEG PS, TS, DVR-MS and WTV files up to HD resolution (max 2000x1200) at various framerates (PAL and NTSC). **Comskip can NOT read copy protected recordings**.
 
 ## Synology package installation
 After installation you can launch it from the command line like this:
@@ -10,7 +10,7 @@ At this point, the default configuration will be used located at /volume1/@appst
 After Comskip has finished you should test if it detects the commercial brakes correctly and when needed make adjustments to the config (comskip.ini).
 A more optimized comskip.ini can be found [here (pastebin.com)](http://pastebin.com/ExhsYNsq). 
 
-More information about configuring Comskip can be found [here](http://www.kaashoek.com/files/tuning.htm).
+More information about configuring Comskip can be found [here(pastebin.com)](http://www.kaashoek.com/files/tuning.htm).
 
 ## Post-processing using TVHeadend
 Comskip is an excellent tool to use in combination with TVHeadend for post-processing a recording.
