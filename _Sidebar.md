@@ -4,10 +4,13 @@
   - [[Comskip]]
   - [Debian Chroot](Debian-Chroot)
   - [[Duplicity]]
+  - [dnscrypt-proxy](FAQ-dnscrypt-proxy)
   - [FFmpeg](FAQ-FFmpeg)
   - [FFsync](Firefox-Sync-Server-1.5)
+  - [Home Assistant](/FAQ-HomeAssistant)
   - [Mosquitto](FAQ-Mosquitto)
-  - [dnscrypt-proxy](FAQ-dnscrypt-proxy)
+  - [SickBeard Custom](FAQ-SickBeard-custom)
+  - [SynoCLI-NET](FAQ-SynoCliNet)
 - Concepts
   - [Users and Permissions](Permission-Concept)
   - [Permission Management](Permission-Management)
