@@ -30,6 +30,7 @@ Tt-rss | 80 | /tt-rss
 ### Applications on other ports
 Application/Protocol | Port
 ---------------------|----- 
+Dnscrypt Proxy | 53
 Oscam | 83
 DarkStat| 667
 Mosquitto | tcp/1883
@@ -38,11 +39,11 @@ Monit | 2812
 squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
+Nzbhydra | 5075
 Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
 plexivity | 6060
 BitlBee | 6667 (irc)
 Nzbget | 6789
-[Syncthing](https://docs.syncthing.net/users/firewall.html) | tcp/8384 (http gui), tcp/22000, udp/21027
 PlexPy Custom | 8010
 Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080
@@ -71,7 +72,8 @@ Salt Master | 8282
 Flexget | 8290
 Shairport Sync | tcp/8303
 Radarr | tcp/8310
-Btsync | tcp/8888 (http webgui), udp/_custom_ (bittorrent), tcp/_custom_ (bittorrent), udp/3838 (discover)
+[Syncthing](https://docs.syncthing.net/users/firewall.html) | tcp/8384 (http gui), tcp/22000, udp/21027
+Demoservice | 8888
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
 Transmission | tcp/9091, udp/9091 (bittorrent)
@@ -79,3 +81,4 @@ Jackett | 9117
 Nzbget-testing | 9876
 Tvheadend | 9981 (http), 9982 (https)
 µMurmur | tcp/64738 (server), udp/64738 (voip)
+Ps3netsrv | 38008
