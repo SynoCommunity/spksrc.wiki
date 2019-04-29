@@ -50,7 +50,7 @@ On routers you need to download the spk file for the correct [architecture](http
 
 ## Optional: Network devices configuration
 
-[Cloudflare](https://1.1.1.1/#setup-instructions) has some good instructions on how to change your DNS settings to point to a custom DNS server. Instead of `1.1.1.1` you need to use your Synology's IP address. e.g. `192.168.1.1`
+[Cloudflare](https://1.1.1.1/dns/#setup-instructions) has some good instructions on how to change your DNS settings to point to a custom DNS server. Instead of `1.1.1.1` you need to use your Synology's IP address. e.g. `192.168.1.1`
 
 ## Optional: Test that everything is working as expected.
 
