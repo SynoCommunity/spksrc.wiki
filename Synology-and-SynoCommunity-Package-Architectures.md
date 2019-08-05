@@ -12,14 +12,21 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | dockerx64	| For virtual DSM running as docker container. 	|
 | kvmx64	| For virtual DSM running as virtual machine. 	|
 ---
+### x20 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS620slim	| Intel Celeron J3355	| Apollolake	| apollolake	| x86_64	|
+---
 ### x19 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS1219+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
 | RS1619xs+	| Intel Xeon D-1527	| Broadwell	| broadwell	| x86_64	|
-| DS1819+, DS2419+	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
+| RS819	        | Realtec RTD1296	| rtd1296 	| rtd1296 	| aarch64 (armv8) |
+| DS1819+, DS2419+ | Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | DS1019+	| Intel Celeron J3455	| Apollolake	| apollolake	| x86_64	|
 | DS119j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (armv8)	|
+| DS419slim	| Marvell A385 88F6820	| armada38x	| armada38x	| armv7	|
 ---
 ### x18 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
