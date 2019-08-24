@@ -1,5 +1,5 @@
-Synology has a FAQ entry on which ports are used:
-[What network ports are used by Synology services?](http://www.synology.com/en-global/support/faq/299)
+Synology has a Knowledge Base entry on which ports are used:
+[What network ports are used by Synology services?](https://www.synology.com/en-us/knowledgebase/DSM/tutorial/Network/What_network_ports_are_used_by_Synology_services)
 
 Application/Service | Protocol | Port
 ------------------- | -------- | ----
