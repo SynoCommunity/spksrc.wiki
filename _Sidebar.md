@@ -10,6 +10,7 @@
   - [Home Assistant](/FAQ-HomeAssistant)
   - [Mosquitto](FAQ-Mosquitto)
   - [SickBeard Custom](FAQ-SickBeard-custom)
+  - [SynoCLI-File](FAQ-SynoCliFile)
   - [SynoCLI-NET](FAQ-SynoCliNet)
 - Concepts
   - [Users and Permissions](Permission-Concept)
