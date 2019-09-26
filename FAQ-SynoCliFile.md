@@ -10,6 +10,8 @@ The `synocli-file` package provides some file related tools to advanced Linux us
 - [rnm](https://neurobin.org/projects/softwares/unix/rnm/) <br/> rnm renames files/directories in bulk. Naming scheme (Name String) can be applied or regex replace can be performed to modify file names on the fly. It uses PCRE2 (revised version of PCRE) regex to provide search (and replace) functionality. [GPLv3]
 - [file](http://www.darwinsys.com/file/) <br/> The file command is "a file type guesser", that is, a command-line tool that tells you in words what kind of data a file contains. Unlike most GUI systems, command-line UNIX systems - with this program leading the charge - don't rely on filename extentions to tell you the type of a file, but look at the file's actual contents. This is, of course, more reliable, but requires a bit of I/O. [[licence](https://github.com/file/file/blob/master/COPYING)]
 - [ncdu](https://dev.yorhel.nl/ncdu) <br/> Ncdu is a disk usage analyzer with an ncurses interface. It is designed to find space hogs on a remote server where you don't have an entire graphical setup available, but it is a useful tool even on regular desktop systems. [MIT]
+- [detox](http://detox.sourceforge.net/) <br/> Detox is a utility designed to clean up filenames. It replaces difficult to work with characters, such as spaces, with standard equivalents. It will also clean up filenames with UTF-8 or Latin-1 (or CP-1252) characters in them. [BSD]
+- [rmlint](https://rmlint.readthedocs.io/en/latest/) <br/> rmlint finds space waste and other broken things on your filesystem and offers to remove it. [GPLv3]
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your
 system.
