@@ -1,6 +1,6 @@
 # SynoCommunity CLI Network package specific FAQ
 
-This package provides some network related tools to advanced Linux users:
+The `synocli-net` package provides some network related tools to advanced Linux users:
 - [nmap](https://nmap.org/)
 - [tmux](http://tmux.github.io)
 - [screen](http://www.gnu.org/software/screen/)

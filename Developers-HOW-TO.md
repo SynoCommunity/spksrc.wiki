@@ -62,7 +62,7 @@ Creating an SPK usually starts with cross-compiling the underlying package(s). T
   * ``cd spksrc/cross/newpackage/``;
   * ``make arch-88f6281``;
   * Use ``make clean`` to clean up the whole working directory after a failed attempt.
-  
+
 Once you have been able to successfully cross-compile the package:
 * Create a PLIST file with the same syntax as
   ``spksrc/cross/transmission/PLIST`` but based on the auto-generated PLIST for your
@@ -90,6 +90,13 @@ The next step is to create the SPK itself:
 
 After all that hard work, you should submit a pull request to have your work merged with the main repository
 on GitHub and published in [SynoCommunity's repository](https://synocommunity.com).
+
+## Contribution CheckList
+To be confident your contribution will be accepted
+- Successfully build at least `make arch-x64-6.1 arch-aarch64-6.1` to confirm cross-compilation for recent ARMv8 platforms
+- Look for make output `Stripping ... failed!` because of invalid directives in [PLIST files](https://github.com/SynoCommunity/spksrc/wiki/PLIST-files)
+- Custom targets follow naming convention `package_original_target` for instance `tree_install_target`
+- Any useless elements (files, variables, targets) from previous trials have been cleaned
 
 ## For small changes (bugfixes, small new features, ...)
 Make changes directly in the master branch as follows:
