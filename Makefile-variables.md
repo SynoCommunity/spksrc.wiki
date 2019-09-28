@@ -39,7 +39,7 @@ Variable name|Explanation|Example
 `ARCH`|Sets the arch to the specified value. Omitting a value sets `noarch`|`ARCH = `
 `BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.|`BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel`
 `DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
-`WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-solutions)|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
+`WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-packages)|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
 `SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python>=2.7.6-8"`
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.0`
 `FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
