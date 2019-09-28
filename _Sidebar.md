@@ -21,6 +21,7 @@
   - [Package Migration](Package-Migration)
   - [Package Description](Package-Center-Specifications)
   - [Generic Service Support](Service-Support)
+  - [Python Wheels](Using-wheels-to-distribute-Python-packages)
   - SPK build
     - [Makefile rules](Compile-and-build-rules)
     - [Makefile variables](Makefile-variables)
