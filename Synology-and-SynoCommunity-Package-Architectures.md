@@ -12,9 +12,24 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | dockerx64	| For virtual DSM running as docker container. 	|
 | kvmx64	| For virtual DSM running as virtual machine. 	|
 ---
+### FS Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| 	| x86_64	|
+| FS3400 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
+| FS3017 | Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
+| FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
+| FS1018 | Intel Pentium D1508	| Broadwellnk	| broadwellnk	| x86_64	|
+---
+### SA Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| SA3400 | Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
+---
 ### x20 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RS820+, RS820RP+ | Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | DS620slim	| Intel Celeron J3355	| Apollolake	| apollolake	| x86_64	|
 ---
 ### x19 Series
