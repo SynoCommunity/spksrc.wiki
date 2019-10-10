@@ -156,6 +156,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 ### Network Video Recorders
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DVA3219	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | NVR1218	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7	|
 | NVR216	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7	|
 ---
