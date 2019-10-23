@@ -17,6 +17,12 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS119j
 
 ### denverton (x64)
+* **x20 Series**
+    * RS820+/RS820RP+
+* **x19 Series**
+    * DS2419+
+    * DS1819+
+    * DVA3219
 * **x18 Series**
     * RS2818RP+
     * RS2418+/RS2418RP+
