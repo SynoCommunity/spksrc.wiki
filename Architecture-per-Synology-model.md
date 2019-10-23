@@ -29,11 +29,17 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS1618+
 
 ### broadwellnk (x64)
+* **FS Series**
+    * FS1018
 * **x18 Series**
     * DS3018xs
     * FS1018
 
 ### apollolake (x64)
+* **x20 Series**
+    * DS620slim
+* **x19 Series**
+    * DS1019+
 * **x18 Series**
     * DS218+
     * DS418play
@@ -41,6 +47,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS918+
 
 ### rtd1296 (armv8)
+* **x19 Series**
+    * RS819
 * **x18 Series**
     * DS418j - synology_rtd1293_ds418j
     * DS418 - synology_rtd1296_ds418
@@ -49,14 +57,21 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS118 - synology_rtd1296_ds118
 
 ### grantley (x64)
-* **x17 Series**
+* **FS Series**
     * FS3017 - synology_grantley_fs3017
 
 
-
-
 ### broadwell (x64)
+* **FS Series**
+    * FS3400
+    * FS2017
+* **x19 Series**
+    * RS1619xs+
+* **x18 Series**
+    * RS3618xs	
 * **x17 Series**
+    * RS18017xs+	
+    * RS4017xs+	
     * RS3617xs+ - synology_broadwell_rs3617xs+
     * DS3617xs - synology_broadwell_3617xs
 
@@ -71,6 +86,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * Virtual DSM - synology_kvmx64_virtualdsm
 
 ### armada38x
+* **x19 Series**
+    * DS419slim
 * **x18 Series**
     * DS218j
 * **x17 Series**
