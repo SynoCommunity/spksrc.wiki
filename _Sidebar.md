@@ -12,6 +12,7 @@
   - [SickBeard Custom](FAQ-SickBeard-custom)
   - [SynoCLI-File](FAQ-SynoCliFile)
   - [SynoCLI-NET](FAQ-SynoCliNet)
+  - [SynoCLI-Disk](FAQ-SynoCliDisk)
 - Concepts
   - [Users and Permissions](Permission-Concept)
   - [Permission Management](Permission-Management)
