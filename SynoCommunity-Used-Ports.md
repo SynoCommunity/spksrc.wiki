@@ -44,6 +44,7 @@ Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
 plexivity | 6060
 BitlBee | 6667 (irc)
 Nzbget | 6789
+Icecast | 8000
 PlexPy Custom | 8010
 Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080
