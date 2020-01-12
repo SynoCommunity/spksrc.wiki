@@ -59,7 +59,7 @@ OctoPrint | 8088
 Sabnzbd-testing | 8089
 Mylar | 8090
 Deluge | 8112 (http webgui), 6881-6891 (incoming)
-Home Assistant | 8123
+Home Assistant (hassio) | 8123
 Firefox Sync Server 1.1 | 8130
 Firefox Sync Server 1.5 | 8132
 Headphones | 8181
