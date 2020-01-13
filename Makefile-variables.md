@@ -2,7 +2,7 @@
 
 Variable name|Explanation|Example
 -----------------------|-----------|----
-`%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=mylib_configure`
+`%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET={SPK_NAME}_configure (see cross/umurmur/Makefile)`
 `GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
 `ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS=-L/some/path`
@@ -31,7 +31,7 @@ Variable name|Explanation|Example
 -----------------------|-----------|----
 `SPK_NAME`|Package name|`SPK_NAME = deluge`
 `SPK_VERS`|Software version|`SPK_VERS = 1.3.12`
-`SPK_REV`|Package Revision number. Starts at `1`, goes up 1 for every subsequent release|`SPK_REV = 5`
+`SPK_REV`|Package Revision number. Starts at `1`, goes up 1 for every subsequent release unrelated to SPK_VERS|`SPK_REV = 5`
 `SPK_ICON`|Icon to be used in DSM|`SPK_ICON = src/deluge.png`
 `DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`|`DSM_UI_DIR = app`
 `BETA`|Marks a package as beta. Remove variable if not|`BETA=1`
