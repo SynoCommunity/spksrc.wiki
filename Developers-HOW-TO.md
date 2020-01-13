@@ -13,7 +13,7 @@ Let's start with building the Transmission package from start to finish:
     cd spk/transmission
     make arch-88f6281
 
-There are [alternatives](https://github.com/SynoCommunity/spksrc/wiki/Alternative Build Commands) to this command to run a build.
+There are [alternatives](https://github.com/SynoCommunity/spksrc/wiki/Alternative-Build-Commands) to this command to run a build.
 
 ### What have I done?
 
