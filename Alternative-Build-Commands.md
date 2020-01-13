@@ -27,3 +27,5 @@ There are generated targets for every SPK, making the following equivalent to th
 
 * `synocommunity/spksrc:latest` - A build image is maintained on `hub.docker.com`
 
+As above, the resulting packages are spooled up to `spksrc/packages/`.  Note that he docker build will discard the container, but the build occurs in the local filesystem, so changes persist.  In in doubt, `make clean && make spk-transmission-88f6281-6.1`
+
