@@ -75,6 +75,6 @@ If about:sync-log error logs show:
 check that `services.sync.clusterURL` is set to `http://sync.example.com:8132/storage/1.5/1/`
 
 #### Sources:
-* https://docs.services.mozilla.com/howtos/run-sync-1.5.html
+* https://mozilla-services.readthedocs.io/en/latest/howtos/run-sync-1.5.html
 * http://www.ncalexander.net/blog/2014/07/05/how-to-connect-firefox-for-android-to-self-hosted-services/
 
