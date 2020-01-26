@@ -10,9 +10,10 @@
   - [Home Assistant](FAQ-HomeAssistant)
   - [Mosquitto](FAQ-Mosquitto)
   - [SickBeard Custom](FAQ-SickBeard-custom)
+  - [SynoCLI-Disk](FAQ-SynoCliDisk)
   - [SynoCLI-File](FAQ-SynoCliFile)
   - [SynoCLI-NET](FAQ-SynoCliNet)
-  - [SynoCLI-Disk](FAQ-SynoCliDisk)
+  - [SynoCLI-Monitor](FAQ-SynoCliMonitor)
 - Concepts
   - [Users and Permissions](Permission-Concept)
   - [Permission Management](Permission-Management)
