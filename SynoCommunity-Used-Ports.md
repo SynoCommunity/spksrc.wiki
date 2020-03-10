@@ -43,6 +43,7 @@ Nzbhydra | 5075
 Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
 plexivity | 6060
 BitlBee | 6667 (irc)
+Bazarr | 6767
 Nzbget | 6789
 Icecast | 8000
 PlexPy Custom | 8010
@@ -84,3 +85,4 @@ Nzbget-testing | 9876
 Tvheadend | 9981 (http), 9982 (https)
 µMurmur | tcp/64738 (server), udp/64738 (voip)
 Ps3netsrv | 38008
+
