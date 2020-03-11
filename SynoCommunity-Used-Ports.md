@@ -36,6 +36,7 @@ DarkStat| 667
 Mosquitto | tcp/1883
 Museek-plus |  2240,  2242
 Monit | 2812
+ntopng | 3000
 squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
