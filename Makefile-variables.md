@@ -76,4 +76,4 @@ Variable name|Explanation|Example
 `SSS_SCRIPT`|Location of package specific DSM `start-stop-status`|`SSS_SCRIPT = src/dsm-control.sh`
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `INSTALL_PREFIX`|Override default binary install prefix location|Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target`
-`POST_STRIP_TARGET`| |`POST_STRIP_TARGET = deluge_extra_install`
+`POST_STRIP_TARGET`|Process extra installation after the stripping to the target files. |`POST_STRIP_TARGET = deluge_extra_install`
