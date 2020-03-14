@@ -53,7 +53,7 @@ Variable name|Explanation|Example
 `ADMIN_URL`|URL context for web based management interface. Optional|`ADMIN_URL = /`
 `RELOAD_UI`| |`RELOAD_UI = yes`
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
-`CHANGELOG`|For every SPK_REV, a changelog is added|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br>2. Second entry"`
+`CHANGELOG`|Description of changes related to the SPK_REV.|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br>2. Second entry"`
 `HOMEPAGE`|Software homepage|`HOMEPAGE = http://www.transmissionbt.com`
 `LICENSE`|Software license|`LICENSE  = GPLv2/GPLv3`
 `WIZARDS_DIR`|Location of the [wizard UI files](https://developer.synology.com/developer-guide/synology_package/WIZARD_UIFILES.html)|`WIZARDS_DIR = src/wizard`
@@ -77,5 +77,3 @@ Variable name|Explanation|Example
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `INSTALL_PREFIX`|Override default binary install prefix location|Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target`
 `POST_STRIP_TARGET`| |`POST_STRIP_TARGET = deluge_extra_install`
-`include`| |`include ../../mk/spksrc.spk.mk`
-
