@@ -2,27 +2,27 @@
 
 Variable name|Explanation|Example
 -----------------------|-----------|----
-`%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET={SPK_NAME}_configure (see cross/umurmur/Makefile)`
+`%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=umurmur_configure` `POST_PATCH_TARGET=python_post_patch`
 `GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
-`ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS=-L/some/path`
-`DEPENDS`|package depends on those tools|`DEPENDS = cross/openssl`
+`ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
+`DEPENDS`|package depends on those tools or libraries. |`DEPENDS = cross/openssl`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
 `UNSUPPORTED_ARCHS`|exclude those arches from being build|`UNSUPPORTED_ARCHS=cedarview`
-`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.2`
-`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS)`
+`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.2`
+`REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
+`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
 
 
 ## Available Variables in native/ Makefiles
 Variable name|Explanation|Example
 -----------------------|-----------|----
-`%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=mylib_configure`
+`%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`PRE_INSTALL_TARGET=mysql-connector-c_pre_install`
 `GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
 `NATIVE_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`NATIVE_LD_FLAGS=-L/some/path`
-`DEPENDS`|package depends on those tools|`DEPENDS = cross/openssl`
-`BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
-`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS)`
+`DEPENDS`|package depends on those tools|`DEPENDS = native/go-1.4`
+`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
 
 
 ## Available Variables in spk/ Makefiles
@@ -32,7 +32,7 @@ Variable name|Explanation|Example
 `SPK_NAME`|Package name|`SPK_NAME = deluge`
 `SPK_VERS`|Software version|`SPK_VERS = 1.3.12`
 `SPK_REV`|Package Revision number. Starts at `1`, goes up 1 for every subsequent release unrelated to SPK_VERS|`SPK_REV = 5`
-`SPK_ICON`|Icon to be used in DSM|`SPK_ICON = src/deluge.png`
+`SPK_ICON`|Icon to be used in DSM. Must be of quadratic shape. Use at least 256x256 pixel. |`SPK_ICON = src/deluge.png`
 `DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`|`DSM_UI_DIR = app`
 `BETA`|Marks a package as beta. Remove variable if not|`BETA=1`
 `REPORT_URL`|Link to beta package feedback submission. In `local.mk`|`REPORT_URL = https://github.com/SynoCommunity/spksrc/issues`
@@ -41,7 +41,8 @@ Variable name|Explanation|Example
 `DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
 `WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-packages)|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
 `SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python>=2.7.6-8"`
-`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used.|`REQUIRED_DSM = 5.0`
+`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.0`
+`REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
 `FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
 `OS_MIN_VERS`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VERS = 6.2-23739`
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
@@ -75,6 +76,6 @@ Variable name|Explanation|Example
 `SSS_SCRIPT`|Location of package specific DSM `start-stop-status`|`SSS_SCRIPT = src/dsm-control.sh`
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `INSTALL_PREFIX`|Override default binary install prefix location|Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target`
-`POST_STRIP_TARGET`| |`POST_STRIP_TARGET = deluge_extra_post_strip`
+`POST_STRIP_TARGET`| |`POST_STRIP_TARGET = deluge_extra_install`
 `include`| |`include ../../mk/spksrc.spk.mk`
 
