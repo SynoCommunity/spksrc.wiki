@@ -77,3 +77,5 @@ Variable name|Explanation|Example
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `INSTALL_PREFIX`| **Obsolete**. Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target` and must not be changed.|
 `POST_STRIP_TARGET`|Process extra installation after the stripping to the target files. |`POST_STRIP_TARGET = deluge_extra_install`
+`SPK_COMMANDS`|List of commands to create soft links in `/usr/local/` for command line tools. |`SPK_COMMANDS = bin/lua bin/luac`
+`SPK_LINKS`|List of `target:command` to create soft links with different names for command line tools. |`SPK_LINKS = /usr/local/bin/mutt:bin/mutt-utf8`
