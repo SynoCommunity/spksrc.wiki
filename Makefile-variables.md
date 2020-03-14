@@ -60,7 +60,7 @@ Variable name|Explanation|Example
 `CONF_DIR`|Location of the conf/ directory to include in package|`CONF_DIR = src/conf`
 `STARTABLE`|Required. Declares if package starts a service|`STARTABLE = no`
 `SERVICE_USER`|Runtime user account for [generic service support](Service-Support). `auto` is recommended|`SERVICE_USER=auto`
-`SERVICE_SETUP`|Shell script functions and variables for package [specific installation or service startup/stop process](Service-Support). Is not DSM `start-stop-status` script|`SERVICE_SETUP = src/service-setup.sh`
+`SERVICE_SETUP`|Shell script functions and variables for package [specific installation or service startup/stop process](Service-Support). Is not DSM `start-stop-status` script. When ever possible prefere `SERVICE_SETUP` over `SSS_SCRIPT` and `INSTALLER_SCRIPT`.|`SERVICE_SETUP = src/service-setup.sh`
 `SERVICE_PORT`|TCP port of [generic service support](Service-Support) for firewall and DSM shortcut. May be identical to `ADMIN_PORT`|`SERVICE_PORT = $(ADMIN_PORT)`
 `SERVICE_PORT_TITLE`|Protocol name for firewall interface. Default is package name|`SERVICE_PORT_TITLE=imaps`
 `SERVICE_PORT_PROTOCOL`|Protocol for DSM shortcut. Default is `http`|`SERVICE_PORT_PROTOCOL=https`
@@ -72,8 +72,8 @@ Variable name|Explanation|Example
 `SERVICE_COMMAND`|Service complete command line to fork with [generic service support](Service-Support)|`SERVICE_COMMAND = $${SYNOPKG_PKGDEST}/bin/myservice --port $${SERVICE_PORT}`
 `SERVICE_EXE`|Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
 `SERVICE_OPTIONS`|Process options for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_OPTIONS = --configuration $${SYNOPKG_PKGDEST}/var/myservice.conf --port $${SERVICE_PORT}`
-`INSTALLER_SCRIPT`|Location of package specific installer script. Replace generic installer|`INSTALLER_SCRIPT = src/installer.sh`
-`SSS_SCRIPT`|Location of package specific DSM `start-stop-status`|`SSS_SCRIPT = src/dsm-control.sh`
+`INSTALLER_SCRIPT`|Location of package specific installer script. Replace generic installer. Use `SERVICE_SETUP` intead, when possible. |`INSTALLER_SCRIPT = src/installer.sh`
+`SSS_SCRIPT`|Location of package specific DSM `start-stop-status`. Use `SERVICE_SETUP` intead, when possible. |`SSS_SCRIPT = src/dsm-control.sh`
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `INSTALL_PREFIX`|Override default binary install prefix location|Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target`
 `POST_STRIP_TARGET`|Process extra installation after the stripping to the target files. |`POST_STRIP_TARGET = deluge_extra_install`
