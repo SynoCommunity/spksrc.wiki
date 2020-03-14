@@ -48,7 +48,7 @@ Variable name|Explanation|Example
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
 `MAINTAINER`|The creator of the package or current maintainer|`MAINTAINER = Diaoul`
 `DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Quotes and parentheses must be escaped by backslash. |`DESCRIPTION = It\'s a \"great\" package`, `DESCRIPTION_FRE = C\'est un \"super\" package in French`
-`ADMIN_PORT`|Port for web based management interface of package|`ADMIN_PORT = 9091`
+`ADMIN_PORT`|Port for web based management interface of package. For new packages please choose a free port and update the list [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports) |`ADMIN_PORT = 9091`
 `ADMIN_PROTOCOL`|Protocol for web based management interface. Optional|`ADMIN_PROTOCOL = http`
 `ADMIN_URL`|URL context for web based management interface. Optional|`ADMIN_URL = /`
 `RELOAD_UI`| |`RELOAD_UI = yes`
@@ -58,7 +58,7 @@ Variable name|Explanation|Example
 `LICENSE`|Software license|`LICENSE  = GPLv2/GPLv3`
 `WIZARDS_DIR`|Location of the [wizard UI files](https://developer.synology.com/developer-guide/synology_package/WIZARD_UIFILES.html)|`WIZARDS_DIR = src/wizard`
 `CONF_DIR`|Location of the conf/ directory to include in package|`CONF_DIR = src/conf`
-`STARTABLE`|Required. Declares if package starts a service|`STARTABLE = no`
+`STARTABLE`|**Required**. Declares if package starts a service|`STARTABLE = no`
 `SERVICE_USER`|Runtime user account for [generic service support](Service-Support). `auto` is recommended|`SERVICE_USER=auto`
 `SERVICE_SETUP`|Shell script functions and variables for package [specific installation or service startup/stop process](Service-Support). Is not DSM `start-stop-status` script. When ever possible prefere `SERVICE_SETUP` over `SSS_SCRIPT` and `INSTALLER_SCRIPT`.|`SERVICE_SETUP = src/service-setup.sh`
 `SERVICE_PORT`|TCP port of [generic service support](Service-Support) for firewall and DSM shortcut. May be identical to `ADMIN_PORT`|`SERVICE_PORT = $(ADMIN_PORT)`
@@ -72,8 +72,8 @@ Variable name|Explanation|Example
 `SERVICE_COMMAND`|Service complete command line to fork with [generic service support](Service-Support)|`SERVICE_COMMAND = $${SYNOPKG_PKGDEST}/bin/myservice --port $${SERVICE_PORT}`
 `SERVICE_EXE`|Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
 `SERVICE_OPTIONS`|Process options for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_OPTIONS = --configuration $${SYNOPKG_PKGDEST}/var/myservice.conf --port $${SERVICE_PORT}`
-`INSTALLER_SCRIPT`|Location of package specific installer script. Replace generic installer. Use `SERVICE_SETUP` intead, when possible. |`INSTALLER_SCRIPT = src/installer.sh`
-`SSS_SCRIPT`|Location of package specific DSM `start-stop-status`. Use `SERVICE_SETUP` intead, when possible. |`SSS_SCRIPT = src/dsm-control.sh`
+`INSTALLER_SCRIPT`|Location of package specific installer script. Replace generic installer. Use `SERVICE_SETUP` instead, when possible. |`INSTALLER_SCRIPT = src/installer.sh`
+`SSS_SCRIPT`|Location of package specific DSM `start-stop-status`. Use `SERVICE_SETUP` instead, when possible. |`SSS_SCRIPT = src/dsm-control.sh`
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
-`INSTALL_PREFIX`|Override default binary install prefix location|Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target`
+`INSTALL_PREFIX`| **Obsolete**. Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target` and must not be changed.|
 `POST_STRIP_TARGET`|Process extra installation after the stripping to the target files. |`POST_STRIP_TARGET = deluge_extra_install`
