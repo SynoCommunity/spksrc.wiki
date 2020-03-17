@@ -32,6 +32,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | RS820+, RS820RP+ | Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | DS620slim	| Intel Celeron J3355	| Apollolake	| apollolake	| x86_64	|
 | DS120j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (armv8)	|
+| DS220j	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (armv8)	|
 | DS420j	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (armv8)	|
 ---
 ### x19 Series
