@@ -17,7 +17,7 @@ Try again at a later time. If the issue persists, here are some troubleshooting 
 
 ### I'm seeing a `400 Bad Request, The browser (or proxy) sent a request that this server could not understand`
 
-http://packages.synocommunity.com is the repository URL, and is meant for your NAS only.
+https://packages.synocommunity.com is the repository URL, and is meant for your NAS only.
 
 Visit https://synocommunity.com for details about the repository and the available packages.
 
@@ -41,7 +41,7 @@ A number of things need to happen before we can provide packages for a new model
 
 Synology does not provide any public information on release dates of toolchains, kernel sources and other associated files. They generally state that it can take up to several months before those are made available.
 
-Synology publishes the files on Sourceforge: http://sourceforge.net/projects/dsgpl/files. Use [Architecture per Synology model](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model) to look up the relation between a model and an architecture.
+Synology publishes the files on Sourceforge: https://sourceforge.net/projects/dsgpl/files/. Use [Architecture per Synology model](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model) to look up the relation between a model and an architecture.
 * The toolchain and kernel source has to be included in spksrc;
 
 At this point, anyone can build packages for that model.
@@ -54,7 +54,7 @@ At this point, anyone can build packages for that model.
 * Upon request, and based on best effort, we can publish packages for the previous DSM major version (currently DSM 4.3) on the SynoCommunity repository.
 * For DSM4.2 and older, we might not be able to provide packages. You can try to build the packages yourself.
 
-At the moment, DSM 6.x packages are not available from the online repository at http://packages.synocommunity.com . To provide these packages, SynoCommunity need to:
+At the moment, DSM 6.x packages are not available from the online repository at https://packages.synocommunity.com . To provide these packages, SynoCommunity need to:
 
 1. Import the DSM 6.x toolchains [#2666](https://github.com/SynoCommunity/spksrc/pull/2666) [#2727](https://github.com/SynoCommunity/spksrc/pull/2727)
 2. Test (and potentially make changes to) the packages [#2661](https://github.com/SynoCommunity/spksrc/pull/2661)
