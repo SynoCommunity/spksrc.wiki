@@ -1,7 +1,9 @@
 ## Install dependencies
 
-Adminer requires Apache 2.2 to runs properly, and any version of PHP 5 or PHP 7.
+Adminer requires Apache 2.2 to run properly, and any version of PHP 5 or PHP 7.
 You should select PHP version according to requirements from your other running PHP applications.
+
+You need to enable the required PHP Extensions in the default profile according the database products you want to access (mysql, sqlite, pgsql).
 
 ## PostgreSQL
 Synology uses UNIX sockets for PostgreSQL (`TYPE=local`). Here is the default `pg_hba.conf` from DSM `6.0.2-8451u9` :
