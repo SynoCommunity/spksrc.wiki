@@ -154,7 +154,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 ### Routers
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| MR2200ac	| Qualcomm IPQ4019	| dakota	| 	| 	|
+| MR2200ac	| Qualcomm IPQ4019	| dakota	| dakota	| armv7	|
 | RT2600ac	| Qualcomm IPQ8065	| ipq806x	| ipq806x	| armv7	|
 | RT1900ac	| Broadcom BCM58622	| northstarplus	| northstarplus	| armv7	|
 ---
