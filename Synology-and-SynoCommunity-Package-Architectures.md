@@ -15,7 +15,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 ### FS Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| 	| x86_64	|
+| FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| purley	| x86_64	|
 | FS3400 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | FS3017 | Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
 | FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
