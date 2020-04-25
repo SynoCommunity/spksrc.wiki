@@ -11,6 +11,7 @@ On routers you need to download the spk file for the correct [architecture](http
 
  * RT2600ac = ipq806x
  * RT1900ac = northstarplus
+ * Both + MR2200ac = armv7-1.2
 
 ![Install](https://user-images.githubusercontent.com/5497998/47244700-2ba58d00-d442-11e8-8fc6-0d436163195c.png)
 
