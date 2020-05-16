@@ -34,10 +34,11 @@ Dnscrypt Proxy | 53
 Oscam | 83
 DarkStat| 667
 Mosquitto | tcp/1883
-Museek-plus |  2240,  2242
+Museek-plus |  2240, 2242
 Monit | 2812
 ntopng | 3000
 squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
+Salt Master | 4505, 4506
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
 Nzbhydra | 5075
@@ -71,7 +72,7 @@ Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
 Maraschino | 8260
 Gateone | 8271
 Haproxy | 8280 
-Salt Master | 8282
+Salt Master | 8282 (API)
 SaltPad | 8283
 Flexget | 8290
 Shairport Sync | tcp/8303
