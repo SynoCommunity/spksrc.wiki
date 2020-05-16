@@ -72,6 +72,7 @@ Maraschino | 8260
 Gateone | 8271
 Haproxy | 8280 
 Salt Master | 8282
+SaltPad | 8283
 Flexget | 8290
 Shairport Sync | tcp/8303
 Radarr | tcp/8310
