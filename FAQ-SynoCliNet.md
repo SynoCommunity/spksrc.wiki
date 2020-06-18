@@ -7,7 +7,7 @@ The `synocli-net` package provides some network related tools to advanced Linux 
 - [mosh](https://mosh.org) <br/> Mosh: the mobile shell. [GPLv3+]
 - [socat](http://www.dest-unreach.org/socat/) <br/> socat - Multipurpose relay \(SOcket CAT)\. Socat is a command line based utility that establishes two bidirectional byte streams and transfers data between them. Because the streams can be constructed from a large set of different types of data sinks and sources, and because lots of address options may be applied to the streams, socat can be used for many different purposes. [GPLv2]
 - [fritzctl](https://github.com/bpicode/fritzctl) <br/> fritzctl is a command line client for the AVM FRITZ!Box primarily focused on the AVM Home Automation HTTP Interface. [MIT]
-- [ser2net](https://sourceforge.net/projects/ser2net/) <br/> Serial port to network proxy. ser2net provides a way for a user to connect from a network connection to a serial port. [GPLv2]
+- [ser2net](http://ser2net.sourceforge.net/) <br/> Serial port to network proxy. ser2net provides a way for a user to connect from a network connection to a serial port. [GPLv2]
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your
 system.
