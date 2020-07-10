@@ -28,6 +28,13 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RS2418+/RS2418RP+
     * DS1618+
 
+### geminilake (x64)
+* **x20 Series**
+    * DS220+
+    * DS420+
+    * DS720+
+    * DS920+
+
 ### broadwellnk (x64)
 * **FS Series**
     * FS1018
