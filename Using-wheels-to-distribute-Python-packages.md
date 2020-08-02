@@ -89,3 +89,8 @@ This also applies to wheels created by spksrc.
 - Python packages that are processed as `DEPENDS`, or cross packages, should not be included in requirements.txt or be commented out.
 - Errors such as `command 'gcc' failed with exit status 1` means cross-compiling is required.
 - In some cases, wheels appear to build successfully as a pure-python wheel, but fail to install or work correctly on the target. Make sure to test the package, and if you run into issues, try to cross-compile the wheel instead.
+
+## Notices
+
+- Some native wheel code may not compile without CFLAGS=-Wno-error=format-security
+- Some wheel code archive like gevent does not include generated C code. Prefer to download wheel source archives PyPi.org from https://pypi.org/project/gevent/1.4.0/#files

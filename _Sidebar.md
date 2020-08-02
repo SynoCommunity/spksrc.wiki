@@ -1,6 +1,7 @@
 - [[Home]]
 - [Packages](Package-Documentation-Index)
   - [[Adminer]]
+  - [Beets](FAQ-beets)
   - [[Comskip]]
   - [Debian Chroot](Debian-Chroot)
   - [[Duplicity]]
