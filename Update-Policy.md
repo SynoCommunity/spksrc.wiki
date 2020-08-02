@@ -127,11 +127,11 @@ make publish-arch-x64-6.1  publish-arch-armv7-6.1 publish-arch-aarch64-6.1 publi
 According to application's relevance, `publish-arch-armv7-1.2` may be excluded.
 
 After publish, go into repository:
-- login and check all builds are available https://synocommunity.com/admin/buildview/
+- login and check all builds are available https://synocommunity.com/admin/build/
 - activate the Build required for your test system
 - install and/or upgrade package from DSM Package Center to confirm package is properly signed
 - if KO, deactivate your build and investigate
-- if OK, active package Version https://synocommunity.com/admin/versionview/
+- if OK, active package Version https://synocommunity.com/admin/version/
 
 
 #### Optional/Obsolete: DSM 5.2 binaries incompatible with DSM 6.1
