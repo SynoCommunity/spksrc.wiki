@@ -4,6 +4,7 @@
   - [Beets](FAQ-beets)
   - [[Comskip]]
   - [Debian Chroot](Debian-Chroot)
+  - [Deluge](FAQ-Deluge)
   - [[Duplicity]]
   - [dnscrypt-proxy](FAQ-dnscrypt-proxy)
   - [FFmpeg](FAQ-FFmpeg)
