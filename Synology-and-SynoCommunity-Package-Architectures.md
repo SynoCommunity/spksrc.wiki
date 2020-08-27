@@ -33,6 +33,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS820+, RS820RP+ | Intel Atom C3538	| Denverton	| denverton	| x86_64	|
+| DS1520+ | Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
 | DS920+ | Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
 | DS720+ | Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
 | DS620slim	| Intel Celeron J3355	| Apollolake	| apollolake	| x86_64	|
