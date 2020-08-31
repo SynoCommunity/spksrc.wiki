@@ -34,6 +34,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS420+
     * DS720+
     * DS920+
+    * DS1520+
 
 ### broadwellnk (x64)
 * **FS Series**
