@@ -33,14 +33,10 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS820+, RS820RP+ | Intel Atom C3538	| Denverton	| denverton	| x86_64	|
-| DS1520+ | Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
-| DS920+ | Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
-| DS720+ | Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
+| DS720+, DS920+, DS1520+ | Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
 | DS620slim	| Intel Celeron J3355	| Apollolake	| apollolake	| x86_64	|
-| DS420+ | Intel Celeron J4025	| Geminilake	| geminilake	| x86_64	|
-| DS220+ | Intel Celeron J4025	| Geminilake	| geminilake	| x86_64	|
-| DS420j	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (armv8)	|
-| DS220j	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (armv8)	|
+| DS220+, DS420+ | Intel Celeron J4025	| Geminilake	| geminilake	| x86_64	|
+| DS220j, DS420j	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (armv8)	|
 | DS120j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (armv8)	|
 ---
 ### x19 Series
