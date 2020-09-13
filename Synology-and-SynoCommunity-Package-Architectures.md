@@ -29,6 +29,11 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | SA3400 | Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
 | SA3200D | Intel Xeon D-1521 x 2	| Broadwellntbap	| 	| x86_64	|
 ---
+### x21 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS1621xs+	| Intel Xeon D-1527	| Broadwellnk	| broadwellnk	| x86_64	|
+---
 ### x20 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
