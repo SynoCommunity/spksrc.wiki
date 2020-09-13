@@ -51,7 +51,7 @@ Icecast | 8000
 PlexPy Custom | 8010
 Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080
-Sickbeard | 8081
+SickChill | 8081
 Lazylibrarian | 8082
 Sickbeard Custom | 8083
 Domoticz | 8084
