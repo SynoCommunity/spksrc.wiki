@@ -31,10 +31,10 @@ Tt-rss | 80 | /tt-rss
 Application/Protocol | Port
 ---------------------|----- 
 Dnscrypt Proxy | 53
-Oscam | 83
+Oscam (obsolete) | 83
 DarkStat| 667
 Mosquitto | tcp/1883
-Museek-plus |  2240, 2242
+Museek-plus (obsolete) | 2240, 2242
 Monit | 2812
 ntopng | 3000
 squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
@@ -42,7 +42,7 @@ Salt Master | 4505, 4506
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
 Nzbhydra | 5075
-Ejabberd | tcp/5280 (http webgui) | http://DiskStation:5280/admin
+Ejabberd | tcp/5280 (http webgui)
 plexivity | 6060
 BitlBee | 6667 (irc)
 Bazarr | 6767
@@ -59,11 +59,11 @@ Xdm | 8085
 Nzbmegasearch | 8086
 HTPC-Manager | 8087
 OctoPrint | 8088
-Sabnzbd-testing | 8089 (obsolete)
+Sabnzbd-testing (obsolete) | 8089
 Mylar | 8090
 Deluge | 8112 (http webgui), 6881-6891 (incoming)
 Home Assistant (hassio) | 8123
-Firefox Sync Server 1.1 | 8130
+Firefox Sync Server 1.1 (obsolete) | 8130
 Firefox Sync Server 1.5 | 8132
 Headphones | 8181
 Headphones Custom | 8182
