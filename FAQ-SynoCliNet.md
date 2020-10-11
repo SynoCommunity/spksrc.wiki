@@ -10,6 +10,6 @@ The `synocli-net` package provides some network related tools to advanced Linux 
 - [ser2net](http://ser2net.sourceforge.net/) <br/> Serial port to network proxy. ser2net provides a way for a user to connect from a network connection to a serial port. [GPLv2]
 - [arp-scan](http://www.royhills.co.uk/wiki/index.php/Arp-scan_User_Guide) <br/> Command-line tool for system discovery and fingerprinting. It constructs and sends ARP requests to the specified IP addresses, and displays any responses that are received.
 For fingerprinting and resource updates the `Perl` package is required. [MIT]
+- [links](http://links.twibright.com/) <br/> Links is a web browser running in text mode. [GPLv2]
 
-As requirement, [enable SSH service](FAQ-ssh) to gain access to your
-system.
+As requirement, [enable SSH service](FAQ-ssh) to gain access to your system.
