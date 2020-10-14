@@ -33,8 +33,7 @@ to fail or work and their current status on DSM.
 ## Configuration edition
 
 As requirements, [enable SSH service](FAQ-ssh) to gain access to your system,
-installation of `nano` is recommended for beginners:
-https://synocommunity.com/package/nano
+installation of `nano` is recommended for beginners (contained in [SynoCli File Tools](https://synocommunity.com/package/synocli-file)). 
 
 Then use following command to edit configuration according to
 [application documentation](https://home-assistant.io/getting-started/configuration/)
