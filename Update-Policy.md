@@ -90,12 +90,16 @@ https://synocommunity.com/packages architecture links.
 
 ### Build
 
-Generate package with following Make targets, with `-j 6` or more if you have
+Generate package with following Make targets, with `-jX` or more if you have
 enough cores.
 
 ```
-make arch-x64-6.1 arch-armv7-6.1 arch-aarch64-6.1 arch-armv7-1.2 \
+make -j`nproc` arch-x64-6.1 arch-armv7-6.1 arch-aarch64-6.1 arch-armv7-1.2 \
      arch-qoriq-6.1 arch-evansport-6.1 arch-88f6281-6.1 arch-hi3535-6.1
+```
+The regular `all-supported` now also support parallel build and can be used such as:
+```
+make -j`nproc` all-supported
 ```
 
 Notice `x64`, `armv7` and `aarch64` are generic architectures generating a
@@ -134,6 +138,10 @@ try to parallelize, `spkrepo` will not appreciate.
 ```
 make publish-arch-x64-6.1  publish-arch-armv7-6.1 publish-arch-aarch64-6.1 publish-arch-armv7-1.2 \
      publish-arch-qoriq-6.1 publish-arch-evansport-6.1 publish-arch-88f6281-6.1 publish-arch-hi3535-6.1
+```
+Can also use `publish-all-supported` which will lead to a similar output.  Note that adding `-jX` will not operate in parallel build as publishing must be done serially:
+```
+make publish-all-supported
 ```
 
 According to application's relevance, `publish-arch-armv7-1.2` may be excluded.
