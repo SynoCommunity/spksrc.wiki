@@ -148,7 +148,7 @@ According to application's relevance, `publish-arch-armv7-1.2` may be excluded.
 
 After publish, go into repository:
 - login at https://synocommunity.com/admin/build/admin/
-- Check all builds are available https://synocommunity.com/admin/build/
+- Check all builds are available https://synocommunity.com/admin/build/ (_tip: filter by username using your own._)
 - activate the Build required for your test system
 - install and/or upgrade package from DSM Package Center to confirm package is properly signed
 - if KO, deactivate your build and investigate
