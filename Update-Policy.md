@@ -116,6 +116,18 @@ According to application's relevance, `arch-armv7-1.2` may be excluded.
 
 ### Publish
 
+In order to publish packages online you need a `local.mk` configuration file.  The `PUBLISH_API_KEY` is available through your profile at https://synocommunity.com/profile.  The file needs to be located at the top directory of `spksrc` and must contain the following:
+```
+PUBLISH_URL=https://api.synocommunity.com
+PUBLISH_API_KEY=<MYKEY>
+MAINTAINER?=
+MAINTAINER_URL=
+DISTRIBUTOR=SynoCommunity
+DISTRIBUTOR_URL=https://synocommunity.com/
+REPORT_URL=https://github.com/SynoCommunity/spksrc/issues
+DEFAULT_TC=6.1
+```
+
 After local tests, submit packages to online repository and be patient. Do not
 try to parallelize, `spkrepo` will not appreciate.
 
