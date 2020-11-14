@@ -62,3 +62,4 @@ Radius | TCP | 1812, 18120
 Visual Station | UDP | 19999
 DLNA | TCP | 50001-50002
 SSDP | UDP | 55900-55910
+???? | UDP | 4000
