@@ -86,6 +86,7 @@ Transmission | tcp/9091, udp/9091 (bittorrent)
 Jackett | 9117
 Nzbget-testing | 9876
 Tvheadend | 9981 (http), 9982 (https)
-uMurmur (µMurmur) | tcp/64738 (server), udp/64738 (voip)
 Ps3netsrv | 38008
+UrBackup | 55414
+uMurmur (µMurmur) | tcp/64738 (server), udp/64738 (voip)
 
