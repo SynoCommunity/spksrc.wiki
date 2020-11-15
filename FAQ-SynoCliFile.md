@@ -13,6 +13,7 @@ The `synocli-file` package provides some file related tools to advanced Linux us
 - [detox](http://detox.sourceforge.net/) <br/> Detox is a utility designed to clean up filenames. It replaces difficult to work with characters, such as spaces, with standard equivalents. It will also clean up filenames with UTF-8 or Latin-1 (or CP-1252) characters in them. [BSD]
 - [rmlint](https://rmlint.readthedocs.io/en/latest/) <br/> rmlint finds space waste and other broken things on your filesystem and offers to remove it. [GPLv3]
 - [ripgrep](https://github.com/BurntSushi/ripgrep) <br/> `rg` is a line-oriented search tool that recursively searches your current directory for a regex pattern. [public domain/Unlicense]
+- [zstd](https://facebook.github.io/zstd/) <br/> Zstandard (`zstd`) is a fast compression algorithm, providing high compression ratios. It also offers a special mode for small data, called dictionary compression. [GPLv2/BSD]
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your
 system.
