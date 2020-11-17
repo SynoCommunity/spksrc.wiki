@@ -53,29 +53,36 @@ At the end of the process, the SPK will be available in ``spksrc/packages/``.
 
 # Create a package
 
-Creating an SPK usually starts with cross-compiling the underlying package(s). To do so, you can copy an existing Makefile from another package. For example:
+Creating an SPK usually starts with cross-compiling the underlying package and its dependencies. To do so, you can copy an existing Makefile from another package. For example:
 
 * Copy a standard cross package like ``spksrc/cross/transmission/Makefile``
   in your new package directory ``spksrc/cross/newpackage/``;
 * Edit the Makefile variables so it fits your new package;
 * Empty variables ``DEPENDS`` and ``CONFIGURE_ARGS`` in the Makefile;
+* Create the digests file with ``make digests`` to verify the download link and create the digests file with file hashes to validate the file content (call ``make clean`` before calling ``make digests`` again after failed downloads).
+* Create a digests file for every new or updated cross package.
 * Try to cross-compile and fix issues as they come (missing dependencies, configure arguments, patches):
 
   * ``cd spksrc/cross/newpackage/``;
-  * ``make arch-88f6281``;
+  * ``make arch-x64``;
   * Use ``make clean`` to clean up the whole working directory after a failed attempt.
+  * Compile for and arm arch to validate cross compilation.
+  * ``make arch-armv7``;
 
 Once you have been able to successfully cross-compile the package:
 * Create a PLIST file with the same syntax as
   ``spksrc/cross/transmission/PLIST`` but based on the auto-generated PLIST for your
   new package at ``spksrc/cross/newpackage/work-88f6281/newpackage.plist``;
   * For more background, see [PLIST files](https://github.com/SynoCommunity/spksrc/wiki/PLIST-files).
-* Create a digests file with ``make digests`` for every new or updated cross package.
+
+* Compile for all supported processor architectures:
+  * ``make all-supported``;
+* Define incompatible archs with ``UNSUPPORTED_ARCHS`` (optinal) and document the reason for it.
 
 The next step is to create the SPK itself:
 
 * Copy a standard SPK directory like ``spksrc/spk/transmission``;
-  in your new SPK directory ``spksrc/spk/newspk``;
+  into your new SPK directory ``spksrc/spk/newspk``;
 * Edit the Makefile so it fits the new SPK;
 * Build and test to make sure the package works. Take into consideration that package updates should work correctly.
 
@@ -93,11 +100,11 @@ The next step is to create the SPK itself:
 After all that hard work, you should submit a pull request to have your work merged with the main repository
 on GitHub and published in [SynoCommunity's repository](https://synocommunity.com).
 
-## Contribution CheckList
+## Contribution Checklist
 To be confident your contribution will be accepted
-- Successfully build at least `make arch-x64-6.1 arch-aarch64-6.1` to confirm cross-compilation for recent ARMv8 platforms
+- Successfully build for current archs with `make all-supported`.
 - Look for make output `Stripping ... failed!` because of invalid directives in [PLIST files](https://github.com/SynoCommunity/spksrc/wiki/PLIST-files)
-- Custom targets follow naming convention `package_original_target` for instance `tree_install_target`
+- Custom targets follow naming convention `INSTALL_TARGET = newpackage_install`
 - Any useless elements (files, variables, targets) from previous trials have been cleaned
 
 ## For small changes (bugfixes, small new features, ...)
