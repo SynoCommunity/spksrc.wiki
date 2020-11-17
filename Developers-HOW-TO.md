@@ -66,7 +66,7 @@ Creating an SPK usually starts with cross-compiling the underlying package and i
   * ``cd spksrc/cross/newpackage/``;
   * ``make arch-x64``;
   * Use ``make clean`` to clean up the whole working directory after a failed attempt.
-  * Compile for and arm arch to validate cross compilation.
+  * Compile for any arm arch to validate cross compilation.
   * ``make arch-armv7``;
 
 Once you have been able to successfully cross-compile the package:
