@@ -55,6 +55,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS918+
 
 ### rtd1296 (armv8)
+* **x20 Series**
+    * DS220j
 * **x19 Series**
     * RS819
 * **x18 Series**
