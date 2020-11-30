@@ -108,7 +108,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Glances	| 	|
 | ❌️	| Global Disaster Alert and Coordination System (GDACS)	| missing: haversine	|
 | ✔️	| Gogogate2	| 	|
-| ❌️	| Google Cast	| not responding (neither config dialog nor error in log)	|
+| ☑️	| Google Cast	| needs device	|
 | ✔️	| Google Hangouts	| 	|
 | ✔️	| GPSLogger	| 	|
 | ✔️	| Griddy Power	| 	|
@@ -151,7 +151,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Mill	| 	|
 | ✔️	| Minecraft Server	| 	|
 | ☑️	| Minut Point	| needs configuration	|
-| ❌️	| Mobile App	| not responding (neither config dialog nor error in log)	|
+| ☑️	| Mobile App	| needs mobile App for integration	|
 | ✔️	| Monoprice 6-Zone Amplifier	| 	|
 | ✔️	| MQTT	| 	|
 | ✔️	| MyQ	| 	|
@@ -160,7 +160,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Neato Botvac	| 	|
 | ✔️	| Nest	| 	|
 | ☑️	| Nest	| needs configuration	|
-| ❌️	| Netatmo	| not responding (neither config dialog nor error in log)	|
+| ☑️	| Netatmo	| needs account at netatmo.com	|
 | ✔️	| Network UPS Tools (NUT)	| 	|
 | ✔️	| Nexia	| 	|
 | ✔️	| Notion	| 	|
@@ -170,7 +170,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| OpenUV	| 	|
 | ❌️	| OpenZWave (beta)	| Aborted, mqtt integration not configured.	|
 | ✔️	| OVO Energy	| Log warning: could not find handler for: _handle_resolve	|
-| ❌️	| OwnTracks	| not responding (neither config dialog nor error in log)	|
+| ☑️	| OwnTracks	| not responding, but after refresh shows configurable integration	|
 | ✔️	| Panasonic Viera	| 	|
 | ❌️	| Philips Dynalite	| Aborted	|
 | ✔️	| Philips Hue	| 	|
@@ -180,7 +180,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Plugwise	| 	|
 | ✔️	| Plum Lightpad	| 	|
 | ✔️	| PoolSense	| 	|
-| ❌️	| Rachio	| not responding (neither config dialog nor error in log)	|
+| ✔️	| Rachio	| 	|
 | ✔️	| RainMachine	| 	|
 | ✔️	| Ring	| 	|
 | ✔️	| Roku	| 	|
@@ -193,7 +193,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| SimpliSafe	| 	|
 | ☑️	| Smappee	| needs configuration	|
 | ✔️	| SmartHab	| 	|
-| ❌️	| SmartThings	| not responding (neither config dialog nor error in log)	|
+| ☑️	| SmartThings	| needs configuration (invalid web hook)	|
 | ✔️	| SMHI	| 	|
 | ❌️	| SMS notifications via GSM-modem	| missing python-gammu	|
 | ✔️	| Solar-Log	| 	|
@@ -208,15 +208,15 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Spain electricity hourly pricing (PVPC)	| 	|
 | ✔️	| Speedtest.net	| 	|
 | ☑️	| Spotify	| needs configuration	|
-| ❌️	| StarLine	| Log shows successful installation, but component does not install.	|
+| ❌️	| StarLine	| Log shows successful installation, but component gets not visible in integrations.	|
 | ✔️	| Synology DSM	| 	|
 | ✔️	| Tado	| 	|
 | ✔️	| Telldus Live	| 	|
 | ✔️	| Tesla	| 	|
 | ✔️	| Tesla Powerwall	| 	|
 | ✔️	| Tibber	| 	|
-| ❌️	| Tile	| failed to cross compile: typed-ast==1.4.1	|
-| ❌️	| Toon	| not responding (neither config dialog nor error in log)	|
+| ❌️	| Tile	| failed to cross compile 'typed-ast==1.4.1' in spksrc environment.	|
+| ☑️	| Toon	| needs configuration	|
 | ✔️	| TP-Link Kasa Smart	| 	|
 | ✔️	| Traccar	| 	|
 | ✔️	| Transmission	| 	|
@@ -238,7 +238,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Wolf SmartSet Service	| 	|
 | ✔️	| Xiaomi Gateway (Aqara)	| 	|
 | ✔️	| Xiaomi Miio	| 	|
-| ❌️	| Z-Wave	| not responding (neither config dialog nor error in log)	|
+| ❌️	| Z-Wave	| missing requirement: homeassistant-pyozw	|
 | ✔️	| Zerproc	| 	|
 | ✔️	| Certificate Expiry (ger: Zertifikatsablauf)	| 	|
 | ✔️	| Zigbee Home Automation	| 	|
