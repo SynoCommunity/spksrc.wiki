@@ -50,7 +50,7 @@ service log
 Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://github.com/SynoCommunity/spksrc/pull/4149)
 | 🏁	| Name	| Remarks	|
 | :----	| :--------	| :-----------	|
-| ✔️	| Abode	| homeassistant-pyozw failed, missing wheel: open-zwave	|
+| ✔️	| Abode	| 	|
 | ✔️	| AccuWeather	| 	|
 | ✔️	| AdGuard Home	| 	|
 | ✔️	| Agent DVR	| 	|
