@@ -189,7 +189,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Samsung SyncThru Printer	| 	|
 | ✔️	| Sense	| 	|
 | ✔️	| Sentry	| 	|
-| ✔️	| Shopping List	| Component may have localized name (ger: Einkaufliste)	|
+| ✔️	| Shopping List	| Component may have localized name (ger: Einkaufsliste)	|
 | ✔️	| SimpliSafe	| 	|
 | ☑️	| Smappee	| needs configuration	|
 | ✔️	| SmartHab	| 	|
