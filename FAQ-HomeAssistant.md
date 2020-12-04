@@ -55,8 +55,8 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| AdGuard Home	| 	|
 | ✔️	| Agent DVR	| 	|
 | ✔️	| Airly	| 	|
-| ❌	| AirVisual	| missing: pyarivisual despite v4.4.0 is contained	|
-| ☑️	| Almond	| needs configuration	|
+| ✔️	| AirVisual	| 	|
+| ✔️	| Almond	| 	|
 | ☑️	| Ambiclimate	| needs configuration	|
 | ✔️	| Ambient Weather Station	| 	|
 | ✔️	| Apple iCloud	| 	|
@@ -74,6 +74,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Bond	| 	|
 | ✔️	| Brother Printer	| 	|
 | ✔️	| BSB-Lan	| 	|
+| ✔️	| Certificate Expiry (ger: Zertifikatsablauf)	| 	|
 | ✔️	| Control4	| 	|
 | ✔️	| CoolMasterNet	| 	|
 | ✔️	| Coronavirus (COVID-19)	| 	|
@@ -96,7 +97,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| ESPHome	| 	|
 | ✔️	| Etekcity VeSync	| 	|
 | ✔️	| Flick Electric	| 	|
-| ❌	| Flu Near You	| missing: pyfluenearyou	|
+| ✔️	| Flu Near You	| 	|
 | ✔️	| Flume	| 	|
 | ✔️	| forked-daapd	| 	|
 | ✔️	| Freebox	| 	|
@@ -169,8 +170,8 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| OpenTherm Gateway
 | ✔️	| OpenUV	| 	|
 | ❌️	| OpenZWave (beta)	| Aborted, mqtt integration not configured.	|
-| ✔️	| OVO Energy	| Log warning: could not find handler for: _handle_resolve	|
-| ☑️	| OwnTracks	| not responding, but after refresh shows configurable integration	|
+| ✔️	| OVO Energy	| 	|
+| ☑️	| OwnTracks	| no errors, not responding, but after page refresh shows configurable integration	|
 | ✔️	| Panasonic Viera	| 	|
 | ❌️	| Philips Dynalite	| Aborted	|
 | ✔️	| Philips Hue	| 	|
@@ -184,7 +185,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| RainMachine	| 	|
 | ✔️	| Ring	| 	|
 | ✔️	| Roku	| 	|
-| ☑️	| Rollease Acmeda Automate	| Aborted, no new pulse hubs discovered.	|
+| ☑️	| Rollease Acmeda Automate	| Aborted, no new Pulse hubs discovered.	|
 | ✔️	| Samsung Smart TV	| 	|
 | ✔️	| Samsung SyncThru Printer	| 	|
 | ✔️	| Sense	| 	|
@@ -193,18 +194,18 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| SimpliSafe	| 	|
 | ☑️	| Smappee	| needs configuration	|
 | ✔️	| SmartHab	| 	|
-| ☑️	| SmartThings	| needs configuration (invalid web hook)	|
+| ☑️	| SmartThings	| needs configuration (invalid Webhook-URL)	|
 | ✔️	| SMHI	| 	|
-| ❌️	| SMS notifications via GSM-modem	| missing python-gammu	|
+| ❌️	| SMS notifications via GSM-modem	| python-gammu: Failed to find Gammu!	|
 | ✔️	| Solar-Log	| 	|
 | ✔️	| SolarEdge	| 	|
 | ✔️	| Soma Connect	| 	|
-| ☑️	| Somfy	| needs configuration	|
+| ☑️	| Somfy	| needs a login on somfy.com	|
 | ✔️	| Sonarr	| 	|
 | ✔️	| Sonos	| 	|
 | ✔️	| Sony Bravia TV	| 	|
 | ✔️	| Sony PlayStation 4	| 	|
-| ❌️	| Sony Songpal	| Log error: No module named 'songpal'	|
+| ✔️	| Sony Songpal	| 	|
 | ✔️	| Spain electricity hourly pricing (PVPC)	| 	|
 | ✔️	| Speedtest.net	| 	|
 | ☑️	| Spotify	| needs configuration	|
@@ -240,5 +241,4 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Xiaomi Miio	| 	|
 | ❌️	| Z-Wave	| missing requirement: homeassistant-pyozw	|
 | ✔️	| Zerproc	| 	|
-| ✔️	| Certificate Expiry (ger: Zertifikatsablauf)	| 	|
 | ✔️	| Zigbee Home Automation	| 	|
