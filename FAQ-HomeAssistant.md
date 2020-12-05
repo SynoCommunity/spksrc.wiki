@@ -107,7 +107,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| GeoNet NZ Volcano	| 	|
 | ✔️	| GIOŚ	| 	|
 | ✔️	| Glances	| 	|
-| ❌️	| Global Disaster Alert and Coordination System (GDACS)	| missing: haversine	|
+| ✔️	| Global Disaster Alert and Coordination System (GDACS)	| 	|
 | ✔️	| Gogogate2	| 	|
 | ☑️	| Google Cast	| needs device	|
 | ✔️	| Google Hangouts	| 	|
