@@ -169,7 +169,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| ONVIF	| 	|
 | ✔️	| OpenTherm Gateway
 | ✔️	| OpenUV	| 	|
-| ❌️	| OpenZWave (beta)	| Aborted, mqtt integration not configured.	|
+| ☑️	| OpenZWave (beta)	| needs configured mqtt integration	|
 | ✔️	| OVO Energy	| 	|
 | ☑️	| OwnTracks	| no errors, not responding, but after page refresh shows configurable integration	|
 | ✔️	| Panasonic Viera	| 	|
