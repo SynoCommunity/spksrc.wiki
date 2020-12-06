@@ -84,7 +84,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Denon HEOS	| 	|
 | ✔️	| devolo Home Control	| 	|
 | ✔️	| Dexcom	| 	|
-| ✔️	| Dialogflow	| 	|
+| ✔️	| Dialogflow	| web hook	|
 | ✔️	| DirecTV	| 	|
 | ✔️	| DoorBird	| 	|
 | ✔️	| Dune HD	| 	|
@@ -102,7 +102,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| forked-daapd	| 	|
 | ✔️	| Freebox	| 	|
 | ✔️	| Garmin Connect	| 	|
-| ✔️	| Geofency	| 	|
+| ✔️	| Geofency	| web hook	|
 | ✔️	| GeoNet NZ Quakes	| 	|
 | ✔️	| GeoNet NZ Volcano	| 	|
 | ✔️	| GIOŚ	| 	|
@@ -111,7 +111,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Gogogate2	| 	|
 | ☑️	| Google Cast	| needs device	|
 | ✔️	| Google Hangouts	| 	|
-| ✔️	| GPSLogger	| 	|
+| ✔️	| GPSLogger	| web hook	|
 | ✔️	| Griddy Power	| 	|
 | ✔️	| Hi-Link HLK-SW16	| 	|
 | ✔️	| Hisense AEH-W4A1	| 	|
@@ -124,7 +124,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Huawei LTE	| 	|
 | ✔️	| Hunter Douglas PowerView	| 	|
 | ✔️	| HVV Departures	| 	|
-| ✔️	| IFTTT	| 	|
+| ✔️	| IFTTT	| web hook	|
 | ✔️	| IKEA TRÅDFRI	| 	|
 | ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 	|
 | ✔️	| Internet Printing Protocol (IPP)	| 	|
@@ -138,13 +138,13 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Konnected.io	| 	|
 | ✔️	| Life360	| 	|
 | ✔️	| LIFX	| 	|
-| ✔️	| Locative	| 	|
+| ✔️	| Locative	| web hook	|
 | ☑️	| Logi Circle	| needs configuration	|
 | ✔️	| Logitech Harmony Hub	| 	|
 | ✔️	| Logitech Squeezebox	| 	|
 | ✔️	| Local IP-Address	| 	|
 | ✔️	| Luftdaten	| 	|
-| ✔️	| Mailgun	| 	|
+| ✔️	| Mailgun	| web hook	|
 | ✔️	| MELCloud	| 	|
 | ✔️	| Met Office	| 	|
 | ✔️	| Meteorologisk institutt (Met.no)	| 	|
@@ -161,12 +161,12 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Neato Botvac	| 	|
 | ✔️	| Nest	| 	|
 | ☑️	| Nest	| needs configuration	|
-| ☑️	| Netatmo	| needs account at netatmo.com	|
+| ✔️	| Netatmo	| 	|
 | ✔️	| Network UPS Tools (NUT)	| 	|
 | ✔️	| Nexia	| 	|
 | ✔️	| Notion	| 	|
 | ✔️	| NuHeat	| 	|
-| ✔️	| ONVIF	| 	|
+| ❌️	| ONVIF	| missing zeep.asyncio	|
 | ✔️	| OpenTherm Gateway
 | ✔️	| OpenUV	| 	|
 | ☑️	| OpenZWave (beta)	| needs configured mqtt integration	|
@@ -176,7 +176,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ❌️	| Philips Dynalite	| Aborted	|
 | ✔️	| Philips Hue	| 	|
 | ✔️	| Pi-hole	| 	|
-| ✔️	| Plaato Airlock	| 	|
+| ✔️	| Plaato Airlock	| web hook	|
 | ✔️	| Plex Media Server	| 	|
 | ✔️	| Plugwise	| 	|
 | ✔️	| Plum Lightpad	| 	|
@@ -200,7 +200,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Solar-Log	| 	|
 | ✔️	| SolarEdge	| 	|
 | ✔️	| Soma Connect	| 	|
-| ☑️	| Somfy	| needs a login on somfy.com	|
+| ✔️	| Somfy	| 	|
 | ✔️	| Sonarr	| 	|
 | ✔️	| Sonos	| 	|
 | ✔️	| Sony Bravia TV	| 	|
@@ -223,7 +223,7 @@ Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://githu
 | ✔️	| Transmission	| 	|
 | ✔️	| Tuya	| 	|
 | ✔️	| Twente Milieu	| 	|
-| ✔️	| Twilio	| 	|
+| ✔️	| Twilio	| web hook	|
 | ✔️	| Ubiquiti UniFi	| 	|
 | ✔️	| Universal Devices ISY994	| 	|
 | ✔️	| Universal Powerline Bus (UPB)	| 	|
