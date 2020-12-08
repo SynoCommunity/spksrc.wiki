@@ -42,6 +42,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * **x18 Series**
     * DS3018xs
     * FS1018
+* **x19 Series**
+    * RS1619xs+
 
 ### apollolake (x64)
 * **x20 Series**
@@ -75,8 +77,6 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * **FS Series**
     * FS3400
     * FS2017
-* **x19 Series**
-    * RS1619xs+
 * **x18 Series**
     * RS3618xs	
 * **x17 Series**
