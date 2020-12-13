@@ -47,198 +47,203 @@ When restarting service after enabling component in configuration, please check
 service log
 
 ## State of Default Integrations (Components)
-Current State as of Home Assistant v0.114.2-9 [Pull Request #4149](https://github.com/SynoCommunity/spksrc/pull/4149)
-| 🏁	| Name	| Remarks	|
-| :----	| :--------	| :-----------	|
-| ✔️	| Abode	| 	|
-| ✔️	| AccuWeather	| 	|
-| ✔️	| AdGuard Home	| 	|
-| ✔️	| Agent DVR	| 	|
-| ✔️	| Airly	| 	|
-| ✔️	| AirVisual	| 	|
-| ✔️	| Almond	| 	|
-| ☑️	| Ambiclimate	| needs configuration	|
-| ✔️	| Ambient Weather Station	| 	|
-| ✔️	| Apple iCloud	| 	|
-| ✔️	| Arcam FMJ Receivers	| 	|
-| ✔️	| Atag	| 	|
-| ✔️	| August	| 	|
-| ✔️	| AVM FRITZ!Box	| 	|
-| ✔️	| Avri	| 	|
-| ✔️	| Awair	| 	|
-| ✔️	| Axis	| 	|
-| ✔️	| Azure DevOps	| 	|
-| ✔️	| Belkin WeMo	| 	|
-| ✔️	| BleBox devices	| 	|
-| ✔️	| Blink	| 	|
-| ✔️	| Bond	| 	|
-| ✔️	| Brother Printer	| 	|
-| ✔️	| BSB-Lan	| 	|
-| ✔️	| Certificate Expiry (ger: Zertifikatsablauf)	| 	|
-| ✔️	| Control4	| 	|
-| ✔️	| CoolMasterNet	| 	|
-| ✔️	| Coronavirus (COVID-19)	| 	|
-| ✔️	| Daikin AC	| 	|
-| ✔️	| deCONZ	| 	|
-| ✔️	| Denon AVR Network Receivers	| 	|
-| ✔️	| Denon HEOS	| 	|
-| ✔️	| devolo Home Control	| 	|
-| ✔️	| Dexcom	| 	|
-| ✔️	| Dialogflow	| web hook	|
-| ✔️	| DirecTV	| 	|
-| ✔️	| DoorBird	| 	|
-| ✔️	| Dune HD	| 	|
-| ✔️	| ecobee	| 	|
-| ✔️	| Elexa Guardian	| 	|
-| ✔️	| Elgato Key Light	| 	|
-| ✔️	| Elk-M1 Control	| 	|
-| ✔️	| Emulated Roku	| 	|
-| ✔️	| EnOcean	| 	|
-| ✔️	| ESPHome	| 	|
-| ✔️	| Etekcity VeSync	| 	|
-| ✔️	| Flick Electric	| 	|
-| ✔️	| Flu Near You	| 	|
-| ✔️	| Flume	| 	|
-| ✔️	| forked-daapd	| 	|
-| ✔️	| Freebox	| 	|
-| ✔️	| Garmin Connect	| 	|
-| ✔️	| Geofency	| web hook	|
-| ✔️	| GeoNet NZ Quakes	| 	|
-| ✔️	| GeoNet NZ Volcano	| 	|
-| ✔️	| GIOŚ	| 	|
-| ✔️	| Glances	| 	|
-| ✔️	| Global Disaster Alert and Coordination System (GDACS)	| 	|
-| ✔️	| Gogogate2	| 	|
-| ☑️	| Google Cast	| needs device	|
-| ✔️	| Google Hangouts	| 	|
-| ✔️	| GPSLogger	| web hook	|
-| ✔️	| Griddy Power	| 	|
-| ✔️	| Hi-Link HLK-SW16	| 	|
-| ✔️	| Hisense AEH-W4A1	| 	|
-| ✔️	| Home Assistant iOS	| 	|
-| ☑️	| Home Connect	| needs configuration	|
-| ✔️	| HomeKit Bridge	| 	|
-| ✔️	| HomeKit-Controller	| 	|
-| ✔️	| HomematicIP Cloud	| 	|
-| ✔️	| Honeywell Total Connect Alarm	| 	|
-| ✔️	| Huawei LTE	| 	|
-| ✔️	| Hunter Douglas PowerView	| 	|
-| ✔️	| HVV Departures	| 	|
-| ✔️	| IFTTT	| web hook	|
-| ✔️	| IKEA TRÅDFRI	| 	|
-| ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 	|
-| ✔️	| Internet Printing Protocol (IPP)	| 	|
-| ☑️	| IQVIA	| all except x64 archs (numpy)	|
-| ✔️	| iRobot Roomba	| 	|
-| ✔️	| Islamic Prayer Times	| 	|
-| ✔️	| Itho Daalderop Spider	| 	|
-| ✔️	| iZone	| 	|
-| ✔️	| Jandy iAqualink	| 	|
-| ✔️	| JuiceNet	| 	|
-| ✔️	| Konnected.io	| 	|
-| ✔️	| Life360	| 	|
-| ✔️	| LIFX	| 	|
-| ✔️	| Locative	| web hook	|
-| ☑️	| Logi Circle	| needs configuration	|
-| ✔️	| Logitech Harmony Hub	| 	|
-| ✔️	| Logitech Squeezebox	| 	|
-| ✔️	| Local IP-Address	| 	|
-| ✔️	| Luftdaten	| 	|
-| ✔️	| Mailgun	| web hook	|
-| ✔️	| MELCloud	| 	|
-| ✔️	| Met Office	| 	|
-| ✔️	| Meteorologisk institutt (Met.no)	| 	|
-| ✔️	| Mikrotik	| 	|
-| ✔️	| Mill	| 	|
-| ✔️	| Minecraft Server	| 	|
-| ☑️	| Minut Point	| needs configuration	|
-| ☑️	| Mobile App	| needs mobile App for integration	|
-| ✔️	| Monoprice 6-Zone Amplifier	| 	|
-| ✔️	| MQTT	| 	|
-| ✔️	| MyQ	| 	|
-| ✔️	| Météo-France	| 	|
-| ✔️	| National Weather Service (NWS)	| 	|
-| ✔️	| Neato Botvac	| 	|
-| ✔️	| Nest	| 	|
-| ☑️	| Nest	| needs configuration	|
-| ✔️	| Netatmo	| 	|
-| ✔️	| Network UPS Tools (NUT)	| 	|
-| ✔️	| Nexia	| 	|
-| ✔️	| Notion	| 	|
-| ✔️	| NuHeat	| 	|
-| ❌️	| ONVIF	| missing zeep.asyncio	|
-| ✔️	| OpenTherm Gateway
-| ✔️	| OpenUV	| 	|
-| ☑️	| OpenZWave (beta)	| needs configured mqtt integration	|
-| ✔️	| OVO Energy	| 	|
-| ☑️	| OwnTracks	| no errors, not responding, but after page refresh shows configurable integration	|
-| ✔️	| Panasonic Viera	| 	|
-| ❌️	| Philips Dynalite	| Aborted	|
-| ✔️	| Philips Hue	| 	|
-| ✔️	| Pi-hole	| 	|
-| ✔️	| Plaato Airlock	| web hook	|
-| ✔️	| Plex Media Server	| 	|
-| ✔️	| Plugwise	| 	|
-| ✔️	| Plum Lightpad	| 	|
-| ✔️	| PoolSense	| 	|
-| ✔️	| Rachio	| 	|
-| ✔️	| RainMachine	| 	|
-| ✔️	| Ring	| 	|
-| ✔️	| Roku	| 	|
-| ☑️	| Rollease Acmeda Automate	| Aborted, no new Pulse hubs discovered.	|
-| ✔️	| Samsung Smart TV	| 	|
-| ✔️	| Samsung SyncThru Printer	| 	|
-| ✔️	| Sense	| 	|
-| ✔️	| Sentry	| 	|
-| ✔️	| Shopping List	| Component may have localized name (ger: Einkaufsliste)	|
-| ✔️	| SimpliSafe	| 	|
-| ☑️	| Smappee	| needs configuration	|
-| ✔️	| SmartHab	| 	|
-| ☑️	| SmartThings	| needs configuration (invalid Webhook-URL)	|
-| ✔️	| SMHI	| 	|
-| ❌️	| SMS notifications via GSM-modem	| python-gammu: Failed to find Gammu!	|
-| ✔️	| Solar-Log	| 	|
-| ✔️	| SolarEdge	| 	|
-| ✔️	| Soma Connect	| 	|
-| ✔️	| Somfy	| 	|
-| ✔️	| Sonarr	| 	|
-| ✔️	| Sonos	| 	|
-| ✔️	| Sony Bravia TV	| 	|
-| ✔️	| Sony PlayStation 4	| 	|
-| ✔️	| Sony Songpal	| 	|
-| ✔️	| Spain electricity hourly pricing (PVPC)	| 	|
-| ✔️	| Speedtest.net	| 	|
-| ☑️	| Spotify	| needs configuration	|
-| ❌️	| StarLine	| Log shows successful installation, but component gets not visible in integrations.	|
-| ✔️	| Synology DSM	| 	|
-| ✔️	| Tado	| 	|
-| ✔️	| Telldus Live	| 	|
-| ✔️	| Tesla	| 	|
-| ✔️	| Tesla Powerwall	| 	|
-| ✔️	| Tibber	| 	|
-| ❌️	| Tile	| failed to cross compile 'typed-ast==1.4.1' in spksrc environment.	|
-| ☑️	| Toon	| needs configuration	|
-| ✔️	| TP-Link Kasa Smart	| 	|
-| ✔️	| Traccar	| 	|
-| ✔️	| Transmission	| 	|
-| ✔️	| Tuya	| 	|
-| ✔️	| Twente Milieu	| 	|
-| ✔️	| Twilio	| web hook	|
-| ✔️	| Ubiquiti UniFi	| 	|
-| ✔️	| Universal Devices ISY994	| 	|
-| ✔️	| Universal Powerline Bus (UPB)	| 	|
-| ✔️	| UPnP	| 	|
-| ✔️	| Velbus	| 	|
-| ✔️	| Vera	| 	|
-| ✔️	| Vilfo Router	| 	|
-| ✔️	| VIZIO SmartCast	| 	|
-| ✔️	| Volumio	| 	|
-| ✔️	| Wiffi	| 	|
-| ☑️	| Withings	| needs configuration	|
-| ✔️	| WLED	| 	|
-| ✔️	| Wolf SmartSet Service	| 	|
-| ✔️	| Xiaomi Gateway (Aqara)	| 	|
-| ✔️	| Xiaomi Miio	| 	|
-| ❌️	| Z-Wave	| missing requirement: homeassistant-pyozw	|
-| ✔️	| Zerproc	| 	|
-| ✔️	| Zigbee Home Automation	| 	|
+State as of Home Assistant Versions
+- 0.114.2-9
+
+
+| 🏁	| Name	| Vers.	| Remarks	|
+| :--	| :--------	| :--	| :-----------	|
+| ✔️	| Abode	| 0.114.2	| 	|
+| ✔️	| AccuWeather	| 0.114.2	| 	|
+| ✔️	| AdGuard Home	| 0.114.2	| 	|
+| ✔️	| Agent DVR	| 0.114.2	| 	|
+| ✔️	| Airly	| 0.114.2	| 	|
+| ✔️	| AirVisual	| 0.114.2	| 	|
+| ✔️	| Almond	| 0.114.2	| 	|
+| ☑️	| Ambiclimate	| 0.114.2	| needs configuration	|
+| ✔️	| Ambient Weather Station	| 0.114.2	| 	|
+| ✔️	| Apple iCloud	| 0.114.2	| 	|
+| ✔️	| Arcam FMJ Receivers	| 0.114.2	| 	|
+| ✔️	| Atag	| 0.114.2	| 	|
+| ✔️	| August	| 0.114.2	| 	|
+| ✔️	| AVM FRITZ!Box	| 0.114.2	| 	|
+| ✔️	| Avri	| 0.114.2	| 	|
+| ✔️	| Awair	| 0.114.2	| 	|
+| ✔️	| Axis	| 0.114.2	| 	|
+| ✔️	| Azure DevOps	| 0.114.2	| 	|
+| ✔️	| Belkin WeMo	| 0.114.2	| 	|
+| ✔️	| BleBox devices	| 0.114.2	| 	|
+| ✔️	| Blink	| 0.114.2	| 	|
+| ✔️	| Bond	| 0.114.2	| 	|
+| ✔️	| Brother Printer	| 0.114.2	| 	|
+| ✔️	| BSB-Lan	| 0.114.2	| 	|
+| ✔️	| Certificate Expiry (ger: Zertifikatsablauf)	| 0.114.2	| 	|
+| ✔️	| Control4	| 0.114.2	| 	|
+| ✔️	| CoolMasterNet	| 0.114.2	| 	|
+| ✔️	| Coronavirus (COVID-19)	| 0.114.2	| 	|
+| ✔️	| Daikin AC	| 0.114.2	| 	|
+| ✔️	| deCONZ	| 0.114.2	| 	|
+| ✔️	| Denon AVR Network Receivers	| 0.114.2	| 	|
+| ✔️	| Denon HEOS	| 0.114.2	| 	|
+| ✔️	| devolo Home Control	| 0.114.2	| 	|
+| ✔️	| Dexcom	| 0.114.2	| 	|
+| ✔️	| Dialogflow	| 0.114.2	| web hook	|
+| ✔️	| DirecTV	| 0.114.2	| 	|
+| ✔️	| DoorBird	| 0.114.2	| 	|
+| ✔️	| Dune HD	| 0.114.2	| 	|
+| ✔️	| ecobee	| 0.114.2	| 	|
+| ✔️	| Elexa Guardian	| 0.114.2	| 	|
+| ✔️	| Elgato Key Light	| 0.114.2	| 	|
+| ✔️	| Elk-M1 Control	| 0.114.2	| 	|
+| ✔️	| Emulated Roku	| 0.114.2	| 	|
+| ✔️	| EnOcean	| 0.114.2	| 	|
+| ✔️	| ESPHome	| 0.114.2	| 	|
+| ✔️	| Etekcity VeSync	| 0.114.2	| 	|
+| ✔️	| Flick Electric	| 0.114.2	| 	|
+| ✔️	| Flu Near You	| 0.114.2	| 	|
+| ✔️	| Flume	| 0.114.2	| 	|
+| ✔️	| forked-daapd	| 0.114.2	| 	|
+| ✔️	| Freebox	| 0.114.2	| 	|
+| ✔️	| Garmin Connect	| 0.114.2	| 	|
+| ✔️	| Geofency	| 0.114.2	| web hook	|
+| ✔️	| GeoNet NZ Quakes	| 0.114.2	| 	|
+| ✔️	| GeoNet NZ Volcano	| 0.114.2	| 	|
+| ✔️	| GIOŚ	| 0.114.2	| 	|
+| ✔️	| Glances	| 0.114.2	| 	|
+| ✔️	| Global Disaster Alert and Coordination System (GDACS)	| 0.114.2	| 	|
+| ✔️	| Gogogate2	| 0.114.2	| 	|
+| ☑️	| Google Cast	| 0.114.2	| needs device	|
+| ✔️	| Google Hangouts	| 0.114.2	| 	|
+| ✔️	| GPSLogger	| 0.114.2	| web hook	|
+| ✔️	| Griddy Power	| 0.114.2	| 	|
+| ✔️	| Hi-Link HLK-SW16	| 0.114.2	| 	|
+| ✔️	| Hisense AEH-W4A1	| 0.114.2	| 	|
+| ✔️	| Home Assistant iOS	| 0.114.2	| 	|
+| ☑️	| Home Connect	| 0.114.2	| needs configuration	|
+| ✔️	| HomeKit Bridge	| 0.114.2	| 	|
+| ✔️	| HomeKit-Controller	| 0.114.2	| 	|
+| ✔️	| HomematicIP Cloud	| 0.114.2	| 	|
+| ✔️	| Honeywell Total Connect Alarm	| 0.114.2	| 	|
+| ✔️	| Huawei LTE	| 0.114.2	| 	|
+| ✔️	| Hunter Douglas PowerView	| 0.114.2	| 	|
+| ✔️	| HVV Departures	| 0.114.2	| 	|
+| ✔️	| IFTTT	| 0.114.2	| web hook	|
+| ✔️	| IKEA TRÅDFRI	| 0.114.2	| 	|
+| ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 0.114.2	| 	|
+| ✔️	| Internet Printing Protocol (IPP)	| 0.114.2	| 	|
+| ☑️	| IQVIA	| 0.114.2	| all except x64 archs (numpy)	|
+| ✔️	| iRobot Roomba	| 0.114.2	| 	|
+| ✔️	| Islamic Prayer Times	| 0.114.2	| 	|
+| ✔️	| Itho Daalderop Spider	| 0.114.2	| 	|
+| ✔️	| iZone	| 0.114.2	| 	|
+| ✔️	| Jandy iAqualink	| 0.114.2	| 	|
+| ✔️	| JuiceNet	| 0.114.2	| 	|
+| ✔️	| Konnected.io	| 0.114.2	| 	|
+| ✔️	| Life360	| 0.114.2	| 	|
+| ✔️	| LIFX	| 0.114.2	| 	|
+| ✔️	| Locative	| 0.114.2	| web hook	|
+| ☑️	| Logi Circle	| 0.114.2	| needs configuration	|
+| ✔️	| Logitech Harmony Hub	| 0.114.2	| 	|
+| ✔️	| Logitech Squeezebox	| 0.114.2	| 	|
+| ✔️	| Local IP-Address	| 0.114.2	| 	|
+| ✔️	| Luftdaten	| 0.114.2	| 	|
+| ✔️	| Mailgun	| 0.114.2	| web hook	|
+| ✔️	| MELCloud	| 0.114.2	| 	|
+| ✔️	| Met Office	| 0.114.2	| 	|
+| ✔️	| Meteorologisk institutt (Met.no)	| 0.114.2	| 	|
+| ✔️	| Mikrotik	| 0.114.2	| 	|
+| ✔️	| Mill	| 0.114.2	| 	|
+| ✔️	| Minecraft Server	| 0.114.2	| 	|
+| ☑️	| Minut Point	| 0.114.2	| needs configuration	|
+| ☑️	| Mobile App	| 0.114.2	| needs mobile App for integration	|
+| ✔️	| Monoprice 6-Zone Amplifier	| 0.114.2	| 	|
+| ✔️	| MQTT	| 0.114.2	| 	|
+| ✔️	| MyQ	| 0.114.2	| 	|
+| ✔️	| Météo-France	| 0.114.2	| 	|
+| ✔️	| National Weather Service (NWS)	| 0.114.2	| 	|
+| ✔️	| Neato Botvac	| 0.114.2	| 	|
+| ✔️	| Nest	| 0.114.2	| 	|
+| ☑️	| Nest	| 0.114.2	| needs configuration	|
+| ✔️	| Netatmo	| 0.114.2	| 	|
+| ✔️	| Network UPS Tools (NUT)	| 0.114.2	| 	|
+| ✔️	| Nexia	| 0.114.2	| 	|
+| ✔️	| Notion	| 0.114.2	| 	|
+| ✔️	| NuHeat	| 0.114.2	| 	|
+| ❌️	| ONVIF	| 0.114.2	| missing zeep.asyncio	|
+| ✔️	| OpenTherm Gateway	| 0.114.2	| 	|
+| ✔️	| OpenUV	| 0.114.2	| 	|
+| ☑️	| OpenZWave (beta)	| 0.114.2	| needs configured mqtt integration	|
+| ✔️	| OVO Energy	| 0.114.2	| 	|
+| ☑️	| OwnTracks	| 0.114.2	| no errors, not responding, but after page refresh shows configurable integration	|
+| ✔️	| Panasonic Viera	| 0.114.2	| 	|
+| ❌️	| Philips Dynalite	| 0.114.2	| Aborted	|
+| ✔️	| Philips Hue	| 0.114.2	| 	|
+| ✔️	| Pi-hole	| 0.114.2	| 	|
+| ✔️	| Plaato Airlock	| 0.114.2	| web hook	|
+| ✔️	| Plex Media Server	| 0.114.2	| 	|
+| ✔️	| Plugwise	| 0.114.2	| 	|
+| ✔️	| Plum Lightpad	| 0.114.2	| 	|
+| ✔️	| PoolSense	| 0.114.2	| 	|
+| ✔️	| Rachio	| 0.114.2	| 	|
+| ✔️	| RainMachine	| 0.114.2	| 	|
+| ✔️	| Ring	| 0.114.2	| 	|
+| ✔️	| Roku	| 0.114.2	| 	|
+| ☑️	| Rollease Acmeda Automate	| 0.114.2	| Aborted, no new Pulse hubs discovered.	|
+| ✔️	| Samsung Smart TV	| 0.114.2	| 	|
+| ✔️	| Samsung SyncThru Printer	| 0.114.2	| 	|
+| ✔️	| Sense	| 0.114.2	| 	|
+| ✔️	| Sentry	| 0.114.2	| 	|
+| ✔️	| Shopping List	| 0.114.2	| Component may have localized name (ger: Einkaufsliste)	|
+| ✔️	| SimpliSafe	| 0.114.2	| 	|
+| ☑️	| Smappee	| 0.114.2	| needs configuration	|
+| ✔️	| SmartHab	| 0.114.2	| 	|
+| ☑️	| SmartThings	| 0.114.2	| needs configuration (invalid Webhook-URL)	|
+| ✔️	| SMHI	| 0.114.2	| 	|
+| ❌️	| SMS notifications via GSM-modem	| 0.114.2	| python-gammu: Failed to find Gammu!	|
+| ✔️	| Solar-Log	| 0.114.2	| 	|
+| ✔️	| SolarEdge	| 0.114.2	| 	|
+| ✔️	| Soma Connect	| 0.114.2	| 	|
+| ✔️	| Somfy	| 0.114.2	| 	|
+| ✔️	| Sonarr	| 0.114.2	| 	|
+| ✔️	| Sonos	| 0.114.2	| 	|
+| ✔️	| Sony Bravia TV	| 0.114.2	| 	|
+| ✔️	| Sony PlayStation 4	| 0.114.2	| 	|
+| ✔️	| Sony Songpal	| 0.114.2	| 	|
+| ✔️	| Spain electricity hourly pricing (PVPC)	| 0.114.2	| 	|
+| ✔️	| Speedtest.net	| 0.114.2	| 	|
+| ☑️	| Spotify	| 0.114.2	| needs configuration	|
+| ❌️	| StarLine	| 0.114.2	| Log shows successful installation, but component gets not visible in integrations.	|
+| ✔️	| Synology DSM	| 0.114.2	| 	|
+| ✔️	| Tado	| 0.114.2	| 	|
+| ✔️	| Telldus Live	| 0.114.2	| 	|
+| ✔️	| Tesla	| 0.114.2	| 	|
+| ✔️	| Tesla Powerwall	| 0.114.2	| 	|
+| ✔️	| Tibber	| 0.114.2	| 	|
+| ❌️	| Tile	| 0.114.2	| failed to cross compile 'typed-ast==1.4.1' in spksrc environment.	|
+| ☑️	| Toon	| 0.114.2	| needs configuration	|
+| ✔️	| TP-Link Kasa Smart	| 0.114.2	| 	|
+| ✔️	| Traccar	| 0.114.2	| 	|
+| ✔️	| Transmission	| 0.114.2	| 	|
+| ✔️	| Tuya	| 0.114.2	| 	|
+| ✔️	| Twente Milieu	| 0.114.2	| 	|
+| ✔️	| Twilio	| 0.114.2	| web hook	|
+| ✔️	| Ubiquiti UniFi	| 0.114.2	| 	|
+| ✔️	| Universal Devices ISY994	| 0.114.2	| 	|
+| ✔️	| Universal Powerline Bus (UPB)	| 0.114.2	| 	|
+| ✔️	| UPnP	| 0.114.2	| 	|
+| ✔️	| Velbus	| 0.114.2	| 	|
+| ✔️	| Vera	| 0.114.2	| 	|
+| ✔️	| Vilfo Router	| 0.114.2	| 	|
+| ✔️	| VIZIO SmartCast	| 0.114.2	| 	|
+| ✔️	| Volumio	| 0.114.2	| 	|
+| ✔️	| Wiffi	| 0.114.2	| 	|
+| ☑️	| Withings	| 0.114.2	| needs configuration	|
+| ✔️	| WLED	| 0.114.2	| 	|
+| ✔️	| Wolf SmartSet Service	| 0.114.2	| 	|
+| ✔️	| Xiaomi Gateway (Aqara)	| 0.114.2	| 	|
+| ✔️	| Xiaomi Miio	| 0.114.2	| 	|
+| ❌️	| Z-Wave	| 0.114.2	| missing requirement: homeassistant-pyozw	|
+| ✔️	| Zerproc	| 0.114.2	| 	|
+| ✔️	| Zigbee Home Automation	| 0.114.2	| 	|
+
+
