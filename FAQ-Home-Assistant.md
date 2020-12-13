@@ -1,4 +1,4 @@
-# SynoCommunity package Home Assistant specific FAQ
+# SynoCommunity package Home Assistant Core
 
 When enabling integrations, only pure-python module or cross-compiled modules
 delivered in package as wheels will work.
