@@ -9,7 +9,7 @@
   - [dnscrypt-proxy](FAQ-dnscrypt-proxy)
   - [FFmpeg](FAQ-FFmpeg)
   - [FFsync](Firefox-Sync-Server-1.5)
-  - [Home Assistant Core](FAQ-HomeAssistant)
+  - [Home Assistant Core](FAQ---Home-Assistant-Core)
   - [Mosquitto](FAQ-Mosquitto)
   - [SickBeard Custom](FAQ-SickBeard-custom)
   - [SynoCLI-Disk](FAQ-SynoCliDisk)
