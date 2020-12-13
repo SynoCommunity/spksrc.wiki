@@ -47,18 +47,21 @@ When restarting service after enabling component in configuration, please check
 service log
 
 ## State of Default Integrations (Components)
-State as of Home Assistant Versions
+State as of Home Assistant Package Versions
 - 0.114.2-9
+- 0.118.5-10
 
-
-| 🏁	| Name	| Vers.	| Remarks	|
+| 🏁	| Name	| Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
+| ✔️	| 1-Wire	| 0.118.5	| 	|
 | ✔️	| Abode	| 0.114.2	| 	|
 | ✔️	| AccuWeather	| 0.114.2	| 	|
 | ✔️	| AdGuard Home	| 0.114.2	| 	|
+| ✔️	| Advantage Air	| 0.118.5	| 	|
 | ✔️	| Agent DVR	| 0.114.2	| 	|
 | ✔️	| Airly	| 0.114.2	| 	|
 | ✔️	| AirVisual	| 0.114.2	| 	|
+| ✔️	| AlarmDecoder	| 0.118.5	| 	|
 | ✔️	| Almond	| 0.114.2	| 	|
 | ☑️	| Ambiclimate	| 0.114.2	| needs configuration	|
 | ✔️	| Ambient Weather Station	| 0.114.2	| 	|
@@ -75,9 +78,12 @@ State as of Home Assistant Versions
 | ✔️	| BleBox devices	| 0.114.2	| 	|
 | ✔️	| Blink	| 0.114.2	| 	|
 | ✔️	| Bond	| 0.114.2	| 	|
+| ✔️	| Broadlink	| 0.118.5	| 	|
 | ✔️	| Brother Printer	| 0.114.2	| 	|
 | ✔️	| BSB-Lan	| 0.114.2	| 	|
-| ✔️	| Certificate Expiry (ger: Zertifikatsablauf)	| 0.114.2	| 	|
+| ✔️	| Canary	| 0.118.5	| 	|
+| ✔️	| Certificate Expiry	| 0.114.2	| 	|
+| ✔️	| Cloudflare	| 0.118.5	| 	|
 | ✔️	| Control4	| 0.114.2	| 	|
 | ✔️	| CoolMasterNet	| 0.114.2	| 	|
 | ✔️	| Coronavirus (COVID-19)	| 0.114.2	| 	|
@@ -97,9 +103,11 @@ State as of Home Assistant Versions
 | ✔️	| Elk-M1 Control	| 0.114.2	| 	|
 | ✔️	| Emulated Roku	| 0.114.2	| 	|
 | ✔️	| EnOcean	| 0.114.2	| 	|
+| ✔️	| Environment Agency Flood Gauges	| 0.118.5	| 	|
+| ✔️	| Epson	| 0.118.5	| 	|
 | ✔️	| ESPHome	| 0.114.2	| 	|
-| ✔️	| Etekcity VeSync	| 0.114.2	| 	|
 | ✔️	| Flick Electric	| 0.114.2	| 	|
+| ✔️	| Flo	| 0.118.5	| 	|
 | ✔️	| Flu Near You	| 0.114.2	| 	|
 | ✔️	| Flume	| 0.114.2	| 	|
 | ✔️	| forked-daapd	| 0.114.2	| 	|
@@ -111,16 +119,21 @@ State as of Home Assistant Versions
 | ✔️	| GIOŚ	| 0.114.2	| 	|
 | ✔️	| Glances	| 0.114.2	| 	|
 | ✔️	| Global Disaster Alert and Coordination System (GDACS)	| 0.114.2	| 	|
-| ✔️	| Gogogate2	| 0.114.2	| 	|
+| ✔️	| Goal Zero Yeti	| 0.118.5	| 	|
+| ✔️	| Gogogate2	| <= 0.114.2	| 	|
+| ✔️	| Gogogate2 and iSmartGate	| 0.118.5	| 	|
 | ☑️	| Google Cast	| 0.114.2	| needs device	|
 | ✔️	| Google Hangouts	| 0.114.2	| 	|
 | ✔️	| GPSLogger	| 0.114.2	| web hook	|
+| ✔️	| Gree Climate	| 0.118.5	| needs device	|
 | ✔️	| Griddy Power	| 0.114.2	| 	|
+| ✔️	| Hayward Omnilogic	| 0.118.5	| 	|
 | ✔️	| Hi-Link HLK-SW16	| 0.114.2	| 	|
 | ✔️	| Hisense AEH-W4A1	| 0.114.2	| 	|
 | ✔️	| Home Assistant iOS	| 0.114.2	| 	|
 | ☑️	| Home Connect	| 0.114.2	| needs configuration	|
-| ✔️	| HomeKit Bridge	| 0.114.2	| 	|
+| ✔️	| HomeKit 	| 0.118.5	| 	|
+| ✔️	| HomeKit Bridge	| <= 0.114.2	| 	|
 | ✔️	| HomeKit-Controller	| 0.114.2	| 	|
 | ✔️	| HomematicIP Cloud	| 0.114.2	| 	|
 | ✔️	| Honeywell Total Connect Alarm	| 0.114.2	| 	|
@@ -129,28 +142,31 @@ State as of Home Assistant Versions
 | ✔️	| HVV Departures	| 0.114.2	| 	|
 | ✔️	| IFTTT	| 0.114.2	| web hook	|
 | ✔️	| IKEA TRÅDFRI	| 0.114.2	| 	|
+| ✔️	| Insteon	| 0.118.5	| 	|
 | ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 0.114.2	| 	|
 | ✔️	| Internet Printing Protocol (IPP)	| 0.114.2	| 	|
-| ☑️	| IQVIA	| 0.114.2	| all except x64 archs (numpy)	|
+| ☑️	| IQVIA	| 0.114.2	| all archs except x64 (numpy)	|
 | ✔️	| iRobot Roomba	| 0.114.2	| 	|
 | ✔️	| Islamic Prayer Times	| 0.114.2	| 	|
 | ✔️	| Itho Daalderop Spider	| 0.114.2	| 	|
 | ✔️	| iZone	| 0.114.2	| 	|
 | ✔️	| Jandy iAqualink	| 0.114.2	| 	|
 | ✔️	| JuiceNet	| 0.114.2	| 	|
+| ✔️	| Kodi	| 0.118.5	| 	|
 | ✔️	| Konnected.io	| 0.114.2	| 	|
 | ✔️	| Life360	| 0.114.2	| 	|
 | ✔️	| LIFX	| 0.114.2	| 	|
-| ✔️	| Locative	| 0.114.2	| web hook	|
 | ☑️	| Logi Circle	| 0.114.2	| needs configuration	|
 | ✔️	| Logitech Harmony Hub	| 0.114.2	| 	|
 | ✔️	| Logitech Squeezebox	| 0.114.2	| 	|
 | ✔️	| Local IP-Address	| 0.114.2	| 	|
+| ✔️	| Locative	| 0.114.2	| web hook	|
 | ✔️	| Luftdaten	| 0.114.2	| 	|
 | ✔️	| Mailgun	| 0.114.2	| web hook	|
 | ✔️	| MELCloud	| 0.114.2	| 	|
-| ✔️	| Met Office	| 0.114.2	| 	|
+| ✔️	| Météo-France	| 0.114.2	| 	|
 | ✔️	| Meteorologisk institutt (Met.no)	| 0.114.2	| 	|
+| ✔️	| Met Office	| 0.114.2	| 	|
 | ✔️	| Mikrotik	| 0.114.2	| 	|
 | ✔️	| Mill	| 0.114.2	| 	|
 | ✔️	| Minecraft Server	| 0.114.2	| 	|
@@ -159,22 +175,22 @@ State as of Home Assistant Versions
 | ✔️	| Monoprice 6-Zone Amplifier	| 0.114.2	| 	|
 | ✔️	| MQTT	| 0.114.2	| 	|
 | ✔️	| MyQ	| 0.114.2	| 	|
-| ✔️	| Météo-France	| 0.114.2	| 	|
 | ✔️	| National Weather Service (NWS)	| 0.114.2	| 	|
 | ✔️	| Neato Botvac	| 0.114.2	| 	|
 | ✔️	| Nest	| 0.114.2	| 	|
-| ☑️	| Nest	| 0.114.2	| needs configuration	|
 | ✔️	| Netatmo	| 0.114.2	| 	|
 | ✔️	| Network UPS Tools (NUT)	| 0.114.2	| 	|
 | ✔️	| Nexia	| 0.114.2	| 	|
+| ✔️	| Nightscout	| 0.118.5	| 	|
 | ✔️	| Notion	| 0.114.2	| 	|
 | ✔️	| NuHeat	| 0.114.2	| 	|
-| ❌️	| ONVIF	| 0.114.2	| missing zeep.asyncio	|
+| ✔️	| ONVIF	| 0.118.5	| 	|
 | ✔️	| OpenTherm Gateway	| 0.114.2	| 	|
 | ✔️	| OpenUV	| 0.114.2	| 	|
+| ✔️	| OpenWeatherMap	| 0.118.5	| 	|
 | ☑️	| OpenZWave (beta)	| 0.114.2	| needs configured mqtt integration	|
 | ✔️	| OVO Energy	| 0.114.2	| 	|
-| ☑️	| OwnTracks	| 0.114.2	| no errors, not responding, but after page refresh shows configurable integration	|
+| ✔️	| OwnTracks	| 0.118.5	| 	|
 | ✔️	| Panasonic Viera	| 0.114.2	| 	|
 | ❌️	| Philips Dynalite	| 0.114.2	| Aborted	|
 | ✔️	| Philips Hue	| 0.114.2	| 	|
@@ -184,22 +200,32 @@ State as of Home Assistant Versions
 | ✔️	| Plugwise	| 0.114.2	| 	|
 | ✔️	| Plum Lightpad	| 0.114.2	| 	|
 | ✔️	| PoolSense	| 0.114.2	| 	|
+| ✔️	| Profiler	| 0.118.5	| 	|
+| ✔️	| ProgettiHWSW Automation	| 0.118.5	| 	|
 | ✔️	| Rachio	| 0.114.2	| 	|
 | ✔️	| RainMachine	| 0.114.2	| 	|
+| ✔️	| Raspberry Pi Power Supply Checker	| 0.118.5	| 	|
+| ✔️	| RFXCOM RFXtrx	| 0.118.5	| 	|
 | ✔️	| Ring	| 0.114.2	| 	|
+| ✔️	| Risco	| 0.118.5	| 	|
 | ✔️	| Roku	| 0.114.2	| 	|
 | ☑️	| Rollease Acmeda Automate	| 0.114.2	| Aborted, no new Pulse hubs discovered.	|
+| ✔️	| RoonLabs music player	| 0.118.5	| 	|
+| ✔️	| Ruckus Unleashed	| 0.118.5	| 	|
 | ✔️	| Samsung Smart TV	| 0.114.2	| 	|
 | ✔️	| Samsung SyncThru Printer	| 0.114.2	| 	|
 | ✔️	| Sense	| 0.114.2	| 	|
 | ✔️	| Sentry	| 0.114.2	| 	|
+| ✔️	| Shark IQ	| 0.118.5	| 	|
+| ✔️	| Shelly	| 0.118.5	| 	|
 | ✔️	| Shopping List	| 0.114.2	| Component may have localized name (ger: Einkaufsliste)	|
 | ✔️	| SimpliSafe	| 0.114.2	| 	|
-| ☑️	| Smappee	| 0.114.2	| needs configuration	|
+| ✔️	| Smappee	| 0.118.5	| 	|
+| ✔️	| Smart Meter Texas	| 0.118.5	| 	|
 | ✔️	| SmartHab	| 0.114.2	| 	|
 | ☑️	| SmartThings	| 0.114.2	| needs configuration (invalid Webhook-URL)	|
 | ✔️	| SMHI	| 0.114.2	| 	|
-| ❌️	| SMS notifications via GSM-modem	| 0.114.2	| python-gammu: Failed to find Gammu!	|
+| ❌️	| SMS notifications via GSM-modem	| 0.114.2	| cross-compile python-gammu: Failed to find Gammu!	|
 | ✔️	| Solar-Log	| 0.114.2	| 	|
 | ✔️	| SolarEdge	| 0.114.2	| 	|
 | ✔️	| Soma Connect	| 0.114.2	| 	|
@@ -212,9 +238,10 @@ State as of Home Assistant Versions
 | ✔️	| Spain electricity hourly pricing (PVPC)	| 0.114.2	| 	|
 | ✔️	| Speedtest.net	| 0.114.2	| 	|
 | ☑️	| Spotify	| 0.114.2	| needs configuration	|
-| ❌️	| StarLine	| 0.114.2	| Log shows successful installation, but component gets not visible in integrations.	|
+| ❌️	| StarLine	| 0.114.2	| Log shows successful installation, but component not visible in integrations.	|
 | ✔️	| Synology DSM	| 0.114.2	| 	|
 | ✔️	| Tado	| 0.114.2	| 	|
+| ✔️	| Tasmota (beta)	| 0.118.5	| 	|
 | ✔️	| Telldus Live	| 0.114.2	| 	|
 | ✔️	| Tesla	| 0.114.2	| 	|
 | ✔️	| Tesla Powerwall	| 0.114.2	| 	|
@@ -230,20 +257,23 @@ State as of Home Assistant Versions
 | ✔️	| Ubiquiti UniFi	| 0.114.2	| 	|
 | ✔️	| Universal Devices ISY994	| 0.114.2	| 	|
 | ✔️	| Universal Powerline Bus (UPB)	| 0.114.2	| 	|
+| ✔️	| UpCloud	| 0.118.5	| 	|
 | ✔️	| UPnP	| 0.114.2	| 	|
 | ✔️	| Velbus	| 0.114.2	| 	|
 | ✔️	| Vera	| 0.114.2	| 	|
+| ✔️	| VeSync	| 0.114.2	| 	|
 | ✔️	| Vilfo Router	| 0.114.2	| 	|
 | ✔️	| VIZIO SmartCast	| 0.114.2	| 	|
 | ✔️	| Volumio	| 0.114.2	| 	|
 | ✔️	| Wiffi	| 0.114.2	| 	|
+| ❌️	| WiLight	| 0.118.5	| Aborted	|
 | ☑️	| Withings	| 0.114.2	| needs configuration	|
 | ✔️	| WLED	| 0.114.2	| 	|
 | ✔️	| Wolf SmartSet Service	| 0.114.2	| 	|
+| ✔️	| Xbox	| 0.118.5	| 	|
 | ✔️	| Xiaomi Gateway (Aqara)	| 0.114.2	| 	|
 | ✔️	| Xiaomi Miio	| 0.114.2	| 	|
-| ❌️	| Z-Wave	| 0.114.2	| missing requirement: homeassistant-pyozw	|
+| ✔️	| Yeelight	| 0.118.5	| 	|
 | ✔️	| Zerproc	| 0.114.2	| 	|
-| ✔️	| Zigbee Home Automation	| 0.114.2	| 	|
-
-
+| ☑️	| Zigbee Home Automation	| 0.118.5	| needs HA restart	|
+| ❌️	| Z-Wave	| 0.114.2	| failed to cross-compile: homeassistant-pyozw	|
