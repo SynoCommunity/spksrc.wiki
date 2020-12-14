@@ -4,13 +4,13 @@ When enabling integrations, only pure-python module or cross-compiled modules
 delivered in package as wheels will work.
 
 
-## Integrations availability
+## Available Integrations
 
 Many integrations require additional native Python 3 modules that have to be
-made available as compiled wheels for each DSM architecture.
+available as compiled wheels for the respective DSM architecture.
 
-Here is an example of error message visible in logs (accessible from webui or
-on system at `/var/packages/homeassistant/target/var/homeassistant.log`) when
+Here is an example of an error message visible in logs (accessible from webui or
+on the system at `/var/packages/homeassistant/target/var/homeassistant.log`) when
 module has to be built for architecture and requires a package upgrade to do
 so:
 
@@ -30,12 +30,14 @@ This section will report "integrations" for which specific components are known
 to fail or work and their current status on DSM.
 
 
-## Configuration edition
+## Manually edit the Configuration
 
-As requirements, [enable SSH service](FAQ-ssh) to gain access to your system,
-installation of `nano` is recommended for beginners (contained in [SynoCli File Tools](https://synocommunity.com/package/synocli-file)). 
+Some Components are fully configurable in the Home Assistant Frontend, but others are based on manual settings in the configuration file.
 
-Then use following command to edit configuration according to
+To access the configuration file, you need to [enable SSH service](FAQ-ssh) to gain access to your system. 
+You need a file editor like the default installed `vi` or `vim`. The installation of `nano` is recommended for beginners (contained in [SynoCli File Tools](https://synocommunity.com/package/synocli-file)). 
+
+Then use the following command to edit the configuration according to
 [application documentation](https://home-assistant.io/getting-started/configuration/)
 
 ```
@@ -43,10 +45,9 @@ sudo nano /var/packages/homeassistant/target/var/config/configuration.yaml
 ```
 
 
-When restarting service after enabling component in configuration, please check
-service log
+When restarting the service after configuration changes, please check the service log in the webui (or in `/var/packages/homeassistant/target/var/homeassistant.log`).
 
-## State of Default Integrations (Components)
+## State of the Default Integrations (Components)
 State as of Home Assistant Package Versions
 - 0.114.2-9
 - 0.118.5-10
@@ -63,7 +64,7 @@ State as of Home Assistant Package Versions
 | ✔️	| AirVisual	| 0.114.2	| 	|
 | ✔️	| AlarmDecoder	| 0.118.5	| 	|
 | ✔️	| Almond	| 0.114.2	| 	|
-| ☑️	| Ambiclimate	| 0.114.2	| needs configuration	|
+| ☑️	| Ambiclimate	| 0.114.2	| needs manual configuration	|
 | ✔️	| Ambient Weather Station	| 0.114.2	| 	|
 | ✔️	| Apple iCloud	| 0.114.2	| 	|
 | ✔️	| Arcam FMJ Receivers	| 0.114.2	| 	|
@@ -131,7 +132,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Hi-Link HLK-SW16	| 0.114.2	| 	|
 | ✔️	| Hisense AEH-W4A1	| 0.114.2	| 	|
 | ✔️	| Home Assistant iOS	| 0.114.2	| 	|
-| ☑️	| Home Connect	| 0.114.2	| needs configuration	|
+| ☑️	| Home Connect	| 0.114.2	| needs manual configuration	|
 | ✔️	| HomeKit 	| 0.118.5	| 	|
 | ✔️	| HomeKit Bridge	| <= 0.114.2	| 	|
 | ✔️	| HomeKit-Controller	| 0.114.2	| 	|
@@ -156,7 +157,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Konnected.io	| 0.114.2	| 	|
 | ✔️	| Life360	| 0.114.2	| 	|
 | ✔️	| LIFX	| 0.114.2	| 	|
-| ☑️	| Logi Circle	| 0.114.2	| needs configuration	|
+| ☑️	| Logi Circle	| 0.114.2	| needs manual configuration	|
 | ✔️	| Logitech Harmony Hub	| 0.114.2	| 	|
 | ✔️	| Logitech Squeezebox	| 0.114.2	| 	|
 | ✔️	| Local IP-Address	| 0.114.2	| 	|
@@ -170,7 +171,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Mikrotik	| 0.114.2	| 	|
 | ✔️	| Mill	| 0.114.2	| 	|
 | ✔️	| Minecraft Server	| 0.114.2	| 	|
-| ☑️	| Minut Point	| 0.114.2	| needs configuration	|
+| ☑️	| Minut Point	| 0.114.2	| needs manual configuration	|
 | ☑️	| Mobile App	| 0.114.2	| needs mobile App for integration	|
 | ✔️	| Monoprice 6-Zone Amplifier	| 0.114.2	| 	|
 | ✔️	| MQTT	| 0.114.2	| 	|
@@ -192,7 +193,7 @@ State as of Home Assistant Package Versions
 | ✔️	| OVO Energy	| 0.114.2	| 	|
 | ✔️	| OwnTracks	| 0.118.5	| 	|
 | ✔️	| Panasonic Viera	| 0.114.2	| 	|
-| ❌️	| Philips Dynalite	| 0.114.2	| Aborted	|
+| ☑️	| Philips Dynalite	| 0.114.2	| needs manual configuration [see here](https://github.com/home-assistant/core/issues/38105)	|
 | ✔️	| Philips Hue	| 0.114.2	| 	|
 | ✔️	| Pi-hole	| 0.114.2	| 	|
 | ✔️	| Plaato Airlock	| 0.114.2	| web hook	|
@@ -223,7 +224,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Smappee	| 0.118.5	| 	|
 | ✔️	| Smart Meter Texas	| 0.118.5	| 	|
 | ✔️	| SmartHab	| 0.114.2	| 	|
-| ☑️	| SmartThings	| 0.114.2	| needs configuration (invalid Webhook-URL)	|
+| ☑️	| SmartThings	| 0.114.2	| needs manual configuration (invalid Webhook-URL)	|
 | ✔️	| SMHI	| 0.114.2	| 	|
 | ❌️	| SMS notifications via GSM-modem	| 0.114.2	| cross-compile python-gammu: Failed to find Gammu!	|
 | ✔️	| Solar-Log	| 0.114.2	| 	|
@@ -237,7 +238,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Sony Songpal	| 0.114.2	| 	|
 | ✔️	| Spain electricity hourly pricing (PVPC)	| 0.114.2	| 	|
 | ✔️	| Speedtest.net	| 0.114.2	| 	|
-| ☑️	| Spotify	| 0.114.2	| needs configuration	|
+| ☑️	| Spotify	| 0.114.2	| needs manual configuration	|
 | ❌️	| StarLine	| 0.114.2	| Log shows successful installation, but component not visible in integrations.	|
 | ✔️	| Synology DSM	| 0.114.2	| 	|
 | ✔️	| Tado	| 0.114.2	| 	|
@@ -247,7 +248,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Tesla Powerwall	| 0.114.2	| 	|
 | ✔️	| Tibber	| 0.114.2	| 	|
 | ❌️	| Tile	| 0.114.2	| failed to cross compile 'typed-ast==1.4.1' in spksrc environment.	|
-| ☑️	| Toon	| 0.114.2	| needs configuration	|
+| ☑️	| Toon	| 0.114.2	| needs manual configuration	|
 | ✔️	| TP-Link Kasa Smart	| 0.114.2	| 	|
 | ✔️	| Traccar	| 0.114.2	| 	|
 | ✔️	| Transmission	| 0.114.2	| 	|
@@ -267,7 +268,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Volumio	| 0.114.2	| 	|
 | ✔️	| Wiffi	| 0.114.2	| 	|
 | ❌️	| WiLight	| 0.118.5	| Aborted	|
-| ☑️	| Withings	| 0.114.2	| needs configuration	|
+| ☑️	| Withings	| 0.114.2	| needs manual configuration	|
 | ✔️	| WLED	| 0.114.2	| 	|
 | ✔️	| Wolf SmartSet Service	| 0.114.2	| 	|
 | ✔️	| Xbox	| 0.118.5	| 	|
