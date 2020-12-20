@@ -9,8 +9,8 @@ Rule name|Explanation|Example
 
 ## SPK rules (general)
 
-Rule name|Explanation|Example
-----------|-------|----
+Rule name|Explanation
+----------|-------
 `make clean`|Remove all build directories `arch-*`
 `make spkclean`|Remove only `spk` generated files at the end of the build process.
 `make dependency-tree`|Generates a list of all dependencies of the package.
