@@ -7,7 +7,15 @@ Rule name|Explanation|Example
 `make digests`|Generates a digests file for `$(PKG_DIST_NAME)` or, if specified, for `$(PKG_DIST_FILE)`.
 `make dependency-tree`|Generates a list of all dependencies of the package.
 
-## SPK rules
+## SPK rules (general)
+
+Rule name|Explanation|Example
+----------|-------|----
+`make clean`|Remove all build directories `arch-*`
+`make spkclean`|Remove only `spk` generated files at the end of the build process.
+`make dependency-tree`|Generates a list of all dependencies of the package.
+
+## SPK rules (specific)
 
 Rule name|Explanation|Example
 ----------|-------|----
@@ -18,7 +26,7 @@ Rule name|Explanation|Example
 `all-archs`<br>`publish-all-archs`|Builds packages for all [available architectures](https://github.com/SynoCommunity/spksrc/blob/master/mk/spksrc.common.mk#L25)
 `all-toolchain-%`<br>`publish-all-toolchain-%`|Builds packages for all architectures with the specified toolchain version. Skips architectures if the specified toolchain version does not exist.|Example: `make all-toolchain-4.3` will build packages for any toolchain where version 4.3 is available.
 `latest-arch-%`<br>`publish-latest-arch-%`|Builds packages for the latest available version of the specified architecture. This rule has no other purpose than to support other rules.|`make latest-arch-bromolow`
-`make dependency-tree`|Generates a list of all dependencies of the package.
+
 
 ## Notes
 - Publishing rules (where `publish-` is prepended to the rule) are used to easily publish packages on a repository after building. To use these rules, `PUBLISH_URL` and `PUBLISH_API_KEY` should be specified in `local.mk`, and publish permissions are needed on the repository.
