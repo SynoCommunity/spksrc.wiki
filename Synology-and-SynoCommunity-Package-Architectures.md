@@ -172,12 +172,12 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | DVA3221	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | DVA3219	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
-| NVR1218	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7	|
-| NVR216	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7	|
+| NVR1218	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
+| NVR216	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
 ---
 ### Video Stations
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | VS960HD	| HiSilicon Hi3536	| hi3536	| 	| 	|
-| VS360HD	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7	|
+| VS360HD	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
 ---
