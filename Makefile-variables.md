@@ -8,7 +8,7 @@ Variable name|Explanation|Example
 `ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
 `DEPENDS`|package depends on those tools or libraries. |`DEPENDS = cross/openssl`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
-`UNSUPPORTED_ARCHS`|exclude those arches from being build|`UNSUPPORTED_ARCHS=cedarview`
+`UNSUPPORTED_ARCHS`|exclude those arches from being built|`UNSUPPORTED_ARCHS=cedarview`
 `REQUIRE_KERNEL`|The build process will prepare corresponding DSM kernel for module building. |`REQUIRE_KERNEL = 1`
 `REQUIRE_TOOLKIT`|The build process will download and extract the corresponding DSM development toolkit. |`REQUIRE_TOOLKIT = 1`
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.2`
