@@ -50,7 +50,7 @@ When restarting the service after configuration changes, please check the servic
 ## State of the Default Integrations (Components)
 State as of Home Assistant Package Versions
 - 0.114.2-9
-- 0.118.5-10
+- 0.118.5-11
 
 | 🏁	| Name	| Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
@@ -142,7 +142,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Hunter Douglas PowerView	| 0.114.2	| 	|
 | ✔️	| HVV Departures	| 0.114.2	| 	|
 | ✔️	| IFTTT	| 0.114.2	| web hook	|
-| ✔️	| IKEA TRÅDFRI	| 0.114.2	| 	|
+| ✔️	| IKEA TRÅDFRI	| 0.118.5-11	| 	|
 | ✔️	| Insteon	| 0.118.5	| 	|
 | ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 0.114.2	| 	|
 | ✔️	| Internet Printing Protocol (IPP)	| 0.114.2	| 	|
@@ -157,11 +157,11 @@ State as of Home Assistant Package Versions
 | ✔️	| Konnected.io	| 0.114.2	| 	|
 | ✔️	| Life360	| 0.114.2	| 	|
 | ✔️	| LIFX	| 0.114.2	| 	|
+| ✔️	| Local IP-Address	| 0.114.2	| 	|
+| ✔️	| Locative	| 0.114.2	| web hook	|
 | ☑️	| Logi Circle	| 0.114.2	| needs manual configuration	|
 | ✔️	| Logitech Harmony Hub	| 0.114.2	| 	|
 | ✔️	| Logitech Squeezebox	| 0.114.2	| 	|
-| ✔️	| Local IP-Address	| 0.114.2	| 	|
-| ✔️	| Locative	| 0.114.2	| web hook	|
 | ✔️	| Luftdaten	| 0.114.2	| 	|
 | ✔️	| Mailgun	| 0.114.2	| web hook	|
 | ✔️	| MELCloud	| 0.114.2	| 	|
@@ -178,7 +178,7 @@ State as of Home Assistant Package Versions
 | ✔️	| MyQ	| 0.114.2	| 	|
 | ✔️	| National Weather Service (NWS)	| 0.114.2	| 	|
 | ✔️	| Neato Botvac	| 0.114.2	| 	|
-| ✔️	| Nest	| 0.114.2	| 	|
+| ❌️	| Nest	| 0.114.2	| 0.118.5: fails to cross compile 'grpcio==1.34.0' in spksrc environment.	|
 | ✔️	| Netatmo	| 0.114.2	| 	|
 | ✔️	| Network UPS Tools (NUT)	| 0.114.2	| 	|
 | ✔️	| Nexia	| 0.114.2	| 	|
@@ -247,7 +247,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Tesla	| 0.114.2	| 	|
 | ✔️	| Tesla Powerwall	| 0.114.2	| 	|
 | ✔️	| Tibber	| 0.114.2	| 	|
-| ❌️	| Tile	| 0.114.2	| failed to cross compile 'typed-ast==1.4.1' in spksrc environment.	|
+| ❌️	| Tile	| 0.114.2	| fails to cross compile 'typed-ast==1.4.1' in spksrc environment.	|
 | ☑️	| Toon	| 0.114.2	| needs manual configuration	|
 | ✔️	| TP-Link Kasa Smart	| 0.114.2	| 	|
 | ✔️	| Traccar	| 0.114.2	| 	|
@@ -272,9 +272,9 @@ State as of Home Assistant Package Versions
 | ✔️	| WLED	| 0.114.2	| 	|
 | ✔️	| Wolf SmartSet Service	| 0.114.2	| 	|
 | ✔️	| Xbox	| 0.118.5	| 	|
-| ✔️	| Xiaomi Gateway (Aqara)	| 0.114.2	| 	|
-| ✔️	| Xiaomi Miio	| 0.114.2	| 	|
+| ✔️	| Xiaomi Gateway (Aqara)	| 0.118.5-11	| 	|
+| ✔️	| Xiaomi Miio	| 0.118.5-11	| 	|
 | ✔️	| Yeelight	| 0.118.5	| 	|
 | ✔️	| Zerproc	| 0.114.2	| 	|
 | ☑️	| Zigbee Home Automation	| 0.118.5	| needs HA restart	|
-| ❌️	| Z-Wave	| 0.114.2	| failed to cross-compile: homeassistant-pyozw	|
+| ❌️	| Z-Wave	| 0.114.2	| fails to cross-compile: homeassistant-pyozw	|
