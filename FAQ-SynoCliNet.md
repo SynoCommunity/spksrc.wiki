@@ -11,5 +11,13 @@ The `synocli-net` package provides some network related tools to advanced Linux 
 - [arp-scan](http://www.royhills.co.uk/wiki/index.php/Arp-scan_User_Guide) <br/> Command-line tool for system discovery and fingerprinting. It constructs and sends ARP requests to the specified IP addresses, and displays any responses that are received.
 For fingerprinting and resource updates the `Perl` package is required. [MIT]
 - [links](http://links.twibright.com/) <br/> Links is a web browser running in text mode. [GPLv2]
+- [imapfilter](https://github.com/lefcha/imapfilter/)<br/>  IMAPFilter is a mail filtering utility. It connects to remote mail servers
+  using the Internet Message Access Protocol (IMAP), sends searching queries to
+  the server and processes mailboxes based on the results. It can be used to
+  delete, copy, move, flag, etc. messages residing in mailboxes at the same or
+  different mail servers. The 4rev1 and 4 versions of the IMAP protocol are
+  supported.
+  IMAPFilter uses the Lua programming language as a configuration and extension
+  language. [MIT]
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your system.
