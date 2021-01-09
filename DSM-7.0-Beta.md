@@ -1,0 +1,94 @@
+# DSM 7
+
+Developer Guide
+
+https://global.download.synology.com/download/Document/Software/DeveloperGuide/Firmware/DSM/7.0/enu/DSM_Developer_Guide_7_0_Beta.pdf
+
+## Developers
+
+```
+git checkout dsm7
+```
+
+build all supported arches:
+
+```
+make -j`nproc` arch-x64-7.0 arch-armv7-7.0 arch-aarch64-7.0 arch-evansport-7.0
+```
+
+noarch build:
+
+```
+make noarch-7.0 && make clean && make noarch-6.1
+```
+
+### New makefile variables
+
+* SYSTEM_GROUP
+    * add package to system group (e.g. http, system)
+
+### Changes
+
+* `${SYNOPKG_PKGDEST}/var/` -> `${SYNOPKG_PKGVAR}`
+    * migrate files to preserve user settings/preferences from a DSM 6 package
+    * package files are only moved to permanent storage if SYNOPKG_PKGVAR is empty
+    * `/var/packages/{package}/target/var` -> `/var/packages/{package}/var`
+* generic uninstall script:
+    * user choice whether to remove all files in
+        * `/var/packages/{package}/var`
+        * `/var/packages/{package}/etc`
+        * `/var/packages/{package}/home`
+        * `/var/packages/{package}/tmp`
+* newer GCC versions
+* packages are executed with `package` permissions
+* new log file location during install
+    * /var/log/packages/{package}.log
+
+### Deprecated/Unsupported
+
+* SERVICE_EXE / (start-stop-daemon) and busybox
+* assuming root privileges in install/startup scripts or while running service
+    * inc. `chmod`, `chown`, `su`, `synouser --del`, `synouser --add`, `synogroup --del`, `synogroup --add`, etc.
+    * `synouser --get` and `synogroup --get` are still allowed
+* package managed groups e.g `sc-download`, `sc-media`
+* busybox
+    * start-stop-daemon / SERVICE_EXE
+    * group migrations from DSM 5 ?
+
+### Learnings
+
+* package users (`sc-{packagename}`) show up as "System Internal User" for shared folder permissions
+* package users (`sc-{packagename}`) can have permissions set in the file manager for more granular control
+* IIRC package groups do not show in the GUI
+    * setting `groupname` or `join-pkg-groupnames` in `conf/privileges` file
+
+|Directory|Purpose|Mode|Creation Timing|Remove Timing|Script Variable|
+|-|-|-|-|-|-|
+|**etc**|permanant config storage|0755|installed/upgraded|none|none|
+|**var** (since 7.0-40314)|permanant data storage|0755|installed/upgraded|none|SYNOPKG_PKGVAR|
+|**tmp** (since 7.0-40356)|temporary data storage|0755|installed/upgraded|uninstalled/upgrading|SYNOPKG_PKGTMP|
+|**home** (since 7.0-40759)|private storage|0700|installed/upgraded|none|SYNOPKG_PKGHOME|
+|**target**|data extracted from `package.tgz|0755|installed/upgraded|uninstalled/upgrading|SYNOPKG_PKGDEST|
+
+### Package migration
+
+* Example shared folder permissions: see Transmission package for an example
+* Example WebServer with php package: see Adminer package for an example
+* packages with SPK_COMMANDS will function with no changes
+    *  files will auto link to `/usr/local/bin/`
+* SERVICE_EXE / (start-stop-daemon) with busybox
+    * must migrate using the generic startup script:
+    * SERVICE_COMMAND=
+    * SVC_BACKGROUND=y
+	* SVC_WRITE_PID=y
+
+## End users
+
+### Permission migration
+
+```
+Todo
+```
+
+#### Emulate Old permission system
+
