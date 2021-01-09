@@ -22,8 +22,8 @@ make noarch-7.0 && make clean && make noarch-6.1
 
 ### New makefile variables
 
-* SYSTEM_GROUP
-    * add package to system group (e.g. http, system)
+* SYSTEM_GROUP=http
+    * add package to a system group (e.g. http, system)
 
 ### Changes
 
@@ -44,7 +44,6 @@ make noarch-7.0 && make clean && make noarch-6.1
 
 ### Deprecated/Unsupported
 
-* SERVICE_EXE / (start-stop-daemon) and busybox
 * assuming root privileges in install/startup scripts or while running service
     * inc. `chmod`, `chown`, `su`, `synouser --del`, `synouser --add`, `synogroup --del`, `synogroup --add`, etc.
     * `synouser --get` and `synogroup --get` are still allowed
@@ -80,8 +79,8 @@ make noarch-7.0 && make clean && make noarch-6.1
 
 ### Package migration
 
-* Example shared folder permissions: see Transmission package for an example
-* Example WebServer with php package: see Adminer package for an example
+* Shared folder permissions: see Transmission package for an example
+* WebServer with php: see Adminer package for an example
 * packages with SPK_COMMANDS will function with no changes
     *  files will auto link to `/usr/local/bin/`
 * SERVICE_EXE / (start-stop-daemon) with busybox
