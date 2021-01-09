@@ -23,7 +23,7 @@
 - [Development](Developers-HOW-TO)
   - [Package Server](Package-Server)
   - [Package Migration](Package-Migration)
-  - [Package Description](Package-Center-Specifications)
+  - [Package Specification](Package-Center-Specifications)
   - [Generic Service Support](Service-Support)
   - [Python Wheels](Using-wheels-to-distribute-Python-packages)
   - SPK build
