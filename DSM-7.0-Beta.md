@@ -87,7 +87,7 @@ make noarch-7.0 && make clean && make noarch-6.1
     * must migrate using the [generic service](https://github.com/SynoCommunity/spksrc/wiki/Service-Support) script:
     * SERVICE_COMMAND=
         * SVC_BACKGROUND=y
-	* SVC_WRITE_PID=y
+        * SVC_WRITE_PID=y
 
 ## End users
 
