@@ -50,7 +50,7 @@ make noarch-7.0 && make clean && make noarch-6.1
 * package managed groups e.g `sc-download`, `sc-media`
 * busybox
     * start-stop-daemon / SERVICE_EXE
-    * group migrations from DSM 5 ?
+    * [group migrations from DSM 5](https://github.com/SynoCommunity/spksrc/wiki/Package-Migration#service-user-transition)
 
 ### Learnings
 
@@ -84,9 +84,9 @@ make noarch-7.0 && make clean && make noarch-6.1
 * packages with SPK_COMMANDS will function with no changes
     *  files will auto link to `/usr/local/bin/`
 * SERVICE_EXE / (start-stop-daemon) with busybox
-    * must migrate using the generic startup script:
+    * must migrate using the [generic service](https://github.com/SynoCommunity/spksrc/wiki/Service-Support) script:
     * SERVICE_COMMAND=
-    * SVC_BACKGROUND=y
+        * SVC_BACKGROUND=y
 	* SVC_WRITE_PID=y
 
 ## End users
