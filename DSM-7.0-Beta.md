@@ -1,8 +1,8 @@
 # DSM 7
 
-Developer Guide: https://global.download.synology.com/download/Document/Software/DeveloperGuide/Firmware/DSM/7.0/enu/DSM_Developer_Guide_7_0_Beta.pdf
-
 ## Developers
+
+Developer Guide: https://global.download.synology.com/download/Document/Software/DeveloperGuide/Firmware/DSM/7.0/enu/DSM_Developer_Guide_7_0_Beta.pdf
 
 ```
 git checkout dsm7
