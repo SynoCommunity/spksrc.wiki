@@ -45,8 +45,8 @@ make noarch-7.0 && make clean && make noarch-6.1
 ### Deprecated/Unsupported
 
 * assuming root privileges in install/startup scripts or while running service
-    * inc. `chmod`, `chown`, `su`, `synouser --del`, `synouser --add`, `synogroup --del`, `synogroup --add`, etc.
-    * `synouser --get` and `synogroup --get` are still allowed
+    * inc. `chmod`, `chown`, `su`, `synouser`, `synogroup` etc.
+    * `synoacltool -get` is still allowed
 * package managed groups e.g `sc-download`, `sc-media`
 * busybox
     * start-stop-daemon / SERVICE_EXE
