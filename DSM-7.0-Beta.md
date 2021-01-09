@@ -1,8 +1,6 @@
 # DSM 7
 
-Developer Guide
-
-https://global.download.synology.com/download/Document/Software/DeveloperGuide/Firmware/DSM/7.0/enu/DSM_Developer_Guide_7_0_Beta.pdf
+Developer Guide: https://global.download.synology.com/download/Document/Software/DeveloperGuide/Firmware/DSM/7.0/enu/DSM_Developer_Guide_7_0_Beta.pdf
 
 ## Developers
 
@@ -61,6 +59,7 @@ make noarch-7.0 && make clean && make noarch-6.1
 * package users (`sc-{packagename}`) can have permissions set in the file manager for more granular control
 * IIRC package groups do not show in the GUI
     * setting `groupname` or `join-pkg-groupnames` in `conf/privileges` file
+* Package Filesystem Hierarchy Standard:
 
 |Directory|Purpose|Mode|Creation Timing|Remove Timing|Script Variable|
 |-|-|-|-|-|-|
@@ -69,6 +68,15 @@ make noarch-7.0 && make clean && make noarch-6.1
 |**tmp** (since 7.0-40356)|temporary data storage|0755|installed/upgraded|uninstalled/upgrading|SYNOPKG_PKGTMP|
 |**home** (since 7.0-40759)|private storage|0700|installed/upgraded|none|SYNOPKG_PKGHOME|
 |**target**|data extracted from `package.tgz|0755|installed/upgraded|uninstalled/upgrading|SYNOPKG_PKGDEST|
+
+```
+/var/packages/[package_name]
+├── etc -> /usr/syno/etc/packages/[package_name]
+├── var -> /volume[volume_number]/@appdata/[package_name]
+├── tmp -> /volume[volume_number]/@apptemp/[package_name]
+├── home -> /volume[volume_number]/@apphome/[package_name]
+└── target -> /volume[volume_number]/@appstore/[package_name]
+```
 
 ### Package migration
 
