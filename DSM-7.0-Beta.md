@@ -100,5 +100,3 @@ make noarch-7.0 && make clean && make noarch-6.1
 Todo
 ```
 
-#### Emulate Old permission system
-
