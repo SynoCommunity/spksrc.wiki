@@ -58,6 +58,9 @@ make noarch-7.0 && make clean && make noarch-6.1
 * package users (`sc-{packagename}`) can have permissions set in the file manager for more granular control
 * IIRC package groups do not show in the GUI
     * setting `groupname` or `join-pkg-groupnames` in `conf/privileges` file
+* VAAPI (for hardware acceleration) with ffmpeg make sure the resource file contains:
+    * `conf/resource` : {"video-driver":{}}
+    * This is needed to gain access to `/dev/dri/renderD128` 
 * Package Filesystem Hierarchy Standard:
 
 |Directory|Purpose|Mode|Creation Timing|Remove Timing|Script Variable|
