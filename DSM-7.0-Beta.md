@@ -22,7 +22,7 @@ make noarch-7.0 && make clean && make noarch-6.1
 
 ### New makefile variables
 
-* SYSTEM_GROUP=http
+* `SYSTEM_GROUP = http`
     * add package to a system group (e.g. http, system)
 
 ### Changes
@@ -59,7 +59,7 @@ make noarch-7.0 && make clean && make noarch-6.1
 * IIRC package groups do not show in the GUI
     * setting `groupname` or `join-pkg-groupnames` in `conf/privileges` file
 * VAAPI (for hardware acceleration) with ffmpeg make sure the resource file contains:
-    * `conf/resource` : {"video-driver":{}}
+    * conf/resource: `{"video-driver":{}}`
     * This is needed to gain access to `/dev/dri/renderD128` 
 * Package Filesystem Hierarchy Standard:
 
@@ -95,6 +95,8 @@ make noarch-7.0 && make clean && make noarch-6.1
 ## End users
 
 ### Permission migration
+
+* `Control Panel > Shared Folder > Edit > Permission > System internal user`
 
 ```
 Todo
