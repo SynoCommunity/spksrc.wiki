@@ -26,7 +26,7 @@ make noarch-7.0 && make clean && make noarch-6.1
     * add package to a system group (e.g. http, system)
 * `SPK_GROUP`
     * override group, the default is `sc-{packagename}`
-    * Synology uses this to add the package to a group, if the group already exists in the GUI the group will be renamed to `{groupname}__PKG_`. Synology also uses it for the following command:during package install/upgrade.
+    * Synology uses this to add the package to a group, if the group already exists in the GUI the group will be renamed to `{groupname}__PKG_`. Synology also uses it for the following command, during package install/upgrade.
         * `chown sc-{packagename}:{SPK_GROUP}`
 
 ### Changes
