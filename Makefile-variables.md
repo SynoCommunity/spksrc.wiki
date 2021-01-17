@@ -35,13 +35,13 @@ Variable name|Explanation|Example
 `SPK_VERS`|Software version|`SPK_VERS = 1.3.12`
 `SPK_REV`|Package Revision number. Starts at `1`, goes up 1 for every subsequent release unrelated to SPK_VERS|`SPK_REV = 5`
 `SPK_ICON`|Icon to be used in DSM. Must be of quadratic shape. Use at least 256x256 pixel. |`SPK_ICON = src/deluge.png`
-`DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`|`DSM_UI_DIR = app`
+`DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`. Must be defined to provide a shortcut (icon) in DSM|`DSM_UI_DIR = app`
 `BETA`|Marks a package as beta. Remove variable if not|`BETA=1`
 `REPORT_URL`|Link to beta package feedback submission. In `local.mk`|`REPORT_URL = https://github.com/SynoCommunity/spksrc/issues`
 `ARCH`|Sets the arch to the specified value. Omitting a value sets `noarch`|`ARCH = `
-`BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.|`BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel`
+`BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.|`BUILD_DEPENDS = cross/python3`
 `DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
-`WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-packages)|`WHEELS = characteristic chardet pyasn1-modules python_libtorrent pyxdg Mako service-identity`
+`WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-packages)|`WHEELS = src/requirements.txt`
 `SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python>=2.7.6-8"`
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.0`
 `REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
@@ -53,7 +53,7 @@ Variable name|Explanation|Example
 `ADMIN_PORT`|Port for web based management interface of package. For new packages please choose a free port and update the list [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports) |`ADMIN_PORT = 9091`
 `ADMIN_PROTOCOL`|Protocol for web based management interface. Optional|`ADMIN_PROTOCOL = http`
 `ADMIN_URL`|URL context for web based management interface. Optional|`ADMIN_URL = /`
-`RELOAD_UI`| |`RELOAD_UI = yes`
+`RELOAD_UI`| obsolete, not documented by synology |
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
 `CHANGELOG`|Description of changes related to the SPK_REV.|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br>2. Second entry"`
 `HOMEPAGE`|Software homepage|`HOMEPAGE = http://www.transmissionbt.com`
