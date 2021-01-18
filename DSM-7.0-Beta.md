@@ -19,7 +19,7 @@ noarch build:
 ```sh
 make arch-x64-6.1 && make arch-x64-7.0
 # or
-make TCVERSION=7.0 && make TCVERSION=6.0
+make TCVERSION=6.0 && make TCVERSION=7.0
 ```
 
 ### New makefile variables
