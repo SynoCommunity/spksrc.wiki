@@ -17,9 +17,9 @@ make -j`nproc` arch-x64-7.0 arch-armv7-7.0 arch-aarch64-7.0 arch-evansport-7.0
 noarch build:
 
 ```sh
-make arch-x64-6.1 && make arch-x64-7.0
+make && make TCVERSION=7.0
 # or
-make TCVERSION=6.0 && make TCVERSION=7.0
+make arch-x64-6.1 && make arch-x64-7.0
 ```
 
 ### New makefile variables
