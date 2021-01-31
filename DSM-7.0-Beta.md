@@ -28,15 +28,20 @@ make && make TCVERSION=7.0
     * override group, the default is `sc-{packagename}`
     * Synology uses this to add the package to a group, if the group already exists in the GUI the group will be renamed to `{groupname}__PKG_`. Synology also uses it for the following command, during package install/upgrade.
         * `chown sc-{packagename}:{SPK_GROUP}`
+* `SPK_USR_LOCAL_LINKS`
+    * Allows the package to link files to `/usr/local/etc` and `/usr/local/lib`
+    * e.g. `SPK_USR_LOCAL_LINKS = etc:var/foo lib:libs/bar`
 
 ### Changes
 
 * `${SYNOPKG_PKGDEST}/var/` -> `${SYNOPKG_PKGVAR}`
     * migrate files to preserve user settings/preferences from a DSM 6 package
+        * pre-DSM7, SYNOPKG_PKGVAR gets set to SYNOPKG_PKGDEST/var to keep backwards compatibility and make migrating packages easier.
     * package files are only moved to permanent storage if SYNOPKG_PKGVAR is empty
     * `/var/packages/{package}/target/var` -> `/var/packages/{package}/var`
+    * Why? On dsm7 SYNOPKG_PKGDEST gets overridden during package upgrades. See the Package Filesystem Hierarchy Standard (FHS) below.
 * generic uninstall script:
-    * user choice whether to remove all files in
+    * new uninstall wizard which allows the user to choice whether to remove all files in
         * `/var/packages/{package}/var`
         * `/var/packages/{package}/etc`
         * `/var/packages/{package}/home`
@@ -55,13 +60,13 @@ make && make TCVERSION=7.0
 * busybox
     * start-stop-daemon / SERVICE_EXE
     * [group migrations from DSM 5](https://github.com/SynoCommunity/spksrc/wiki/Package-Migration#service-user-transition)
+* `SPK_LINKS` please use `SPK_USR_LOCAL_LINKS` instead
 
 ### Learnings
 
 * package users (`sc-{packagename}`) show up as "System Internal User" for shared folder permissions
 * package users (`sc-{packagename}`) can have permissions set in the file manager for more granular control
-* IIRC package groups do not show in the GUI
-    * setting `groupname` or `join-pkg-groupnames` in `conf/privileges` file
+* package groups no longer show up in the GUI
 * VAAPI (for hardware acceleration) with ffmpeg make sure the resource file contains:
     * conf/resource: `{"video-driver":{}}`
     * This is needed to gain access to `/dev/dri/renderD128` 
@@ -86,11 +91,13 @@ make && make TCVERSION=7.0
 
 ### Package migration
 
-* Shared folder permissions: see Transmission package for an example
-* WebServer with php: see Adminer package for an example
-* packages with SPK_COMMANDS will function with no changes
-    *  files will auto link to `/usr/local/bin/`
-* SERVICE_EXE / (start-stop-daemon) with busybox
+* Shared folder permissions: see [Transmission package](https://github.com/SynoCommunity/spksrc/tree/dsm7/spk/transmission) for an example
+   * set `SERVICE_WIZARD_SHARE = wizard_download_dir` in makefile
+   * update install wizard
+* WebServer with php: see [Adminer package](https://github.com/SynoCommunity/spksrc/blob/dsm7/spk/adminer/src/conf/resource) for an example
+* packages with `SPK_COMMANDS` will function with no major changes
+    *  All specified files will auto link to `/usr/local/bin/`
+* `SERVICE_EXE` / (start-stop-daemon) with busybox
     * must migrate using the [generic service](https://github.com/SynoCommunity/spksrc/wiki/Service-Support) script:
     * SERVICE_COMMAND=
         * SVC_BACKGROUND=y
@@ -103,6 +110,6 @@ make && make TCVERSION=7.0
 * `Control Panel > Shared Folder > Edit > Permission > System internal user`
 
 ```
-Todo
+Todo screenshots
 ```
 
