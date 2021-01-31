@@ -68,10 +68,12 @@ State as of Home Assistant Package Versions
 | ☑️	| Ambiclimate	| 0.114.2	| needs manual configuration	|
 | ✔️	| Ambient Weather Station	| 0.114.2	| 	|
 | ✔️	| Apple iCloud	| 0.114.2	| 	|
+| ❌️	| Apple TV	| 2021.1.5	| failed to integrate dependency 'google'	|
 | ✔️	| Arcam FMJ Receivers	| 0.114.2	| 	|
 | ✔️	| Atag	| 0.114.2	| 	|
 | ✔️	| August	| 0.114.2	| 	|
-| ✔️	| AVM FRITZ!Box	| 0.114.2	| 	|
+| ✔️	| Aurora	| 2021.1.5	| 	|
+| ✔️	| AVM FRITZ!SmartHome	| 0.114.2	| 	|
 | 	| Avri	| <= 0.118.5	| 	|
 | ✔️	| Awair	| 0.114.2	| 	|
 | ✔️	| Axis	| 0.114.2	| 	|
@@ -150,7 +152,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Insteon	| 0.118.5	| 	|
 | ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 0.114.2	| 	|
 | ✔️	| Internet Printing Protocol (IPP)	| 0.114.2	| 	|
-| ☑️	| IQVIA	| 0.114.2	| all archs except x64 (numpy)	|
+| ✔️	| IQVIA	| 0.118.5-12	| 	|
 | ✔️	| iRobot Roomba	| 0.114.2	| 	|
 | ✔️	| Islamic Prayer Times	| 0.114.2	| 	|
 | ✔️	| Itho Daalderop Spider	| 0.114.2	| 	|
@@ -191,6 +193,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Nightscout	| 0.118.5	| 	|
 | ✔️	| Notion	| 0.114.2	| 	|
 | ✔️	| NuHeat	| 0.114.2	| 	|
+| ✔️	| NZBGet	| 2021.1.5	| 	|
 | ✔️	| ONVIF	| 0.118.5	| 	|
 | ✔️	| OpenTherm Gateway	| 0.114.2	| 	|
 | ✔️	| OpenUV	| 0.114.2	| 	|
