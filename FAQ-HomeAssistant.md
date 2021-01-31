@@ -51,6 +51,7 @@ When restarting the service after configuration changes, please check the servic
 State as of Home Assistant Package Versions
 - 0.114.2-9
 - 0.118.5-11
+- 2021.1.5-13
 
 | 🏁	| Name	| Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
@@ -71,13 +72,14 @@ State as of Home Assistant Package Versions
 | ✔️	| Atag	| 0.114.2	| 	|
 | ✔️	| August	| 0.114.2	| 	|
 | ✔️	| AVM FRITZ!Box	| 0.114.2	| 	|
-| ✔️	| Avri	| 0.114.2	| 	|
+| 	| Avri	| <= 0.118.5	| 	|
 | ✔️	| Awair	| 0.114.2	| 	|
 | ✔️	| Axis	| 0.114.2	| 	|
 | ✔️	| Azure DevOps	| 0.114.2	| 	|
 | ✔️	| Belkin WeMo	| 0.114.2	| 	|
 | ✔️	| BleBox devices	| 0.114.2	| 	|
 | ✔️	| Blink	| 0.114.2	| 	|
+| ✔️	| BMW Connect Drive	| 2021.1.5	| 	|
 | ✔️	| Bond	| 0.114.2	| 	|
 | ✔️	| Broadlink	| 0.118.5	| 	|
 | ✔️	| Brother Printer	| 0.114.2	| 	|
@@ -107,6 +109,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Environment Agency Flood Gauges	| 0.118.5	| 	|
 | ✔️	| Epson	| 0.118.5	| 	|
 | ✔️	| ESPHome	| 0.114.2	| 	|
+| ✔️	| FireServiceRota	| 2021.1.5	| 	|
 | ✔️	| Flick Electric	| 0.114.2	| 	|
 | ✔️	| Flo	| 0.118.5	| 	|
 | ✔️	| Flu Near You	| 0.114.2	| 	|
@@ -141,6 +144,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Huawei LTE	| 0.114.2	| 	|
 | ✔️	| Hunter Douglas PowerView	| 0.114.2	| 	|
 | ✔️	| HVV Departures	| 0.114.2	| 	|
+| ✔️	| Hyperion	| 2021.1.5	| 	|
 | ✔️	| IFTTT	| 0.114.2	| web hook	|
 | ✔️	| IKEA TRÅDFRI	| 0.118.5-11	| 	|
 | ✔️	| Insteon	| 0.118.5	| 	|
@@ -155,6 +159,7 @@ State as of Home Assistant Package Versions
 | ✔️	| JuiceNet	| 0.114.2	| 	|
 | ✔️	| Kodi	| 0.118.5	| 	|
 | ✔️	| Konnected.io	| 0.114.2	| 	|
+| ✔️	| Kuler Sky	| 2021.1.5	| 	|
 | ✔️	| Life360	| 0.114.2	| 	|
 | ✔️	| LIFX	| 0.114.2	| 	|
 | ✔️	| Local IP-Address	| 0.114.2	| 	|
@@ -174,6 +179,7 @@ State as of Home Assistant Package Versions
 | ☑️	| Minut Point	| 0.114.2	| needs manual configuration	|
 | ☑️	| Mobile App	| 0.114.2	| needs mobile App for integration	|
 | ✔️	| Monoprice 6-Zone Amplifier	| 0.114.2	| 	|
+| ✔️	| Motion Blinds	| 2021.1.5	| 	|
 | ✔️	| MQTT	| 0.114.2	| 	|
 | ✔️	| MyQ	| 0.114.2	| 	|
 | ✔️	| National Weather Service (NWS)	| 0.114.2	| 	|
@@ -206,6 +212,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Rachio	| 0.114.2	| 	|
 | ✔️	| RainMachine	| 0.114.2	| 	|
 | ✔️	| Raspberry Pi Power Supply Checker	| 0.118.5	| 	|
+| ✔️	| ReCollect Waste	| 2021.1.5	| 	|
 | ✔️	| RFXCOM RFXtrx	| 0.118.5	| 	|
 | ✔️	| Ring	| 0.114.2	| 	|
 | ✔️	| Risco	| 0.118.5	| 	|
@@ -239,6 +246,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Spain electricity hourly pricing (PVPC)	| 0.114.2	| 	|
 | ✔️	| Speedtest.net	| 0.114.2	| 	|
 | ☑️	| Spotify	| 0.114.2	| needs manual configuration	|
+| ✔️	| SRP Energy	| 2021.1.5	| 	|
 | ❌️	| StarLine	| 0.114.2	| Log shows successful installation, but component not visible in integrations.	|
 | ✔️	| Synology DSM	| 0.114.2	| 	|
 | ✔️	| Tado	| 0.114.2	| 	|
@@ -247,7 +255,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Tesla	| 0.114.2	| 	|
 | ✔️	| Tesla Powerwall	| 0.114.2	| 	|
 | ✔️	| Tibber	| 0.114.2	| 	|
-| ❌️	| Tile	| 0.114.2	| fails to cross compile 'typed-ast==1.4.1' in spksrc environment.	|
+| ✔	| Tile	| 2021.1.5	| 	|
 | ☑️	| Toon	| 0.114.2	| needs manual configuration	|
 | ✔️	| TP-Link Kasa Smart	| 0.114.2	| 	|
 | ✔️	| Traccar	| 0.114.2	| 	|
@@ -255,6 +263,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Tuya	| 0.114.2	| 	|
 | ✔️	| Twente Milieu	| 0.114.2	| 	|
 | ✔️	| Twilio	| 0.114.2	| web hook	|
+| ✔️	| Twinkly	| 2021.1.5	| 	|
 | ✔️	| Ubiquiti UniFi	| 0.114.2	| 	|
 | ✔️	| Universal Devices ISY994	| 0.114.2	| 	|
 | ✔️	| Universal Powerline Bus (UPB)	| 0.114.2	| 	|
