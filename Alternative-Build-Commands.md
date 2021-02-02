@@ -19,6 +19,23 @@ There are generated targets for every SPK, making the following equivalent to th
 
 * `spk-transmission-88f6281-6.1` - targets are generated at Makefile parse for spk-(all spks)-(all-archs)-(all DSMs)
 
+The following commands are equivalent
+```
+    make -C spksrc spk-transmission-88f6281-6.1
+    make -C spksrc/spk/transmission arch-88f6281-6.1
+    make -C spksrc/spk/transmission ARCH=88f6281 TCVERSION=6.1
+    cd spksrc/spk/transmission && make arch-88f6281-6.1
+```
+
+### Default Toolchain Version
+
+`make setup` (in the spksrc-folder) creates the file `spksrc/local.mk` with DEFAULT_TC=6.1 (currently).
+
+Subsequent calls of make without a toolchain version will use this default, as shown in the Basic Build above.
+
+To set a different default toolchain version call:
+`make dsm-5.2` or use another valid toolchain version.
+
 ### Docker Build
 
     git clone https://github.com/SynoCommunity/spksrc.git
