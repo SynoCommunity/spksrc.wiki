@@ -62,7 +62,7 @@ OctoPrint | 8088
 Sabnzbd-testing (obsolete) | 8089
 Mylar | 8090
 Deluge | 8112 (http webgui), 6881-6891 (incoming)
-Home Assistant (hassio) | 8123
+Home Assistant (hass.io as well as [HA Core](https://github.com/SynoCommunity/spksrc/wiki/FAQ-HomeAssistant)) | 8123
 Firefox Sync Server 1.1 (obsolete) | 8130
 Firefox Sync Server 1.5 | 8132
 Headphones | 8181
