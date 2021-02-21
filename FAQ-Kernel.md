@@ -36,12 +36,17 @@ modules
                     ├── ...
 ```
 
-## Installation/Upgrade GUI helper
+## Installation/Upgrade checkbox dialog
 In order at installation time to select the modules needing to be loaded, an installation/upgrade helper is being demonstrated within the `synokernel-usbserial` package.  It consists of two configuration files:
-1. `synokernel-usbserial.cfg` : Consists of all the modules including their directory tree starting under `kernel/drivers/` path.
-2. `synokernel-usbserial.ini` : Consists of all modules required status, enabled or not (i.e. `true` or `false`).  This file is being generated automatically from the GUI selection through the `service-setup.sh` scripts as called by `SERVICE_SETUP = src/service-setup.sh` variable.
+1. `src/synokernel-usbserial.cfg` : Consists of all the modules including their directory tree starting under `kernel/drivers/` path.
+2. `src/synokernel-usbserial.ini` : Consists of all modules required status, enabled or not (i.e. `true` or `false`).  This file is being generated automatically from the GUI selection through the `service-setup.sh` scripts as called by `SERVICE_SETUP = src/service-setup.sh` variable.
+3. `src/service-setup.sh` : Script being called at installation time (pre/post install/upgrade).  This script will gather the DSM GUI selector variable values and write them to `synokernel-usbserial.ini` configuration file.
+4. `src/wizard/install_uifile` : Contains each checkbox configuration so the DSM shows the dialog window.
+5. `src/wizard/upgrade_uifile.sh` : Almost identical to `install_uifile` but in a for of a script where `"defaultValue": $<variable>` are being set to their previous values.
 
-### GUI
+For it to work properly, all files (`.cfg` and `.ini`) must use the exact same variable naming.
+
+### DSM Installation/Upgrade GUI selector
 At installation/upgrade time, DSM will output a module selection window allowing to check each modules to be loaded.  This GUI is configured through the `spk/<package>/src/wizard` directory through the `install_uifile` file such as:
 ```
 [{
@@ -105,7 +110,16 @@ echo "[$FIRST]" > $SYNOPKG_TEMP_LOGFILE
 
 exit 0
 ```
-The two configuration files (`.cfg` and `.ini`) consists of `variable=<value>` and both must always match.
+Post installation the updated variables will be written to `/usr/local/${SYNOPKG_PKGNAME}/etc/${SYNOPKG_PKGNAME}.ini`.  This action is trigerred by the `service-setup.sh` script being called post-installation and post-upgrade in which there is a section for it such as:
+```
+write_config() {
+    # Drop variables into a configuration file
+    echo "default=true"                          > ${CFG_FILE}
+    echo "ch341=${ch341}"                       >> ${CFG_FILE}
+...
+}
+```
+
 
 ### Helper Scripts
 The script works as follow:
