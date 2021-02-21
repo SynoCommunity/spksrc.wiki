@@ -1,5 +1,12 @@
 # SynoCommunity packages Kernel specific FAQ
 
+## Packaging
+### `synocli-kernel`
+A package called `synocli-kernel` provides lower-level USB helpers and scripts to help upon module loading and unloading.  This package should normally be a hard dependency to any other kernel module related package.  To do so in `spk/<package>/Makefile` should include `SPK_DEPENDS = synocli-kernel` variable.
+
+### `synokernel-usbserial`
+This is a basic simple kernel module package.  As all its dependencies are within the kernel itself it does not provide any `cross/*` (i.e. `DEPENDS =` is empty).
+
 ## Configuration
 
 Kernel dependency usage is called using `REQUIRE_KERNEL = 1`.
