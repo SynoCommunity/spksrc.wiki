@@ -42,6 +42,69 @@ In order at installation time to select the modules needing to be loaded, an ins
 2. `synokernel-usbserial.ini` : Consists of all modules required status, enabled or not (i.e. `true` or `false`).  This file is being generated automatically from the GUI selection through the `service-setup.sh` scripts as called by `SERVICE_SETUP = src/service-setup.sh` variable.
 
 ### GUI
+At installation/upgrade time, DSM will output a module selection window allowing to check each modules to be loaded.  This GUI is configured through the `spk/<package>/src/wizard` directory through the `install_uifile` file such as:
+```
+[{
+    "step_title": "SynoKernel USB Serial kernel module configuration",
+    "items": [{
+        "type": "multiselect",
+        "subitems": [{
+            "key": "default",
+            "desc": "USB Serial (usbserial.ko)",
+            "disabled": true,
+            "defaultValue": true
+        },
+        {
+            "key": "ch341",
+            "desc": "Winchiphead CH341 USB-RS232 Converter (ch341.ko)",
+            "defaultValue": false
+        },
+        {
+            "key": "cdc_acm",
+            "desc": "CDC-ACM - Communication Device Class Abstract Control Model (cdc-acm.ko)",
+            "defaultValue": false
+        }]
+    }]
+}]
+```
+At upgrade time the file is slightly different as ran as a script in order to adjust all the `defaultValue` to its corresponding real value from the previous installation.  The script is now called `upgrade_uifile.sh` such as:
+```
+#!/bin/sh
+set +x
+
+CFG_FILE="/usr/local/${SYNOPKG_PKGNAME}/etc/${SYNOPKG_PKGNAME}.ini"
+. ${CFG_FILE}
+
+FIRST=`/bin/cat<<EOF
+{
+    "step_title": "SynoKernel USB Serial kernel module configuration",
+    "items": [{
+        "type": "multiselect",
+        "subitems": [{
+            "key": "default",
+            "desc": "USB Serial (usbserial.ko)",
+            "disabled": true,
+            "defaultValue": true
+        },
+        {
+            "key": "ch341",
+            "desc": "Winchiphead CH341 USB-RS232 Converter (ch341.ko)",
+            "defaultValue": false
+        },
+        {
+            "key": "cdc_acm",
+            "desc": "CDC-ACM - Communication Device Class Abstract Control Model (cdc-acm.ko)",
+            "defaultValue": false
+        }]
+    }]
+}
+
+EOF`
+
+echo "[$FIRST]" > $SYNOPKG_TEMP_LOGFILE
+
+exit 0
+```
 The two configuration files (`.cfg` and `.ini`) consists of `variable=<value>` and both must always match.
 
 ### Helper Scripts
