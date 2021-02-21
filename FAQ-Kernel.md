@@ -5,7 +5,7 @@
 A package called `synocli-kernel` provides lower-level USB helpers and scripts to help upon module loading and unloading.  This package should normally be a hard dependency to any other kernel module related package.  To do so in `spk/<package>/Makefile` should include `SPK_DEPENDS = synocli-kernel` variable.
 
 ### `synokernel-usbserial`
-This is a basic simple kernel module package.  As all its dependencies are within the kernel itself it does not provide any `cross/*` (i.e. `DEPENDS =` is empty).
+This is a basic simple kernel module package.  As all its dependencies are within the kernel itself it does not provide any `cross/*` (i.e. `DEPENDS =` variable is kept empty).
 
 ## Configuration
 
@@ -36,3 +36,61 @@ modules
                     ├── ...
 ```
 
+## Installation/Upgrade GUI helper
+In order at installation time to select the modules needing to be loaded, an installation/upgrade helper is being demonstrated within the `synokernel-usbserial` package.  It consists of two configuration files:
+1. `synokernel-usbserial.cfg` : Consists of all the modules including their directory tree starting under `kernel/drivers/` path.
+2. `synokernel-usbserial.ini` : Consists of all modules required status, enabled or not (i.e. `true` or `false`).  This file is being generated automatically from the GUI selection through the `service-setup.sh` scripts as called by `SERVICE_SETUP = src/service-setup.sh` variable.
+
+### GUI
+The two configuration files (`.cfg` and `.ini`) consists of `variable=<value>` and both must always match.
+
+### Helper Scripts
+The script works as follow:
+1. `SSS_SCRIPT = src/dsm-control.sh` variable with end-up translating the script into `/var/packages/synokernel-<package>/scripts/start-stop-status`.  This script is generic and will look for each variable being set to `true` in the `.ini` file and load $KO variable of all corresponding kernel objects found in the `.cfg` file, always starting with `default`.  This script then calls `/usr/local/bin/synocli-kernelmodule` with all the necessary arguments.
+2. The package `synocli-kernel` provides the generic `/usr/local/bin/synocli-kernelmodule` scripts to help at loading/unloading/status of each modules.  This script expects all modules to be provided as argument in the appropriate order and ensures to keep that order for loading and reverse for unloading of modules.  Help output:
+```
+Usage : /usr/local/bin/synocli-kernelmodule [-m <path> ] [-a <load|unload|status>] module1.ko module2.ko ...
+Optional : [-f <path>] [-k <version> ] [-n <name>]
+
+               [-m <path> ] :  Kernel module base path (OPTIONAL if -n <package> is provided)
+               [-f <path> ] :  Additional firmware base path (OPTIONAL)
+               [-k <path> ] :  Kernel version (OPTIONAL: uses `uname -r` if not provided)
+            [-n <package> ] :  Name of the SynoCommunity package invoking this script for logging purpose
+ [-a <load|unload|status> ] :  Action to be performed
+
+           Example :
+/usr/local/bin/synocli-kernelmodule -a load -k 4.4.59+ \ 
+                                    -m /var/package/synokernel-usbserial/target/lib/modules \
+                                       usb/serial/usbserial.ko usb/serial/ftdi_sio.ko
+
+```
+The output is always being redirected for DEBUG purpose into `/tmp/synocli-kernelmodule-<package-name>.log` such as:
+```
+	Status of kernel modules...
+                           usb/serial/usbserial.ko [usbserial]              OK
+                               usb/serial/ch341.ko [ch341]                  OK
+                              usb/class/cdc-acm.ko [cdc_acm]                OK
+                    usb/serial/ti_usb_3410_5052.ko [ti_usb_3410_5052]       OK
+synokernel-usbserial is running
+```
+It can manage the adding firmware loading path such as for `synokernel-linuxtv`:
+```
+synokernel-linuxtv is running
+	Status of kernel modules...
+                               media/rc/rc-core.ko [rc_core]                OK
+                                    media/mc/mc.ko [mc]                     OK
+                       media/v4l2-core/videodev.ko [videodev]               OK
+                          media/common/tveeprom.ko [tveeprom]               OK
+        media/common/videobuf2/videobuf2-common.ko [videobuf2_common]       OK
+          media/common/videobuf2/videobuf2-v4l2.ko [videobuf2_v4l2]         OK
+        media/common/videobuf2/videobuf2-memops.ko [videobuf2_memops]       OK
+       media/common/videobuf2/videobuf2-vmalloc.ko [videobuf2_vmalloc]      OK
+                        media/dvb-core/dvb-core.ko [dvb_core]               OK
+                            media/tuners/si2157.ko [si2157]                 OK
+                  media/dvb-frontends/lgdt3306a.ko [lgdt3306a]              OK
+                        media/usb/em28xx/em28xx.ko [em28xx]                 OK
+                    media/usb/em28xx/em28xx-dvb.ko [em28xx_dvb]             OK
+	Status of optional firmware path...
+                    [/var/packages/synokernel-linuxtv/target/lib/firmware/] OK
+synokernel-linuxtv is running
+```
