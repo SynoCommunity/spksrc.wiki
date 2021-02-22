@@ -12,20 +12,24 @@ Example: ZNC
 ### Applications on port 80
 Application/Protocol | Port | URL
 ---------------------|------|----    
+Adminer | 80 | /adminer
 Bicbucstriim | 80 | /bbs
-Cops | 80 | /cops
+COPS | 80 | /cops
 Fengoffice | 80 | /fengoffice
 Full-text-rss | 80 | /full-text-rss
 Git-server | 80 | /gitweb/gitweb.cgi
 Horde | 80 | /horde
-Mantisbt | 80 | /mantisbt
+Jappix | 80 | /jappix
+MantisBT | 80 | /mantisbt
 Memcached | 80 | /phpMemcachedAdmin
 Newznab | 80 | /newznab/www
 Owncloud | 80 | /owncloud
 Roundcube | 80 | /roundcube
-Rutorrent | 80 | /rutorrent
+ruTorrent | 80 | /rutorrent
 Selfoss | 80 | /selfoss
-Tt-rss | 80 | /tt-rss
+Stockfish | 80 | /stockfish
+Tiny Tiny RSS | 80 | /tt-rss
+Wallabag | 80 | /wallabag/web
 
 ### Applications on other ports
 Application/Protocol | Port
