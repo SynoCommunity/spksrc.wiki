@@ -110,16 +110,16 @@ echo "[$FIRST]" > $SYNOPKG_TEMP_LOGFILE
 
 exit 0
 ```
-Post installation the updated variables will be written to `/usr/local/${SYNOPKG_PKGNAME}/etc/${SYNOPKG_PKGNAME}.ini`.  This action is trigerred by the `service-setup.sh` script being called post-installation and post-upgrade in which there is a section for it such as:
+Post installation the updated variables will be written to `/usr/local/${SYNOPKG_PKGNAME}/etc/${SYNOPKG_PKGNAME}.ini`.  This action is triggered by the `service-setup.sh` script being called post-installation and post-upgrade:
 ```
 write_config() {
-    # Drop variables into a configuration file
-    echo "default=true"                          > ${CFG_FILE}
-    echo "ch341=${ch341}"                       >> ${CFG_FILE}
-...
+   echo "default=true" > ${INI}
+   for option in $(cat ${CFG}); do
+      var=${option%%=*}
+      echo "${var}=${!var}" >> ${INI}
+   done
 }
 ```
-
 
 ### Helper Scripts
 The script works as follow:
