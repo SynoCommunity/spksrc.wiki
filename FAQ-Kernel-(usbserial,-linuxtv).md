@@ -5,7 +5,10 @@
 A package called `synocli-kernel` provides lower-level USB helpers and scripts to help upon module loading and unloading.  This package should normally be a hard dependency to any other kernel module related package.  To do so in `spk/<package>/Makefile` should include `SPK_DEPENDS = synocli-kernel` variable.
 
 ### `synokernel-usbserial`
-This is a basic simple kernel module package.  As all its dependencies are within the kernel itself it does not provide any `cross/*` (i.e. `DEPENDS =` variable is kept empty).
+This is a basic simple kernel module package that can used as example.  As all its dependencies are within the kernel itself (e.g. it does not refers to any `cross/*`, i.e. `DEPENDS =` variable is kept empty).
+
+### `synokernel-linuxtv`
+This package applies https://linuxtv.org/ media-tree backport code over Synology's kernel source code in order to produce updated USB DVB driver modules.  This allows compatibility with newer USB DVB devices with recent Synology NAS (more information below).
 
 ## Configuration
 
@@ -173,3 +176,16 @@ synokernel-linuxtv is running
                     [/var/packages/synokernel-linuxtv/target/lib/firmware/] OK
 synokernel-linuxtv is running
 ```
+
+## `synokernel-linuxtv`
+This package is rather complex as it:
+1. Invoke `REQUIRE_KERNEL=1` to prepare the kernel for module building
+2. Refers to `DEPENDS=cross/linuxtv` from where it download the media-tree based on the kernel version (TC_KERNEL).  As of January 2021 the oldest supported kerenl is 4.4, being the newest offered by Synology.  Prior to that version up to 3.10 was supported.  Therefore, depending of the actual kernel version the package will be built either on the latest snapshot (>=4.4) or using latest compatible version as of 2021-01-13 (=3.10)
+3. Downloads latest DVB firmware snapshot (https://www.linuxtv.org/downloads/firmware/)
+4. Downloads latest backport patches to be applied over the media-tree for kernel compatibility (...)
+5. Applies various patches over the resulting media-tree snapshot so it is compatible with Synology's modified kernel version
+6. Use a BLACKLIST to not build any PCI devices or drivers that result in build failures
+7. Use a WHITELIST to add additional USB DVB modules otherwise left aside
+8. Build all the necessary modules
+9. Install the modules and generate a dynamic PLIST to match resulting modules
+10. Create packages
