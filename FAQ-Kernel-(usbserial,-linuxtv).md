@@ -182,7 +182,7 @@ This package is rather complex as it:
 1. Invoke `REQUIRE_KERNEL=1` to prepare the kernel for module building
 2. Refers to `DEPENDS=cross/linuxtv` from where it download the media-tree based on the kernel version (TC_KERNEL).  As of January 2021 the oldest supported kerenl is 4.4, being the newest offered by Synology.  Prior to that version up to 3.10 was supported.  Therefore, depending of the actual kernel version the package will be built either on the latest snapshot (>=4.4) or using latest compatible version as of 2021-01-13 (=3.10)
 3. Downloads latest DVB firmware snapshot (https://www.linuxtv.org/downloads/firmware/)
-4. Downloads latest backport patches to be applied over the media-tree for kernel compatibility (...)
+4. Downloads latest backport patches to be applied over the media-tree for kernel compatibility (https://linuxtv.org/downloads/drivers/)
 5. Applies various patches over the resulting media-tree snapshot so it is compatible with Synology's modified kernel version
 6. Use a BLACKLIST to not build any PCI devices or drivers that result in build failures
 7. Use a WHITELIST to add additional USB DVB modules otherwise left aside
