@@ -43,9 +43,11 @@ modules
 In order at installation time to select the modules needing to be loaded, an installation/upgrade helper is being demonstrated within the `synokernel-usbserial` package.  It consists of two main configuration files:
 1. `src/synokernel-usbserial.cfg` : Consists of all the modules including their directory tree starting under `kernel/drivers/` path.
 2. `src/synokernel-usbserial.ini` : Consists of all modules required status, enabled or not (i.e. `true` or `false`).  This file is being generated automatically from the GUI selection through the `service-setup.sh` scripts as called by `SERVICE_SETUP = src/service-setup.sh` variable.
+
 There are two DSM dialog configuration files:
 3. `src/wizard/install_uifile` : Contains each checkbox configuration so the DSM shows the dialog window.
 4. `src/wizard/upgrade_uifile.sh` : Almost identical to `install_uifile` but in a for of a script where `"defaultValue": $<variable>` are being set to their previous values.
+
 And one service script:
 5. `src/service-setup.sh` : Script being called at installation time (pre/post install/upgrade).  This script will gather the DSM GUI selector variable values and write them to `synokernel-usbserial.ini` configuration file.
 
