@@ -24,7 +24,7 @@ Each configuration option is a result of 3x sub-variables:
 2. Kernel directory tree where this module is located
 3. Actual module name (ending `.ko` omited)
 
-When `REQUIRE_KERNEL_MODULE` is not empty, kernel modules ends-up being compiled & installed by `spksrc.kernel.mk` spksrc framework makefile helper.  The installation located reflects the default installation path normally used under `install/var/packages/synokernel-usbserial/target/lib/` under a sub-directory modules with corresponding kernel version (i.e. equivalent to `uname -r` on NAS) such as : 
+When `REQUIRE_KERNEL_MODULE` is not empty, kernel modules ends-up being compiled & installed by `spksrc.kernel.mk` spksrc framework makefile helper.  The installation location reflects a default kernel installation path (normally under `/lib/modules`) being package under `install/var/packages/synokernel-usbserial/target/lib/modules` under a sub-directory corresponding to the kernel version (i.e. equivalent to `uname -r` on NAS) such as : 
 ```
 modules
 └── 4.4.59+
