@@ -19,7 +19,7 @@ REQUIRE_KERNEL_MODULE  = CONFIG_USB_SERIAL_OPTION:drivers/usb/serial:usbserial
 REQUIRE_KERNEL_MODULE += CONFIG_USB_SERIAL_CH341:drivers/usb/serial:ch341
 ...
 ```
-Each configuration option formed of 3x sub-variables:
+Each configuration option is a result of 3x sub-variables:
 1. Kernel configuration option
 2. Kernel directory tree where this module is located
 3. Actual module name (ending `.ko` omited)
