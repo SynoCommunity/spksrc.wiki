@@ -132,9 +132,15 @@ write_config() {
 ```
 
 ### Helper Scripts
-The script works as follow:
-1. `SSS_SCRIPT = src/dsm-control.sh` variable with end-up translating the script into `/var/packages/synokernel-<package>/scripts/start-stop-status`.  This script is generic and will look for each variable being set to `true` in the `.ini` file and load $KO variable of all corresponding kernel objects found in the `.cfg` file, always starting with `default`.  This script then calls `/usr/local/bin/synocli-kernelmodule` with all the necessary arguments.
-2. The package `synocli-kernel` provides the generic `/usr/local/bin/synocli-kernelmodule` scripts to help at loading/unloading/status of each modules.  This script expects all modules to be provided as argument in the appropriate order and ensures to keep that order for loading and reverse for unloading of modules.  Help output:
+#### `start-stop-status`
+The default service helper script is assigned through the variable `SSS_SCRIPT = src/dsm-control.sh` in the spk Makefile.  The script at packaging time is being renamed to `/var/packages/synokernel-<package>/scripts/start-stop-status`.
+
+It will look for each variable being set to `true` in the `.ini` file and load a `$KO` variable with all corresponding kernel objects found in the `.cfg` file, always starting with `default` in terms of ordering.  This script then calls `/usr/local/bin/synocli-kernelmodule` with all the necessary arguments (part of `synocli-kernel` package).
+
+This script is intended to be as generic as possible so it works as-is for other kernel packages uses cases (currently being used for both `synokernel-usbserial` and `synokernel-linuxtv`).
+
+#### `synocli-kernelmodule`
+The `synocli-kernel` package provides the generic `/usr/local/bin/synocli-kernelmodule` script to help at loading/unloading/status of each modules.  This script expects all modules to be provided as argument in the appropriate order and ensures to keep that order for loading and reverse it for unloading of modules.  Help output:
 ```
 Usage : /usr/local/bin/synocli-kernelmodule [-m <path> ] [-a <load|unload|status>] module1.ko module2.ko ...
 Optional : [-f <path>] [-k <version> ] [-n <name>]
@@ -160,7 +166,7 @@ The output is always being redirected for DEBUG purpose into `/tmp/synocli-kerne
                     usb/serial/ti_usb_3410_5052.ko [ti_usb_3410_5052]       OK
 synokernel-usbserial is running
 ```
-It can manage the adding firmware loading path such as for `synokernel-linuxtv`:
+It can manage the addition of alternate firmware loading path such as for `synokernel-linuxtv`:
 ```
 synokernel-linuxtv is running
 	Status of kernel modules...
