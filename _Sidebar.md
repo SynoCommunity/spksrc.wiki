@@ -14,7 +14,7 @@
   - [SickBeard Custom](FAQ-SickBeard-custom)
   - [SynoCLI-Disk](FAQ-SynoCliDisk)
   - [SynoCLI-File](FAQ-SynoCliFile)
-  - [SynoCLI-Kernel](FAQ-SynocliKernel-(usbserial,-linuxtv))
+  - [SynoCLI-Kernel](FAQ-SynocliKernel-\(usbserial,-linuxtv\))
   - [SynoCLI-Monitor](FAQ-SynoCliMonitor)
   - [SynoCLI-NET](FAQ-SynoCliNet)
 - Concepts
