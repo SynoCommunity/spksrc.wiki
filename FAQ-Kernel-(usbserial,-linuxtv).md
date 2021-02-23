@@ -191,7 +191,7 @@ synokernel-linuxtv is running
 ## `synokernel-linuxtv`
 This package is rather complex as it:
 1. Invoke `REQUIRE_KERNEL=1` to prepare the kernel for module building
-2. Refers to `DEPENDS=cross/linuxtv` from where it download the media-tree based on the kernel version (TC_KERNEL).  As of January 2021 the oldest supported kerenl is 4.4, being the newest offered by Synology.  Prior to that version up to 3.10 was supported.  Therefore, depending of the actual kernel version the package will be built either on the latest snapshot (>=4.4) or using latest compatible version as of 2021-01-13 (=3.10)
+2. Refers to `DEPENDS=cross/linuxtv` from where it download the media-tree based on the kernel version (`TC_KERNEL`).  As of January 2021 the oldest supported kernel is version 4.4 (e.g. newest offered by Synology as of DSM-6.2.3 and DSM-7.0).  Older kernel support up to version 3.10 was removed in Jan2021.  Therefore, depending of the kernel version the package will be built either using the latest snapshot (>=4.4) or using latest compatible version as of 2021-01-13 (=3.10)
 3. Downloads latest DVB firmware snapshot (https://www.linuxtv.org/downloads/firmware/)
 4. Downloads latest backport patches to be applied over the media-tree for kernel compatibility (https://linuxtv.org/downloads/drivers/)
 5. Applies various patches over the resulting media-tree snapshot so it is compatible with Synology's modified kernel version
