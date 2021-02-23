@@ -45,13 +45,16 @@ In order at installation time to select the modules needing to be loaded, an ins
 2. `src/synokernel-usbserial.ini` : Consists of all modules required status, enabled or not (i.e. `true` or `false`).  This file is being generated automatically from the GUI selection through the `service-setup.sh` scripts as called by `SERVICE_SETUP = src/service-setup.sh` variable.
 
 There are two DSM dialog configuration files:
+
 3. `src/wizard/install_uifile` : Contains each checkbox configuration so the DSM shows the dialog window.
+
 4. `src/wizard/upgrade_uifile.sh` : Almost identical to `install_uifile` but in a for of a script where `"defaultValue": $<variable>` are being set to their previous values.
 
 And one service script:
+
 5. `src/service-setup.sh` : Script being called at installation time (pre/post install/upgrade).  This script will gather the DSM GUI selector variable values and write them to `synokernel-usbserial.ini` configuration file.
 
-For it to work properly, all files (`.cfg` and `.ini`) must use the exact same variable naming.
+Variable names must match in all resulting files (`.cfg`, `.ini` and `*uifile*`) for it to work properly.
 
 ### DSM Installation/Upgrade GUI selector
 At installation/upgrade time, DSM will output a module selection window allowing to check each modules to be loaded.  This GUI is configured through the `spk/<package>/src/wizard` directory through the `install_uifile` file such as:
