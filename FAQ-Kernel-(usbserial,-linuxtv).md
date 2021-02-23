@@ -195,8 +195,8 @@ This package is rather complex as it:
 3. Downloads latest DVB firmware snapshot (https://www.linuxtv.org/downloads/firmware/)
 4. Downloads latest backport patches to be applied over the media-tree for kernel compatibility (https://linuxtv.org/downloads/drivers/)
 5. Applies various patches over the resulting media-tree snapshot so it is compatible with Synology's modified kernel version
-6. Use a BLACKLIST to not build any PCI devices or drivers that result in build failures
-7. Use a WHITELIST to add additional USB DVB modules otherwise left aside
+6. Use a `BLACKLIST` to not build any PCI devices or drivers that result in build failures
+7. Use a `WHITELIST` to add additional USB DVB modules otherwise left aside
 8. Build all the necessary modules
-9. Install the modules and generate a dynamic PLIST to match resulting modules
+9. Install the modules and generate a dynamic `PLIST` to match resulting modules
 10. Create packages
