@@ -57,7 +57,7 @@ And one service script:
 Variable names must match in all resulting files (`.cfg`, `.ini` and `*uifile*`) for it to work properly.
 
 ### DSM Installation/Upgrade GUI selector
-At installation/upgrade time, DSM will output a module selection window allowing to check each modules to be loaded.  This GUI is configured through the `spk/<package>/src/wizard` directory through the `install_uifile` file such as:
+At installation time, DSM will output a module selection window allowing to check each modules to be loaded.  This GUI is configured through the `spk/<package>/src/wizard` directory through the `install_uifile` file such as:
 ```
 [{
     "step_title": "SynoKernel USB Serial kernel module configuration",
@@ -82,7 +82,7 @@ At installation/upgrade time, DSM will output a module selection window allowing
     }]
 }]
 ```
-At upgrade time the file is slightly different as ran as a script in order to adjust all the `defaultValue` to its corresponding real value from the previous installation.  The script is now called `upgrade_uifile.sh` such as:
+At upgrade time the file is slightly different as ran as a script `upgrade_uifile.sh` in order to adjust all the `defaultValue` to its corresponding real value from the previous installation:
 ```
 #!/bin/sh
 set +x
