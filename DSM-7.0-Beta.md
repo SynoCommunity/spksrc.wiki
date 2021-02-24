@@ -91,10 +91,11 @@ make && make TCVERSION=7.0
 
 ### Package migration
 
-* Shared folder permissions: see [Transmission package](https://github.com/SynoCommunity/spksrc/tree/dsm7/spk/transmission) for an example
+* Shared folder permissions: see [Transmission package](https://github.com/SynoCommunity/spksrc/tree/dsm7-packages/spk/transmission) for an example
    * set `SERVICE_WIZARD_SHARE = wizard_download_dir` in makefile
    * update install wizard
-* WebServer with php: see [Adminer package](https://github.com/SynoCommunity/spksrc/blob/dsm7/spk/adminer/src/conf/resource) for an example
+* WebServer with php: see [Adminer package](https://github.com/SynoCommunity/spksrc/blob/dsm7-packages/spk/adminer/src/conf/resource) for an example
+* Create a Database with MariaDB: see [Wallabag package](https://github.com/SynoCommunity/spksrc/tree/dsm7-packages/spk/wallabag/src/conf/resource) 
 * packages with `SPK_COMMANDS` will function with no major changes
     *  All specified files will auto link to `/usr/local/bin/`
 * `SERVICE_EXE` / (start-stop-daemon) with busybox
