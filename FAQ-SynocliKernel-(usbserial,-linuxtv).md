@@ -12,6 +12,30 @@ This package applies https://linuxtv.org/ media-tree backport code over Synology
 
 **IMPORTANT:** `synokernel-linuxtv` package **is not compatible** with VideoStation DTV advanced function.
 
+You must disable the option in VideoStation under `Settings` (tab) -> `DTV`  -> `Advanced` -> `Disable the DTV function`.  Otherwise this will change the value of `/lib/udev/script/DTV_enabled` to `yes` and trigger `/lib/udev/script/usb-dvb-util.sh` to load all Synology default DVB modules.  Theses modules will conflict with `synokernel-linuxtv` and may result in kernel crash.
+
+If this option is already set:
+1. activate the checkbox in order to disable the option (yes, you enable disabling of...)
+2. reboot your system to flush out any default Synology DVB loaded modules from memory
+3. install or activate `synokernel-linuxtv`
+4. check out the logs under `/tmp/synocli-kernelmodule-synokernel-linuxtv.log`
+5. if you require assistance provide output from script `/var/packages/synocli-kernel/target/bin/synocli-kernelmodule-dbg.sh` that will result in a log file under the `/tmp` directory such as `synocli-kernelmodule-dbg.20210224-0118.log`
+
+#### Building
+Synology provides source code for the running kernel only after the release of the subsequent DSM version.  Therefore in order to build kernel driver modules matching running kernel you must be running an older version of DSM (for instance continue using 6.2.3 while 6.2.4/7.0 are out).
+
+While building is automated under the hood the package creation process is rather complex as it:
+1. Invoke `REQUIRE_KERNEL=1` to prepare the kernel for module building
+2. Refers to `DEPENDS=cross/linuxtv` from where it download the media-tree based on the kernel version (`TC_KERNEL`).  As of January 2021 the oldest supported kernel is version 4.4 (e.g. newest offered by Synology as of DSM-6.2.3 and DSM-7.0).  Older kernel support up to version 3.10 was removed in Jan2021.  Therefore, depending of the kernel version the package will be built either using the latest snapshot (>=4.4) or using latest compatible version as of 2021-01-13 (=3.10)
+3. Downloads latest DVB firmware snapshot (https://www.linuxtv.org/downloads/firmware/)
+4. Downloads latest backport patches to be applied over the media-tree for kernel compatibility (https://linuxtv.org/downloads/drivers/)
+5. Applies various patches over the resulting media-tree snapshot so it is compatible with Synology's modified kernel version
+6. Use a `BLACKLIST` to avoid building any PCI devices or drivers that result in build failures
+7. Use a `WHITELIST` to add additional USB DVB modules otherwise left aside
+8. Build all the configured modules (as per `v4l2/.config`)
+9. Install the modules and generate a dynamic `PLIST` to match resulting modules
+10. Create packages
+
 ## Configuration
 
 Kernel dependency usage is called using `REQUIRE_KERNEL = 1`.
@@ -189,21 +213,3 @@ synokernel-linuxtv is running
                     [/var/packages/synokernel-linuxtv/target/lib/firmware/] OK
 synokernel-linuxtv is running
 ```
-
-## `synokernel-linuxtv`
-**IMPORTANT:** `synokernel-linuxtv` package **is not compatible** with VideoStation DTV advanced function.
-
-You must disable the option in VideoStation under `Settings` (tab) -> `DTV`  -> `Advanced` -> `Disable the DTV function`.  Otherwise this will change the value of `/lib/udev/script/DTV_enabled` to `yes` and trigger `/lib/udev/script/usb-dvb-util.sh` to load all Synology default DVB modules.  Theses modules will conflict with `synokernel-linuxtv` and may result in kernel crash.
-
-### Building
-This package is rather complex as it:
-1. Invoke `REQUIRE_KERNEL=1` to prepare the kernel for module building
-2. Refers to `DEPENDS=cross/linuxtv` from where it download the media-tree based on the kernel version (`TC_KERNEL`).  As of January 2021 the oldest supported kernel is version 4.4 (e.g. newest offered by Synology as of DSM-6.2.3 and DSM-7.0).  Older kernel support up to version 3.10 was removed in Jan2021.  Therefore, depending of the kernel version the package will be built either using the latest snapshot (>=4.4) or using latest compatible version as of 2021-01-13 (=3.10)
-3. Downloads latest DVB firmware snapshot (https://www.linuxtv.org/downloads/firmware/)
-4. Downloads latest backport patches to be applied over the media-tree for kernel compatibility (https://linuxtv.org/downloads/drivers/)
-5. Applies various patches over the resulting media-tree snapshot so it is compatible with Synology's modified kernel version
-6. Use a `BLACKLIST` to avoid building any PCI devices or drivers that result in build failures
-7. Use a `WHITELIST` to add additional USB DVB modules otherwise left aside
-8. Build all the configured modules (as per `v4l2/.config`)
-9. Install the modules and generate a dynamic `PLIST` to match resulting modules
-10. Create packages
