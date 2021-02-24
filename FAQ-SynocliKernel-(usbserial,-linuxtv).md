@@ -36,6 +36,20 @@ While building is automated under the hood the package creation process is rathe
 9. Install the modules and generate a dynamic `PLIST` to match resulting modules
 10. Create packages
 
+#### Adding devices
+The process of adding your devices the list of supported USB DVB devices shouldn't be to much of an issue for Linux enthusiast.  Basically all it requires is to:
+1. Install `synocli-kernel` and `synokernel-linuxtv` packages
+2. using `insmod` and `rmmod` to load the various modules (located under `/var/packages/synokernel-linuxtv/target/lib/modules/`) needed to make your device to be detected.  List of devices available here:
+* https://linuxtv.org/wiki/index.php/DVB-C_USB_Devices
+* https://linuxtv.org/wiki/index.php/ATSC_USB_devices
+3. once the proper set of modules and right order is found, it can be applied to the configuration files.  First you need to STOP `SynoKernel LinuxTV media drivers` package from the Package Center
+4. adjust the configuration file for necessary modules to be loaded in:
+`/var/packages/synokernel-linuxtv/target/etc/synokernel-linuxtv.cfg`
+5. set an equivalent variable name to "`true`" under:
+`/var/packages/synokernel-linuxtv/target/etc/synokernel-linuxtv.ini`
+6. test the START|STOP of the package from the Package Center
+7. follow the log output under `/tmp/synocli-kernelmodule-synokernel-linuxtv.log`
+
 ## Configuration
 
 Kernel dependency usage is called using `REQUIRE_KERNEL = 1`.
