@@ -10,6 +10,8 @@ This is a basic simple kernel module package that can used as example.  As all i
 ### `synokernel-linuxtv`
 This package applies https://linuxtv.org/ media-tree backport code over Synology's kernel source code in order to produce updated USB DVB driver modules.  This allows compatibility with newer USB DVB devices with recent Synology NAS (more information below).
 
+**IMPORTANT:** `synokernel-linuxtv` package **is not compatible** with VideoStation DTV advanced function.
+
 ## Configuration
 
 Kernel dependency usage is called using `REQUIRE_KERNEL = 1`.
@@ -189,6 +191,11 @@ synokernel-linuxtv is running
 ```
 
 ## `synokernel-linuxtv`
+**IMPORTANT:** `synokernel-linuxtv` package **is not compatible** with VideoStation DTV advanced function.
+
+You must disable the option in VideoStation under `Settings` (tab) -> `DTV`  -> `Advanced` -> `Disable the DTV function`.  Otherwise this will change the value of `/lib/udev/script/DTV_enabled` to `yes` and trigger `/lib/udev/script/usb-dvb-util.sh` to load all Synology default DVB modules.  Theses modules will conflict with `synokernel-linuxtv` and may result in kernel crash.
+
+### Building
 This package is rather complex as it:
 1. Invoke `REQUIRE_KERNEL=1` to prepare the kernel for module building
 2. Refers to `DEPENDS=cross/linuxtv` from where it download the media-tree based on the kernel version (`TC_KERNEL`).  As of January 2021 the oldest supported kernel is version 4.4 (e.g. newest offered by Synology as of DSM-6.2.3 and DSM-7.0).  Older kernel support up to version 3.10 was removed in Jan2021.  Therefore, depending of the kernel version the package will be built either using the latest snapshot (>=4.4) or using latest compatible version as of 2021-01-13 (=3.10)
