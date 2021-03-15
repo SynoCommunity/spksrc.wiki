@@ -310,6 +310,10 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * RS409(RP)+
     * DS509+
 
+### v1000
+* **x21 Series**
+    * RS1221+
+
 
 # Models no longer receiving packages updates
 
