@@ -42,7 +42,7 @@ Variable name|Explanation|Example
 `BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.|`BUILD_DEPENDS = cross/python3`
 `DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
 `WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-packages)|`WHEELS = src/requirements.txt`
-`SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python>=2.7.6-8"`
+`SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python3>=3.7.7-15:gnupg>=2.1.6"`
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.0`
 `REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
 `FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
