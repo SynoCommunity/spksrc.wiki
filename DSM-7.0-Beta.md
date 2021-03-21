@@ -61,6 +61,7 @@ make && make TCVERSION=7.0
     * start-stop-daemon / SERVICE_EXE
     * [group migrations from DSM 5](https://github.com/SynoCommunity/spksrc/wiki/Package-Migration#service-user-transition)
 * `SPK_LINKS` please use `SPK_USR_LOCAL_LINKS` instead
+* the former installer created link `/usr/local/{package-name} -> /var/packages/{package-name}/target` is not supported anymore due to restricted permissions. Any package specific installation or configuration must be updated to use `/var/packages/{package-name}/target` instead of `/usr/local/{package-name}`. This does not need DSM7 specific installer code as it is backwards compatible.
 
 ### Learnings
 
