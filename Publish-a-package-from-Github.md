@@ -7,7 +7,7 @@ Add the following changes to your branch or wait until they are merged: [#4491](
     3. In the left sidebar, click "Secrets".
     4. On the right bar, click on "New repository secret"
     5. Type a name for your secret `PUBLISH_API_KEY` in the "Name" input box.
-    6. Copy your API KEY as the value for your secret.
+    6. Paste your API KEY as the value for your secret.
     7. Click Add secret.
     ![GitHub Secrets](https://user-images.githubusercontent.com/5497998/111942047-6d7f0580-8aca-11eb-8c3b-ce178cd4765e.png)
 3. **Make sure you test your package toughly before proceeding.**
