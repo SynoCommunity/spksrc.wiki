@@ -34,7 +34,7 @@
     - [PLIST](PLIST-files)
     - [UI wizard](UI-Develop)
   - [Documentation](Create-documentation)
-  - [Publish-a-package-from-Github](Publish-a-package-from-Github)
+  - [Publish a package from Github](Publish-a-package-from-Github)
 - Resources
   - [Package Archs](Synology-and-SynoCommunity-Package-Architectures)
   - [CPU Models](Architecture-per-Synology-model)
