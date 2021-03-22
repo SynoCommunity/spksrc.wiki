@@ -1,3 +1,5 @@
+Add the following changes to your branch or wait until they are merged: [#4491](https://github.com/SynoCommunity/spksrc/pull/4491)
+
 1. Get your API KEY
 2. Set up [GitHub Secrets](https://docs.github.com/en/actions/reference/encrypted-secrets) in GitHub Action workflow
     1. On GitHub, navigate to the main page of your fork of this repository.
