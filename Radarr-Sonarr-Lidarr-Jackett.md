@@ -11,6 +11,6 @@ Your NAS won't support the latest Mono version. Please install mono version 5.8.
 
 ## Docker alternative
 
-Note: If you don't know what you are doing this may course data loss or damage your device:
+Warning - Experimental: If you don't know what you are doing this may cause data loss or damage your device:
 
 https://wiki.servarr.com/Docker_ARM_Synology
