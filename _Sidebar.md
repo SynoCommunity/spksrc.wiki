@@ -11,6 +11,7 @@
   - [FFsync](Firefox-Sync-Server-1.5)
   - [Home Assistant Core](FAQ-HomeAssistant)
   - [Mosquitto](FAQ-Mosquitto)
+  - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
   - [SickBeard Custom](FAQ-SickBeard-custom)
   - [SynoCLI-Disk](FAQ-SynoCliDisk)
   - [SynoCLI-File](FAQ-SynoCliFile)
