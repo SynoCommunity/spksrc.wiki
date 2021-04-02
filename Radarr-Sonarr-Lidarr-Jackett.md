@@ -9,7 +9,7 @@ If you are unsure what architecture your NAS is running you can look it up here:
 Your NAS won't support the latest Mono version. Please install mono version 5.8.0.108-11 from https://synocommunity.com/package/mono
 
 
-## Docker alternative
+## aarch64 Docker alternative
 
 Warning - Experimental: If you don't know what you are doing this may cause data loss or damage your device:
 
