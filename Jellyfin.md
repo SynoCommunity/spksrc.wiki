@@ -1,5 +1,9 @@
 # Jellyfin
 
+## Codec support
+
+https://jellyfin.org/docs/general/clients/codec-support.html
+
 ## Hardware acceleration support
 
 [NAS Compatibility sheet from Plex](https://docs.google.com/spreadsheets/d/1MfYoJkiwSqCXg8cm5-Ac4oOLPRtCkgUxU0jdj3tmMPc/edit)
