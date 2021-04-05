@@ -1,5 +1,6 @@
 # Jellyfin
 
+![jellyfin-bigbuckbunny](https://user-images.githubusercontent.com/5497998/113528291-af6e7800-95af-11eb-969b-938b3c910f7c.jpg)
 ## Codec support
 
 https://jellyfin.org/docs/general/clients/codec-support.html
@@ -13,3 +14,4 @@ https://jellyfin.org/docs/general/clients/codec-support.html
 ### Verify
 
 https://jellyfin.org/docs/general/administration/hardware-acceleration.html#verifying-transcodes
+
