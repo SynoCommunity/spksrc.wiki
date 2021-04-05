@@ -110,7 +110,16 @@ make && make TCVERSION=7.0
 
 ### Permission migration
 
+#### Option 1 - Full Shared Folder access
+
 * `Control Panel > Shared Folder > Edit > Permissions > System internal user`
 
 ![edit-permissions](https://user-images.githubusercontent.com/5497998/113526283-0a50a100-95a9-11eb-8605-35a5f4286894.png)
+![shared-folder-permissions](https://user-images.githubusercontent.com/5497998/113527738-fbb8b880-95ad-11eb-86e1-a21441b88ac3.png)
+
+#### Option 2 - Per folder access
+
+![parent-folder-permissions](https://user-images.githubusercontent.com/5497998/113527739-fce9e580-95ad-11eb-8414-74f5ee672c4d.png)
+![per-folder-permissions](https://user-images.githubusercontent.com/5497998/113527735-f9565e80-95ad-11eb-8bda-864be22ec7b4.png)
+![apply-to-sub-permissions](https://user-images.githubusercontent.com/5497998/113527741-fe1b1280-95ad-11eb-9bb8-0c0417e5f834.png)
 
