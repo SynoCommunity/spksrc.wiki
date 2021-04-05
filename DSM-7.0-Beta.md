@@ -110,7 +110,7 @@ make && make TCVERSION=7.0
 
 ### Permission migration
 
-* `Control Panel > Shared Folder > Edit > Permission > System internal user`
+* `Control Panel > Shared Folder > Edit > Permissions > System internal user`
 
 ![edit-permissions](https://user-images.githubusercontent.com/5497998/113526283-0a50a100-95a9-11eb-8605-35a5f4286894.png)
 
