@@ -44,8 +44,8 @@ On routers you need to download the spk file for the correct [architecture](http
   2. Select a network interface (e.g. LAN 1) to assign IP addresses to, and click `Edit`
   3. On the pop-up window, click DHCP Server tab and change the Primary DNS to the NASs IP
 
-[1]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/internet_connection#t1c
-[2]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/RouterApp/localnetwork#t1a
+[1]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/NetworkCenter/internet_connection#t1c
+[2]: https://www.synology.com/en-global/knowledgebase/SRM/help/SRM/NetworkCenter/localnetwork#t1a
 [3]: https://www.synology.com/en-global/knowledgebase/DSM/help/DSM/AdminCenter/connection_network_dhcp_server
 [4]: https://community.synology.com/forum/2/post/120551
 
