@@ -25,6 +25,24 @@ get your specific answer.
 
 ## How to use SynoCommunity FFmpeg in Video Station
 
+Warning: untested and can course damage if you don't know what these commands do.
+
+```sh
+sudo mv /var/packages/VideoStation/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg.old
+sudo ln -sf /var/packages/ffmpeg/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg
+sudo cp -p /var/packages/VideoStation/target/lib/libsynovte.so /var/packages/VideoStation/target/lib/libsynovte.so.old
+sudo sed -i 's/eac3/ZXXZ/' /var/packages/VideoStation/target/lib/libsynovte.so
+sudo sed -i 's/dts/ZXZ/' /var/packages/VideoStation/target/lib/libsynovte.so
+sudo sed -i 's/truehd/ZXZZXZ/' /var/packages/VideoStation/target/lib/libsynovte.so
+```
+
+Reverse the above changes:
+```sh
+sudo mv -f /var/packages/VideoStation/target/bin/ffmpeg.old /var/packages/VideoStation/target/bin/ffmpeg
+sudo mv -f /var/packages/VideoStation/target/lib/libsynovte.so.old /var/packages/VideoStation/target/lib/libsynovte.so
+```
+
 Recent VideoStation version no longer loads SynoCommunity ffmpeg libraries. I
 should not recommend that but there is a process to downgrade it:
 https://github.com/SynoCommunity/spksrc/issues/2952#issuecomment-337214013
+
