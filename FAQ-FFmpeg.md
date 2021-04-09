@@ -25,7 +25,7 @@ get your specific answer.
 
 ## How to use SynoCommunity FFmpeg in Video Station
 
-Warning: untested and can course damage if you don't know what these commands do. (Thanks [@GermanChap](https://github.com/GermanChap))
+Warning: untested and can course damage if you don't know what these commands do.
 
 ```sh
 sudo mv /var/packages/VideoStation/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg.old
@@ -41,6 +41,7 @@ Reverse the above changes:
 sudo mv -f /var/packages/VideoStation/target/bin/ffmpeg.old /var/packages/VideoStation/target/bin/ffmpeg
 sudo mv -f /var/packages/VideoStation/target/lib/libsynovte.so.old /var/packages/VideoStation/target/lib/libsynovte.so
 ```
+(Thanks [@GermanChap](https://github.com/GermanChap))
 
 Recent VideoStation version no longer loads SynoCommunity ffmpeg libraries. I
 should not recommend that but there is a process to downgrade it:
