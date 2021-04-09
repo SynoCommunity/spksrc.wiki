@@ -25,7 +25,7 @@ get your specific answer.
 
 ## How to use SynoCommunity FFmpeg in Video Station
 
-Warning: untested and can course damage if you don't know what these commands do.
+Warning: untested and can course damage if you don't know what these commands do. (Thanks @GermanChap)
 
 ```sh
 sudo mv /var/packages/VideoStation/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg.old
