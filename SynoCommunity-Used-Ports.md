@@ -88,7 +88,6 @@ Sonarr (Nzbdrone) | 8989
 Minio | tcp/9000 (http)
 Transmission | tcp/9091, udp/9091 (bittorrent)
 Jackett | 9117
-Nzbget-testing | 9876
 Tvheadend | 9981 (http), 9982 (https)
 RabbitMQ | 15672 (http webgui)
 Ps3netsrv | 38008
