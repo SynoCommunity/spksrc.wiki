@@ -151,10 +151,10 @@ interested in.
 
 For DSM 5 compatibility, scripts have to be designed to run with `busybox`.
 
-`installer` script logs to `/tmp/${SPK_NAME}_install.log` and if successfully
-installed file is copied as
-`/var/packages/${SPK_NAME}/target/var/${SPK_NAME}_install.log`
-and also available at `/usr/local/${SPK_NAME}/var/${SPK_NAME}_install.log`
+The `installer` script and DSM package installer logs to `/var/log/packages/${SPK_NAME}.log`.
+Only for DSM<=5 the `installer` script logs to `/tmp/${SPK_NAME}_install.log` and if successfully
+installed file is copied as `/var/packages/${SPK_NAME}/target/var/${SPK_NAME}_install.log`
+and also available at `/usr/local/${SPK_NAME}/var/${SPK_NAME}_install.log`.
 
 By defaults on DSM 5, only `var` folder is writable by service account. If
 required, add required commands in `service_postinst` shell function in package
