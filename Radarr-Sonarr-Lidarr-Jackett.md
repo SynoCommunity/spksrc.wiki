@@ -1,7 +1,7 @@
 ## Introduction for Radarr/Sonarr/Lidarr/Jackett
 
 The newer .NET packages provide many benefits but unfortunately not all architectures are supported.
-Please follow the following instructions to find the latest working version for your package/NAS combination
+Please follow the following instructions to find the latest working version for your package/NAS combination.
 If you are unsure what architecture your NAS is running you can look it up here: https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model
 
 ## rtd1296 (armv8)
