@@ -64,6 +64,9 @@ make && make TCVERSION=7.0
 * `SPK_LINKS` please use `SPK_USR_LOCAL_LINKS` instead
 * the former installer created link `/usr/local/{package-name} -> /var/packages/{package-name}/target` is not supported anymore due to restricted permissions. Any package specific installation or configuration must be updated to use `/var/packages/{package-name}/target` instead of `/usr/local/{package-name}`. This does not need DSM7 specific installer code as it is backwards compatible.
 
+### Known Issue
+On `armv7` and `aarch64` the gold linker in the toolchain is broken. See [#4494](https://github.com/SynoCommunity/spksrc/pull/4494#issuecomment-817243147)
+
 ### Learnings
 
 * package users (`sc-{packagename}`) show up as "System Internal User" for shared folder permissions
