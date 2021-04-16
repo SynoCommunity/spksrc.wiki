@@ -27,6 +27,8 @@ get your specific answer.
 
 Warning: untested and can course damage if you don't know what these commands do.
 
+https://gist.github.com/BenjaminPoncet/bbef9edc1d0800528813e75c1669e57e
+
 ```sh
 sudo mv /var/packages/VideoStation/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg.old
 sudo ln -sf /var/packages/ffmpeg/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg
