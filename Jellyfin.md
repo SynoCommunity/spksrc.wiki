@@ -15,3 +15,6 @@ https://jellyfin.org/docs/general/clients/codec-support.html
 
 https://jellyfin.org/docs/general/administration/hardware-acceleration.html#verifying-transcodes
 
+## Troubleshooting
+
+If you migrated from docker, or you receive an endless spinning login screen you should clear your cookies and browser cache.
