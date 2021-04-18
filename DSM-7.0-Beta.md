@@ -122,6 +122,8 @@ On `armv7` and `aarch64` the gold linker in the toolchain is broken. See [#4494]
 
 #### Option 2 - Per folder access
 
+In DSM **File Station**, select target folder, open "Properties" with right click and open the "Permissions" tab.
+
 ![parent-folder-permissions](https://user-images.githubusercontent.com/5497998/113527739-fce9e580-95ad-11eb-8414-74f5ee672c4d.png)
 ![per-folder-permissions](https://user-images.githubusercontent.com/5497998/113527735-f9565e80-95ad-11eb-8bda-864be22ec7b4.png)
 ![apply-to-sub-permissions](https://user-images.githubusercontent.com/5497998/113527741-fe1b1280-95ad-11eb-9bb8-0c0417e5f834.png)
