@@ -1,9 +1,8 @@
-# Jellyfin
-
 ![jellyfin-bigbuckbunny](https://user-images.githubusercontent.com/5497998/113528291-af6e7800-95af-11eb-969b-938b3c910f7c.jpg)
-## Codec support
 
-https://jellyfin.org/docs/general/clients/codec-support.html
+# [Official Jellyfin documentation](https://jellyfin.org/docs/index.html)
+
+## [Codec support](https://jellyfin.org/docs/general/clients/codec-support.html)
 
 ## Hardware acceleration support
 
@@ -11,10 +10,32 @@ https://jellyfin.org/docs/general/clients/codec-support.html
 
 [Minimum CPU guideline per resolution](https://support.plex.tv/articles/201774043-what-kind-of-cpu-do-i-need-for-my-server/#toc-1)
 
-### Verify
+### [Verifying Transcodes](https://jellyfin.org/docs/general/administration/hardware-acceleration.html#verifying-transcodes)
 
-https://jellyfin.org/docs/general/administration/hardware-acceleration.html#verifying-transcodes
+To verify that you are using the proper libraries, run this command against your transcoding log. This can be found at Admin Dashboard > Logs, and by using SSH. For DSM 6 and below look in `/var/packages/jellyfin/target/var/log/` and for DSM 7 look in `/var/packages/jellyfin/var/log/`.
 
-## Troubleshooting
+```
+grep -A2 'Stream mapping:' /var/packages/jellyfin/var/log/ffmpeg-transcode-85a68972-7129-474c-9c5d-2d9949021b44.txt
+```
+
+This returned the following results.
+
+```
+Stream mapping:
+Stream #0:0 -> #0:0 (hevc (native) -> h264 (h264_omx))
+Stream #0:1 -> #0:1 (aac (native) -> mp3 (libmp3lame))
+```
+
+`Stream #0:0` used software (VAAPI Decode can also say native) to decode HEVC and used HWA to encode.
+
+```
+Stream mapping:
+Stream #0:0 -> #0:0 (h264 (h264_mmal) -> h264 (h264_omx))
+Stream #0:1 -> #0:1 (flac (native) -> mp3 (libmp3lame))
+```
+
+`Stream #0:0` used HWA for both. h264_mmal to decode and h264_omx to encode.
+
+# Troubleshooting
 
 If you migrated from docker, or you receive an endless spinning login screen you should clear your cookies and browser cache.
