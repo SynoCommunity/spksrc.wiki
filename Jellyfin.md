@@ -47,3 +47,7 @@ Please clear your cookies and browser cache. And try again.
 > This client isn't compatible with the media and the server isn't sending a compatible media format.
 
 Please check that you have given `sc-jellyfin` the correct permissions. If you are having this problem on DSM 7 check that `sc-ffmpeg` also has read permissions to the same folders as `sc-jellyfin`.
+
+### Large number of transcodes
+
+If you expect lots of transcodes I recommend moving the `transcode` directory to a shared folder, so the system partition is not filled. You can change the folder it in the general settings.
