@@ -39,3 +39,5 @@ Stream #0:1 -> #0:1 (flac (native) -> mp3 (libmp3lame))
 # Troubleshooting
 
 If you migrated from docker, or you receive an endless spinning login screen you should clear your cookies and browser cache.
+
+If your video is not transcoding please check that you have given `sc-jellyfin` the correct permissions. If you are having this problem on DSM 7 check that `sc-ffmpeg` also has read permissions to the same folders as `sc-jellyfin`.
