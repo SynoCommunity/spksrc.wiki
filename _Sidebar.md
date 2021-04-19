@@ -10,6 +10,7 @@
   - [FFmpeg](FAQ-FFmpeg)
   - [FFsync](Firefox-Sync-Server-1.5)
   - [Home Assistant Core](FAQ-HomeAssistant)
+  - [[Jellyfin]]
   - [Mosquitto](FAQ-Mosquitto)
   - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
   - [SickBeard Custom](FAQ-SickBeard-custom)
