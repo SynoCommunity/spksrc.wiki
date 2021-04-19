@@ -42,6 +42,8 @@ Stream #0:1 -> #0:1 (flac (native) -> mp3 (libmp3lame))
 
 Please clear your cookies and browser cache. And try again.
 
-### Not transcoding (Wrong media format) and log contains `permission denied`.
+### Not transcoding and log contains `permission denied`.
+
+> This client isn't compatible with the media and the server isn't sending a compatible media format.
 
 Please check that you have given `sc-jellyfin` the correct permissions. If you are having this problem on DSM 7 check that `sc-ffmpeg` also has read permissions to the same folders as `sc-jellyfin`.
