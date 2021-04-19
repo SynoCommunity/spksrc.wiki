@@ -15,7 +15,7 @@
 To verify that you are using the proper libraries, run this command against your transcoding log. This can be found at Admin Dashboard > Logs, and by using SSH. For DSM 6 and below look in `/var/packages/jellyfin/target/var/log/` and for DSM 7 look in `/var/packages/jellyfin/var/log/`.
 
 ```
-grep -A2 'Stream mapping:' /var/packages/jellyfin/var/log/ffmpeg-transcode-85a68972-7129-474c-9c5d-2d9949021b44.txt
+grep -A2 'Stream mapping:' /var/packages/jellyfin/target/var/log/ffmpeg-transcode-85a68972-7129-474c-9c5d-2d9949021b44.txt
 ```
 
 This returned the following results.
