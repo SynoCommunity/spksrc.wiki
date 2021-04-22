@@ -10,7 +10,7 @@
 
 [Minimum CPU guideline per resolution](https://support.plex.tv/articles/201774043-what-kind-of-cpu-do-i-need-for-my-server/#toc-1)
 
-TLDR: [Don’t bother transcoding 4k](https://trash-guides.info/Misc/x265-4k/#some-extra-info-about-4kx265). The vast majority of devices can't live transcode 2k either, and is transcoded to 1080p anyway. Always prefer to store your media in a compatible format for direct play.
+TLDR: [Don’t bother transcoding 4k](https://trash-guides.info/Misc/x265-4k/#some-extra-info-about-4kx265). The vast majority of devices can't live transcode 2k either. Always prefer to store your media in a compatible format for direct play.
 
 ### [Verifying Transcodes](https://jellyfin.org/docs/general/administration/hardware-acceleration.html#verifying-transcodes)
 
