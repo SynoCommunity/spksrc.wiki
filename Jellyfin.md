@@ -10,6 +10,8 @@
 
 [Minimum CPU guideline per resolution](https://support.plex.tv/articles/201774043-what-kind-of-cpu-do-i-need-for-my-server/#toc-1)
 
+TLDR: [Don’t bother transcoding 4k](https://forums.plex.tv/t/info-plex-4k-transcoding-and-you-aka-the-rules-of-4k/378203). The vast majority of devices can't live transcode 2k either. Always prefer to store your media in a compatible format for direct play.
+
 ### [Verifying Transcodes](https://jellyfin.org/docs/general/administration/hardware-acceleration.html#verifying-transcodes)
 
 To verify that you are using the proper libraries, run this command against your transcoding log. This can be found at Admin Dashboard > Logs, and by using SSH. For DSM 6 and below look in `/var/packages/jellyfin/target/var/log/` and for DSM 7 look in `/var/packages/jellyfin/var/log/`.
