@@ -15,7 +15,7 @@ Variable name|Explanation|Example
 `REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
 `PKG_DIST_NAME`|The name of the source file to download. When this name does not contain the package name add a definition for PKG_DIST_FILE | `PKG_DIST_NAME = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
 `PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_NAME = v$(PKG_VERS).$(PKG_EXT)` <br/> `PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
-`PKG_DIST_ARCH` `PKG_DIST_ARCH_LIST`| For packages that have arch specific source files. Use `PKG_DIST_ARCH` in the definition of `PKG_DIST_NAME` and define a list of all dist archs with `PKG_DIST_ARCH_LIST` | `PKG_DIST_NAME = $(PKG_NAME).master.$(PKG_VERS).linux-core-$(PKG_DIST_ARCH).$(PKG_EXT)` <br/> `PKG_DIST_ARCH_LIST = x64 arm arm64`
+`PKG_DIST_ARCH` `PKG_DIST_ARCH_LIST`| For packages that have arch specific source files. Use `PKG_DIST_ARCH` in the definition of `PKG_DIST_NAME` and define a list of all dist archs with `PKG_DIST_ARCH_LIST`. As example see cross/libstd++ | `PKG_DIST_NAME = $(PKG_NAME).master.$(PKG_VERS).linux-core-$(PKG_DIST_ARCH).$(PKG_EXT)` <br/> `PKG_DIST_ARCH_LIST = x64 arm arm64`
 
 ## Available Variables in native/ Makefiles
 Variable name|Explanation|Example
