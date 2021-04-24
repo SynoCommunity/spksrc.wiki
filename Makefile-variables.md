@@ -13,7 +13,8 @@ Variable name|Explanation|Example
 `REQUIRE_TOOLKIT`|The build process will download and extract the corresponding DSM development toolkit. |`REQUIRE_TOOLKIT = 1`
 `REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.2`
 `REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
-`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
+`PKG_DIST_NAME`|The name of the source file to download. When this name does not contain the package name add a definition for PKG_DIST_FILE | `PKG_DIST_NAME = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
+`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_NAME = v$(PKG_VERS).$(PKG_EXT)` <br/> `PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
 
 
 ## Available Variables in native/ Makefiles
@@ -24,7 +25,8 @@ Variable name|Explanation|Example
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
 `NATIVE_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`NATIVE_LD_FLAGS=-L/some/path`
 `DEPENDS`|package depends on those tools|`DEPENDS = native/go-1.4`
-`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
+`PKG_DIST_NAME`|The name of the source file to download. When this name does not contain the package name add a definition for PKG_DIST_FILE | `PKG_DIST_NAME = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
+`PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_NAME = v$(PKG_VERS).$(PKG_EXT)` <br/> `PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
 
 
 ## Available Variables in spk/ Makefiles
