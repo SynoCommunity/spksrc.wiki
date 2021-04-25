@@ -52,6 +52,7 @@ State as of Home Assistant Package Versions
 - 0.114.2-9
 - 0.118.5-11
 - 2021.1.5-13
+- 2021.4.6-14
 
 | 🏁	| Name	| Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
@@ -60,8 +61,10 @@ State as of Home Assistant Package Versions
 | ✔️	| AccuWeather	| 0.114.2	| 	|
 | ✔️	| AdGuard Home	| 0.114.2	| 	|
 | ✔️	| Advantage Air	| 0.118.5	| 	|
+| ✔️	| AEMET OpenData	| 2021.4.6	| 	|
 | ✔️	| Agent DVR	| 0.114.2	| 	|
 | ✔️	| Airly	| 0.114.2	| 	|
+| ✔️	| AirNow	| 2021.4.6	| 	|
 | ✔️	| AirVisual	| 0.114.2	| 	|
 | ✔️	| AlarmDecoder	| 0.118.5	| 	|
 | ✔️	| Almond	| 0.114.2	| 	|
@@ -70,9 +73,11 @@ State as of Home Assistant Package Versions
 | ✔️	| Apple iCloud	| 0.114.2	| 	|
 | ❌️	| Apple TV	| 2021.1.5	| failed to integrate dependency 'google'	|
 | ✔️	| Arcam FMJ Receivers	| 0.114.2	| 	|
+| ✔️	| ASUSWRT	| 2021.4.6	| 	|
 | ✔️	| Atag	| 0.114.2	| 	|
 | ✔️	| August	| 0.114.2	| 	|
-| ✔️	| Aurora	| 2021.1.5	| 	|
+|   | Aurora	| ==2021.1.5	| 	|
+| ✔️	| AVM FRITZ!Box Call Monitor	| 2021.4.6	| 	|
 | ✔️	| AVM FRITZ!SmartHome	| 0.114.2	| 	|
 | 	| Avri	| <= 0.118.5	| 	|
 | ✔️	| Awair	| 0.114.2	| 	|
@@ -88,6 +93,7 @@ State as of Home Assistant Package Versions
 | ✔️	| BSB-Lan	| 0.114.2	| 	|
 | ✔️	| Canary	| 0.118.5	| 	|
 | ✔️	| Certificate Expiry	| 0.114.2	| 	|
+| ✔️	| ClimaCell	| 2021.4.6	| 	|
 | ✔️	| Cloudflare	| 0.118.5	| 	|
 | ✔️	| Control4	| 0.114.2	| 	|
 | ✔️	| CoolMasterNet	| 0.114.2	| 	|
@@ -111,12 +117,14 @@ State as of Home Assistant Package Versions
 | ✔️	| Environment Agency Flood Gauges	| 0.118.5	| 	|
 | ✔️	| Epson	| 0.118.5	| 	|
 | ✔️	| ESPHome	| 0.114.2	| 	|
+| ✔️	| FAA Delays	| 2021.4.6	| 	|
 | ✔️	| FireServiceRota	| 2021.1.5	| 	|
 | ✔️	| Flick Electric	| 0.114.2	| 	|
 | ✔️	| Flo	| 0.118.5	| 	|
 | ✔️	| Flu Near You	| 0.114.2	| 	|
 | ✔️	| Flume	| 0.114.2	| 	|
 | ✔️	| forked-daapd	| 0.114.2	| 	|
+| ✔️	| Foscam	| 2021.4.6	| 	|
 | ✔️	| Freebox	| 0.114.2	| 	|
 | ✔️	| Garmin Connect	| 0.114.2	| 	|
 | ✔️	| Geofency	| 0.114.2	| web hook	|
@@ -132,45 +140,56 @@ State as of Home Assistant Package Versions
 | ✔️	| Google Hangouts	| 0.114.2	| 	|
 | ✔️	| GPSLogger	| 0.114.2	| web hook	|
 | ✔️	| Gree Climate	| 0.118.5	| needs device	|
-| ✔️	| Griddy Power	| 0.114.2	| 	|
+|  	| Griddy Power	| <= 2021.1.5	| 	|
+| ✔️	| Habitica	| 2021.4.6	| 	|
 | ✔️	| Hayward Omnilogic	| 0.118.5	| 	|
 | ✔️	| Hi-Link HLK-SW16	| 0.114.2	| 	|
 | ✔️	| Hisense AEH-W4A1	| 0.114.2	| 	|
+| ✔️	| Hive	| 2021.4.6	| 	|
 | ✔️	| Home Assistant iOS	| 0.114.2	| 	|
 | ☑️	| Home Connect	| 0.114.2	| needs manual configuration	|
 | ✔️	| HomeKit 	| 0.118.5	| 	|
-| ✔️	| HomeKit Bridge	| <= 0.114.2	| 	|
+|  	| HomeKit Bridge	| <= 0.114.2	| 	|
 | ✔️	| HomeKit-Controller	| 0.114.2	| 	|
 | ✔️	| HomematicIP Cloud	| 0.114.2	| 	|
-| ✔️	| Honeywell Total Connect Alarm	| 0.114.2	| 	|
+|   | Honeywell Total Connect Alarm	| <= 2021.1.5	| 	|
+| ☑️	| Honeywell Lyric	| 2021.4.6	| needs manual configuration	|
 | ✔️	| Huawei LTE	| 0.114.2	| 	|
+| ✔️	| Huisbaasje	| 2021.4.6	| 	|
 | ✔️	| Hunter Douglas PowerView	| 0.114.2	| 	|
 | ✔️	| HVV Departures	| 0.114.2	| 	|
 | ✔️	| Hyperion	| 2021.1.5	| 	|
 | ✔️	| IFTTT	| 0.114.2	| web hook	|
 | ✔️	| IKEA TRÅDFRI	| 0.118.5-11	| 	|
-| ✔️	| Insteon	| 0.118.5	| 	|
+| ❌️	| Insteon	| 0.118.5	| 2021.4.6 [not compatible anymore](https://community.home-assistant.io/t/insteon-integration-not-compatible-with-core-2021-3-4/290255)	|
 | ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 0.114.2	| 	|
 | ✔️	| Internet Printing Protocol (IPP)	| 0.114.2	| 	|
 | ✔️	| IQVIA	| 0.118.5-12	| 	|
-| ✔️	| iRobot Roomba	| 0.114.2	| 	|
+| ✔️	| iRobot Roomba	| 0.114.2	| needs device	|
 | ✔️	| Islamic Prayer Times	| 0.114.2	| 	|
 | ✔️	| Itho Daalderop Spider	| 0.114.2	| 	|
 | ✔️	| iZone	| 0.114.2	| 	|
 | ✔️	| Jandy iAqualink	| 0.114.2	| 	|
 | ✔️	| JuiceNet	| 0.114.2	| 	|
+| ✔️	| Keenetic NDMS2 Router	| 2021.4.6	| 	|
+| ✔️	| KMtronic	| 2021.4.6	| 	|
 | ✔️	| Kodi	| 0.118.5	| 	|
 | ✔️	| Konnected.io	| 0.114.2	| 	|
 | ✔️	| Kuler Sky	| 2021.1.5	| 	|
+| ☑️	| Legrand Home+ Control	| 2021.4.6	| needs manual configuration	|
 | ✔️	| Life360	| 0.114.2	| 	|
 | ✔️	| LIFX	| 0.114.2	| 	|
+| ✔️	| LiteJet	| 2021.4.6	| 	|
+| ✔️	| Little-Robot	| 2021.4.6	| 	|
 | ✔️	| Local IP-Address	| 0.114.2	| 	|
 | ✔️	| Locative	| 0.114.2	| web hook	|
 | ☑️	| Logi Circle	| 0.114.2	| needs manual configuration	|
 | ✔️	| Logitech Harmony Hub	| 0.114.2	| 	|
 | ✔️	| Logitech Squeezebox	| 0.114.2	| 	|
 | ✔️	| Luftdaten	| 0.114.2	| 	|
+| ✔️	| Lutron Caséta	| 2021.4.6	| 	|
 | ✔️	| Mailgun	| 0.114.2	| web hook	|
+| ✔️	| Mazda Connected Services	| 2021.4.6	| 	|
 | ✔️	| MELCloud	| 0.114.2	| 	|
 | ✔️	| Météo-France	| 0.114.2	| 	|
 | ✔️	| Meteorologisk institutt (Met.no)	| 0.114.2	| 	|
@@ -183,17 +202,22 @@ State as of Home Assistant Package Versions
 | ✔️	| Monoprice 6-Zone Amplifier	| 0.114.2	| 	|
 | ✔️	| Motion Blinds	| 2021.1.5	| 	|
 | ✔️	| MQTT	| 0.114.2	| 	|
+| ✔️	| Mullvad VPN	| 2021.4.6	| 	|
 | ✔️	| MyQ	| 0.114.2	| 	|
+| ✔️	| mysensors	| 2021.4.6	| 	|
 | ✔️	| National Weather Service (NWS)	| 0.114.2	| 	|
-| ✔️	| Neato Botvac	| 0.114.2	| 	|
-| ❌️	| Nest	| 0.114.2	| 0.118.5: fails to cross compile 'grpcio==1.34.0' in spksrc environment.	|
+| ☑️	| Neato Botvac	| 0.114.2	| needs manual configuration	|
+| ☑️	| Nest	| 0.114.2	| needs manual configuration	|
 | ✔️	| Netatmo	| 0.114.2	| 	|
 | ✔️	| Network UPS Tools (NUT)	| 0.114.2	| 	|
 | ✔️	| Nexia	| 0.114.2	| 	|
 | ✔️	| Nightscout	| 0.118.5	| 	|
+| ✔️	| NOAA Aurora-Sensor	| 2021.4.6	| 	|
 | ✔️	| Notion	| 0.114.2	| 	|
 | ✔️	| NuHeat	| 0.114.2	| 	|
+| ✔️	| Nuki	| 2021.4.6	| 	|
 | ✔️	| NZBGet	| 2021.1.5	| 	|
+| ✔️	| Ondilo ICO	| 2021.4.6	| 	|
 | ✔️	| ONVIF	| 0.118.5	| 	|
 | ✔️	| OpenTherm Gateway	| 0.114.2	| 	|
 | ✔️	| OpenUV	| 0.114.2	| 	|
@@ -202,8 +226,10 @@ State as of Home Assistant Package Versions
 | ✔️	| OVO Energy	| 0.114.2	| 	|
 | ✔️	| OwnTracks	| 0.118.5	| 	|
 | ✔️	| Panasonic Viera	| 0.114.2	| 	|
+| ✔️	| Pentair ScreenLogic	| 2021.4.6	| 	|
 | ☑️	| Philips Dynalite	| 0.114.2	| needs manual configuration [see here](https://github.com/home-assistant/core/issues/38105)	|
 | ✔️	| Philips Hue	| 0.114.2	| 	|
+| ✔️	| Philips TV	| 2021.4.6	| 	|
 | ✔️	| Pi-hole	| 0.114.2	| 	|
 | ✔️	| Plaato Airlock	| 0.114.2	| web hook	|
 | ✔️	| Plex Media Server	| 0.114.2	| 	|
@@ -217,8 +243,10 @@ State as of Home Assistant Package Versions
 | ✔️	| Raspberry Pi Power Supply Checker	| 0.118.5	| 	|
 | ✔️	| ReCollect Waste	| 2021.1.5	| 	|
 | ✔️	| RFXCOM RFXtrx	| 0.118.5	| 	|
+| ✔️	| Rheem EcoNet Products	| 2021.4.6	| 	|
 | ✔️	| Ring	| 0.114.2	| 	|
 | ✔️	| Risco	| 0.118.5	| 	|
+| ✔️	| Rituals Perfume Genie	| 2021.4.6	| 	|
 | ✔️	| Roku	| 0.114.2	| 	|
 | ☑️	| Rollease Acmeda Automate	| 0.114.2	| Aborted, no new Pulse hubs discovered.	|
 | ✔️	| RoonLabs music player	| 0.118.5	| 	|
@@ -235,12 +263,14 @@ State as of Home Assistant Package Versions
 | ✔️	| Smart Meter Texas	| 0.118.5	| 	|
 | ✔️	| SmartHab	| 0.114.2	| 	|
 | ☑️	| SmartThings	| 0.114.2	| needs manual configuration (invalid Webhook-URL)	|
+| ✔️	| SmartTub	| 2021.4.6	| 	|
 | ✔️	| SMHI	| 0.114.2	| 	|
 | ❌️	| SMS notifications via GSM-modem	| 0.114.2	| cross-compile python-gammu: Failed to find Gammu!	|
 | ✔️	| Solar-Log	| 0.114.2	| 	|
 | ✔️	| SolarEdge	| 0.114.2	| 	|
 | ✔️	| Soma Connect	| 0.114.2	| 	|
 | ✔️	| Somfy	| 0.114.2	| 	|
+| ✔️	| somfy_mylink	| 2021.4.6	| 	|
 | ✔️	| Sonarr	| 0.114.2	| 	|
 | ✔️	| Sonos	| 0.114.2	| 	|
 | ✔️	| Sony Bravia TV	| 0.114.2	| 	|
@@ -251,15 +281,17 @@ State as of Home Assistant Package Versions
 | ☑️	| Spotify	| 0.114.2	| needs manual configuration	|
 | ✔️	| SRP Energy	| 2021.1.5	| 	|
 | ❌️	| StarLine	| 0.114.2	| Log shows successful installation, but component not visible in integrations.	|
+| ✔️	| Subaru	| 2021.4.6	| 	|
 | ✔️	| Synology DSM	| 0.114.2	| 	|
 | ✔️	| Tado	| 0.114.2	| 	|
-| ✔️	| Tasmota (beta)	| 0.118.5	| 	|
+| ❌️	| Tasmota | 0.118.5	| 2021.4.6 fails to setup mqtt	|
 | ✔️	| Telldus Live	| 0.114.2	| 	|
 | ✔️	| Tesla	| 0.114.2	| 	|
 | ✔️	| Tesla Powerwall	| 0.114.2	| 	|
 | ✔️	| Tibber	| 0.114.2	| 	|
 | ✔	| Tile	| 2021.1.5	| 	|
 | ☑️	| Toon	| 0.114.2	| needs manual configuration	|
+| ✔️	| Total Connect	| 2021.4.6	| 	|
 | ✔️	| TP-Link Kasa Smart	| 0.114.2	| 	|
 | ✔️	| Traccar	| 0.114.2	| 	|
 | ✔️	| Transmission	| 0.114.2	| 	|
@@ -274,6 +306,7 @@ State as of Home Assistant Package Versions
 | ✔️	| UPnP	| 0.114.2	| 	|
 | ✔️	| Velbus	| 0.114.2	| 	|
 | ✔️	| Vera	| 0.114.2	| 	|
+| ✔️	| Verisure	| 2021.4.6	| 	|
 | ✔️	| VeSync	| 0.114.2	| 	|
 | ✔️	| Vilfo Router	| 0.114.2	| 	|
 | ✔️	| VIZIO SmartCast	| 0.114.2	| 	|
@@ -288,5 +321,6 @@ State as of Home Assistant Package Versions
 | ✔️	| Xiaomi Miio	| 0.118.5-11	| 	|
 | ✔️	| Yeelight	| 0.118.5	| 	|
 | ✔️	| Zerproc	| 0.114.2	| 	|
-| ☑️	| Zigbee Home Automation	| 0.118.5	| needs HA restart	|
-| ❌️	| Z-Wave	| 0.114.2	| fails to cross-compile: homeassistant-pyozw	|
+| ✔️	| Zigbee Home Automation	| 0.118.5	| 	|
+| ❌️	| Z-Wave	| 0.114.2	| deprecated as of 2021.4.6	|
+| ✔️	| zwave_js	| 2021.4.6	| 	|
