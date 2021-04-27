@@ -44,7 +44,7 @@ Here are known troubles detected when updating package and their dependencies:
 
 * `chromaprint` 1.4.x no longer builds for `88f6281` because of toolchain GCC version
 
-* `imagemagick` only compiles with DSM 6.x toolchains because of `clock_gettime` method availability
+* ~~`imagemagick` only compiles with DSM 6.x toolchains because of `clock_gettime` method availability~~
 
 ## Tests Checks
 
