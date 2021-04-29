@@ -4,6 +4,22 @@ The newer .NET packages provide many benefits but unfortunately not all architec
 Please follow the following instructions to find the latest working version for your package/NAS combination.
 If you are unsure what architecture your NAS is running you can look it up here: https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model
 
+The various architectures of Synology NASes make that not all NASes can work with the Mono and Sonarr packages advised by Package Center.
+If you have problems with Sonarr connecting to your indexer, first:
+
+    Find the architecture of your Synology as mentioned above: https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model
+
+    Then find the Mono version here: https://synocommunity.com/package/mono
+
+I advice to download the 5.8 version to your computer and then manually install to your Synology.
+
+    Then find the Sonarr version you need for your NAS architecture here: https://github.com/Safihre/spksrc/releases/tag/sonarr-v3-build
+
+And download to your computer and manually install this version.
+
+    Ignore advices to update Mono and Sonarr to latest versions.
+
+
 ## rtd1296 (armv8)
 
 Radarr/Lidarr/Jackett .NET core versions should work correctly.
