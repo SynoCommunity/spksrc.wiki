@@ -13,14 +13,14 @@ https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model
 Then find the Mono version here: 
 https://synocommunity.com/package/mono
 
-I advice to download the 5.8 version to your computer and then manually install to your Synology.
+I advise to download the 5.8 version to your computer and then manually install to your Synology.
 
 Then find the Sonarr version you need for your NAS architecture here: 
 https://github.com/Safihre/spksrc/releases/tag/sonarr-v3-build
 
 And download to your computer and manually install this version.
 
-Ignore advices to update Mono and Sonarr to latest versions.
+Ignore advice's to update Mono and Sonarr to latest versions.
 
 
 ## rtd1296 (armv8)
