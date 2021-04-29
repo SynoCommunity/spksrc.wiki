@@ -7,7 +7,7 @@ If you are unsure what architecture your NAS is running you can look it up here:
 The various architectures of Synology NASes make that not all NASes can work with the Mono and Sonarr packages advised by Package Center.
 If you have problems with Sonarr connecting to your indexer, first:
 
-    Find the architecture of your Synology as mentioned above: [https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model)
+    Find the architecture of your Synology as [mentioned above](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model) [https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model)
 
     Then find the Mono version here: [https://synocommunity.com/package/mono](https://synocommunity.com/package/mono)
 
