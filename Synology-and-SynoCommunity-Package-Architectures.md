@@ -34,6 +34,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS4021xs+, RS3621xs+	| Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
 | RS3621RPxs	| Intel Xeon D-1531	| Broadwellnk	| broadwellnk	| x86_64	|
+| RS2821RP+, RS2421+, RS2421RP+	| AMD Ryzen V1500B	| V1000	| v1000	| x86_64	|
 | DS1821+, RS1221+, RS1221RP+	| AMD Ryzen V1500B	| V1000	| v1000	| x86_64	|
 | DS1621xs+	| Intel Xeon D-1527	| Broadwellnk	| broadwellnk	| x86_64	|
 | DS1621+	| AMD Ryzen V1500B	| V1000	| v1000	| x86_64	|
