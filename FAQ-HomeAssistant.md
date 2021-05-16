@@ -52,7 +52,8 @@ State as of Home Assistant Package Versions
 - 0.114.2-9
 - 0.118.5-11
 - 2021.1.5-13
-- 2021.4.6-14
+- 2021.4.6 (not released as package)
+- 2021.5.4-14
 
 | 🏁	| Name	| Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
@@ -70,6 +71,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Almond	| 0.114.2	| 	|
 | ☑️	| Ambiclimate	| 0.114.2	| needs manual configuration	|
 | ✔️	| Ambient Weather Station	| 0.114.2	| 	|
+| ✔️	| Antifurto365 iAlarm	| 2021.5.4	| 	|
 | ✔️	| Apple iCloud	| 0.114.2	| 	|
 | ❌️	| Apple TV	| 2021.1.5	| failed to integrate dependency 'google'	|
 | ✔️	| Arcam FMJ Receivers	| 0.114.2	| 	|
@@ -78,6 +80,7 @@ State as of Home Assistant Package Versions
 | ✔️	| August	| 0.114.2	| 	|
 |   | Aurora	| ==2021.1.5	| 	|
 | ✔️	| AVM FRITZ!Box Call Monitor	| 2021.4.6	| 	|
+| ✔️	| AVM FRITZ!Box Tools	| 2021.5.4	| 	|
 | ✔️	| AVM FRITZ!SmartHome	| 0.114.2	| 	|
 | 	| Avri	| <= 0.118.5	| 	|
 | ✔️	| Awair	| 0.114.2	| 	|
@@ -114,9 +117,11 @@ State as of Home Assistant Package Versions
 | ✔️	| Elk-M1 Control	| 0.114.2	| 	|
 | ✔️	| Emulated Roku	| 0.114.2	| 	|
 | ✔️	| EnOcean	| 0.114.2	| 	|
+| ✔️	| Enphase Envoy	| 2021.5.4	| 	|
 | ✔️	| Environment Agency Flood Gauges	| 0.118.5	| 	|
 | ✔️	| Epson	| 0.118.5	| 	|
 | ✔️	| ESPHome	| 0.114.2	| 	|
+| ✔️	| Ezwiz	| 2021.5.4	| 	|
 | ✔️	| FAA Delays	| 2021.4.6	| 	|
 | ✔️	| FireServiceRota	| 2021.1.5	| 	|
 | ✔️	| Flick Electric	| 0.114.2	| 	|
@@ -134,10 +139,11 @@ State as of Home Assistant Package Versions
 | ✔️	| Glances	| 0.114.2	| 	|
 | ✔️	| Global Disaster Alert and Coordination System (GDACS)	| 0.114.2	| 	|
 | ✔️	| Goal Zero Yeti	| 0.118.5	| 	|
-| ✔️	| Gogogate2	| <= 0.114.2	| 	|
+|  	| Gogogate2	| <= 0.114.2	| 	|
 | ✔️	| Gogogate2 and iSmartGate	| 0.118.5	| 	|
-| ☑️	| Google Cast	| 0.114.2	| needs device	|
+| ✔️	| Google Cast	| 0.114.2	| 	|
 | ✔️	| Google Hangouts	| 0.114.2	| 	|
+| ✔️	| Google Maps Travel Time	| 2021.5.4	| 	|
 | ✔️	| GPSLogger	| 0.114.2	| web hook	|
 | ✔️	| Gree Climate	| 0.118.5	| needs device	|
 |  	| Griddy Power	| <= 2021.1.5	| 	|
@@ -152,6 +158,7 @@ State as of Home Assistant Package Versions
 |  	| HomeKit Bridge	| <= 0.114.2	| 	|
 | ✔️	| HomeKit-Controller	| 0.114.2	| 	|
 | ✔️	| HomematicIP Cloud	| 0.114.2	| 	|
+| ☑️	| home_plus_control	| 2021.5.4	| needs manual configuration	|
 |   | Honeywell Total Connect Alarm	| <= 2021.1.5	| 	|
 | ☑️	| Honeywell Lyric	| 2021.4.6	| needs manual configuration	|
 | ✔️	| Huawei LTE	| 0.114.2	| 	|
@@ -161,11 +168,11 @@ State as of Home Assistant Package Versions
 | ✔️	| Hyperion	| 2021.1.5	| 	|
 | ✔️	| IFTTT	| 0.114.2	| web hook	|
 | ✔️	| IKEA TRÅDFRI	| 0.118.5-11	| 	|
-| ❌️	| Insteon	| 0.118.5	| 2021.4.6 [not compatible anymore](https://community.home-assistant.io/t/insteon-integration-not-compatible-with-core-2021-3-4/290255)	|
+| ✔️	| Insteon	| 0.118.5	|  	|
 | ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 0.114.2	| 	|
 | ✔️	| Internet Printing Protocol (IPP)	| 0.114.2	| 	|
 | ✔️	| IQVIA	| 0.118.5-12	| 	|
-| ✔️	| iRobot Roomba	| 0.114.2	| needs device	|
+| ✔️	| iRobot Roomba	| 0.114.2	| 	|
 | ✔️	| Islamic Prayer Times	| 0.114.2	| 	|
 | ✔️	| Itho Daalderop Spider	| 0.114.2	| 	|
 | ✔️	| iZone	| 0.114.2	| 	|
@@ -175,12 +182,13 @@ State as of Home Assistant Package Versions
 | ✔️	| KMtronic	| 2021.4.6	| 	|
 | ✔️	| Kodi	| 0.118.5	| 	|
 | ✔️	| Konnected.io	| 0.114.2	| 	|
+| ✔️	| Kostal Plenticore Solar Inverter	| 2021.5.4	| 	|
 | ✔️	| Kuler Sky	| 2021.1.5	| 	|
-| ☑️	| Legrand Home+ Control	| 2021.4.6	| needs manual configuration	|
+|  	| Legrand Home+ Control	| ==2021.4.6	| needs manual configuration	|
 | ✔️	| Life360	| 0.114.2	| 	|
 | ✔️	| LIFX	| 0.114.2	| 	|
 | ✔️	| LiteJet	| 2021.4.6	| 	|
-| ✔️	| Little-Robot	| 2021.4.6	| 	|
+| ✔️	| Litter-Robot	| 2021.4.6	| 	|
 | ✔️	| Local IP-Address	| 0.114.2	| 	|
 | ✔️	| Locative	| 0.114.2	| web hook	|
 | ☑️	| Logi Circle	| 0.114.2	| needs manual configuration	|
@@ -194,6 +202,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Météo-France	| 0.114.2	| 	|
 | ✔️	| Meteorologisk institutt (Met.no)	| 0.114.2	| 	|
 | ✔️	| Met Office	| 0.114.2	| 	|
+| ✔️	| Met Éireann	| 2021.5.4	| 	|
 | ✔️	| Mikrotik	| 0.114.2	| 	|
 | ✔️	| Mill	| 0.114.2	| 	|
 | ✔️	| Minecraft Server	| 0.114.2	| 	|
@@ -201,8 +210,10 @@ State as of Home Assistant Package Versions
 | ☑️	| Mobile App	| 0.114.2	| needs mobile App for integration	|
 | ✔️	| Monoprice 6-Zone Amplifier	| 0.114.2	| 	|
 | ✔️	| Motion Blinds	| 2021.1.5	| 	|
+| ✔️	| motionEye	| 2021.5.4	| 	|
 | ✔️	| MQTT	| 0.114.2	| 	|
 | ✔️	| Mullvad VPN	| 2021.4.6	| 	|
+| ✔️	| mutesync	| 2021.5.4	| 	|
 | ✔️	| MyQ	| 0.114.2	| 	|
 | ✔️	| mysensors	| 2021.4.6	| 	|
 | ✔️	| National Weather Service (NWS)	| 0.114.2	| 	|
@@ -231,7 +242,8 @@ State as of Home Assistant Package Versions
 | ✔️	| Philips Hue	| 0.114.2	| 	|
 | ✔️	| Philips TV	| 2021.4.6	| 	|
 | ✔️	| Pi-hole	| 0.114.2	| 	|
-| ✔️	| Plaato Airlock	| 0.114.2	| web hook	|
+| ✔️	| Picnic	| 2021.5.4	| 	|
+| ✔️	| Plaato	| 0.114.2	| web hook	|
 | ✔️	| Plex Media Server	| 0.114.2	| 	|
 | ✔️	| Plugwise	| 0.114.2	| 	|
 | ✔️	| Plum Lightpad	| 0.114.2	| 	|
@@ -259,6 +271,8 @@ State as of Home Assistant Package Versions
 | ✔️	| Shelly	| 0.118.5	| 	|
 | ✔️	| Shopping List	| 0.114.2	| Component may have localized name (ger: Einkaufsliste)	|
 | ✔️	| SimpliSafe	| 0.114.2	| 	|
+| ✔️	| SiteSage Emonitor	| 2021.5.4	| 	|
+| ✔️	| SMA Solar	| 2021.5.4	| 	|
 | ✔️	| Smappee	| 0.118.5	| 	|
 | ✔️	| Smart Meter Texas	| 0.118.5	| 	|
 | ✔️	| SmartHab	| 0.114.2	| 	|
@@ -284,7 +298,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Subaru	| 2021.4.6	| 	|
 | ✔️	| Synology DSM	| 0.114.2	| 	|
 | ✔️	| Tado	| 0.114.2	| 	|
-| ❌️	| Tasmota | 0.118.5	| 2021.4.6 fails to setup mqtt	|
+| ❌️	| Tasmota | 0.118.5	| >=2021.4.6 fails to setup mqtt	|
 | ✔️	| Telldus Live	| 0.114.2	| 	|
 | ✔️	| Tesla	| 0.114.2	| 	|
 | ✔️	| Tesla Powerwall	| 0.114.2	| 	|
@@ -311,6 +325,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Vilfo Router	| 0.114.2	| 	|
 | ✔️	| VIZIO SmartCast	| 0.114.2	| 	|
 | ✔️	| Volumio	| 0.114.2	| 	|
+| ✔️	| Waze Travel Time	| 2021.5.4	| 	|
 | ✔️	| Wiffi	| 0.114.2	| 	|
 | ❌️	| WiLight	| 0.118.5	| Aborted	|
 | ☑️	| Withings	| 0.114.2	| needs manual configuration	|
@@ -324,3 +339,4 @@ State as of Home Assistant Package Versions
 | ✔️	| Zigbee Home Automation	| 0.118.5	| 	|
 | ❌️	| Z-Wave	| 0.114.2	| deprecated as of 2021.4.6	|
 | ✔️	| zwave_js	| 2021.4.6	| 	|
+
