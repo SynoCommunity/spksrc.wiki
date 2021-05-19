@@ -42,6 +42,7 @@ Museek-plus (obsolete) | 2240, 2242
 Monit | 2812
 ntopng | 3000
 squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
+OwnTone (forked-daapd) | 3689
 Salt Master | 4505, 4506
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
