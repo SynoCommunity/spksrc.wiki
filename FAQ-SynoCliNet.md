@@ -4,7 +4,7 @@ The `synocli-net` package provides some network related tools to advanced Linux 
 - [tmux](http://tmux.github.io) <br/> tmux is a terminal multiplexer, it enables a number of terminals or windows to be accessed and controlled from a single terminal. tmux is intended to be a simple, modern, BSD-licensed alternative to programs such as GNU screen. [BSD]
 - [screen](http://www.gnu.org/software/screen/) <br/> Screen is a full-screen window manager that multiplexes a physical terminal between several processes, typically interactive shells. [GPLv2]
 - [sshfs](https://github.com/libfuse/sshfs) <br/> sshfs is a network filesystem client to connect to SSH servers. [GPLv2]
-- [mosh](https://mosh.org) <br/> Mosh: the mobile shell. [GPLv3+] <br/>SynoCliNet v1.5-5 and later do not contain `mosh` (mosh is available as dedicated package).
+- [mosh](https://mosh.org) (removed)<br/> Mosh: the mobile shell. [GPLv3+] <br/>SynoCliNet v1.5-5 and later do not contain `mosh` (mosh is available as dedicated package).
 - [socat](http://www.dest-unreach.org/socat/) <br/> socat - Multipurpose relay \(SOcket CAT)\. Socat is a command line based utility that establishes two bidirectional byte streams and transfers data between them. Because the streams can be constructed from a large set of different types of data sinks and sources, and because lots of address options may be applied to the streams, socat can be used for many different purposes. [GPLv2]
 - [fritzctl](https://github.com/bpicode/fritzctl) <br/> fritzctl is a command line client for the AVM FRITZ!Box primarily focused on the AVM Home Automation HTTP Interface. [MIT]
 - [ser2net](http://ser2net.sourceforge.net/) <br/> Serial port to network proxy. ser2net provides a way for a user to connect from a network connection to a serial port. [GPLv2]
@@ -19,5 +19,6 @@ For fingerprinting and resource updates the `Perl` package is required. [MIT]
   supported.
   IMAPFilter uses the Lua programming language as a configuration and extension
   language. [MIT]
+- [mtr](https://www.bitwizard.nl/mtr/) <br/> `My traceroute` (mtr) combines the functionality of the 'traceroute' and 'ping' programs in a single network diagnostic tool. [GPLv2]
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your system.
