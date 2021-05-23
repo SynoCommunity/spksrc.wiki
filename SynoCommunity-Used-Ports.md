@@ -49,6 +49,7 @@ Couchpotatoserver Custom | 5053
 Nzbhydra | 5075
 Ejabberd | tcp/5280 (http webgui)
 plexivity | 6060
+mpd | 6600
 BitlBee | 6667 (irc)
 Bazarr | 6767
 Nzbget | 6789
