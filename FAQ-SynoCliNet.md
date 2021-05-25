@@ -20,5 +20,6 @@ For fingerprinting and resource updates the `Perl` package is required. [MIT]
   IMAPFilter uses the Lua programming language as a configuration and extension
   language. [MIT]
 - [mtr](https://www.bitwizard.nl/mtr/) <br/> `My traceroute` (mtr) combines the functionality of the 'traceroute' and 'ping' programs in a single network diagnostic tool. [GPLv2]
+- [etherwake](http://www.scyld.com/wakeonlan.html/) <br/> Generate and transmit a Wake-On-LAN (WOL) Magic Packet. [GPL]
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your system.
