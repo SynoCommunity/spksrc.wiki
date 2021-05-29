@@ -47,6 +47,11 @@ sudo nano /var/packages/homeassistant/target/var/config/configuration.yaml
 
 When restarting the service after configuration changes, please check the service log in the webui (or in `/var/packages/homeassistant/target/var/homeassistant.log`).
 
+## Related discussions
+
+- How to give access to usb device [#4651](https://github.com/SynoCommunity/spksrc/issues/4651#issuecomment-850561562)
+
+
 ## State of the Default Integrations (Components)
 State as of Home Assistant Package Versions
 - 0.114.2-9
