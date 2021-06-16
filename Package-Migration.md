@@ -14,7 +14,7 @@ Please first refer to [[complete documentation|Service-Support]].
 Discard `INSTALL_DIR` from `Makefile` as new default is now set to
 `/var/packages/$(SPK_NAME)/target/` in `mk/spk.directory.mk`
 
-If relevant, take befenits from group and share folder creation with
+If relevant, take benefit from group and share folder creation with
 `SERVICE_WIZARD_GROUP` and `SERVICE_WIZARD_SHARE`
 
 If `INSTALLER_SCRIPT` contains other specific actions like configuration setup
