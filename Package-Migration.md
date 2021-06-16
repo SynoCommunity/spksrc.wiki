@@ -37,22 +37,23 @@ If service user already exists in system, DSM will create an additional account
 with `_PKGtime` suffix which prevents installer to enlist it in group for share
 permissions.
 
-For package transition, it is recommended to keep `busybox` dependency to
+Service user transistion with busybox user commands is obsolete, as we do not support dsm5 -> dsm6 migration anymore (since DSM7 beta, 2021).
+>For package transition, it is recommended to keep `busybox` dependency to
 properly clean "legacy" service account (without any prefix) thanks to
 following function in `SERVICE_SETUP` script file:
-
-```
-service_postinst ()
-{
-    # Discard legacy obsolete busybox user account
-    BIN=${SYNOPKG_PKGDEST}/bin
-    $BIN/busybox --install $BIN
-    $BIN/delgroup "${USER}" "users" >> ${INST_LOG}
-    $BIN/deluser "${USER}" >> ${INST_LOG}
-}
-```
-
-Example with `mosquitto` update PR: #3025
+>
+>```
+>service_postinst ()
+>{
+>    # Discard legacy obsolete busybox user account
+>    BIN=${SYNOPKG_PKGDEST}/bin
+>    $BIN/busybox --install $BIN
+>    $BIN/delgroup "${USER}" "users" >> ${INST_LOG}
+>    $BIN/deluser "${USER}" >> ${INST_LOG}
+>}
+>```
+>
+>Example with `mosquitto` update PR: #3025
 
 
 ## Application storage locations
@@ -65,11 +66,11 @@ By defaults, `var` folder is expected to be the only package location where
 application can write its log, configuration or any other content.
 
 Generic installer handles backup and restore process for `var` content
-only. Other location content is discard by DSM upgrade process which simply
+only. Other location content is discarded by DSM upgrade process which simply
 consists in an uninstall/install sequence with additional `preupgrade` and
 `postupgrade` scripts.
 
-In case an application write any persistent content out of `var` because
+In case an application writes any persistent content out of `var` because
 locations cannot be configured, please select either of these options:
 
 * Create target folder in `var` and use `service_postinst` to create
