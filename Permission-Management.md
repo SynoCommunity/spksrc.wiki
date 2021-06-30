@@ -44,8 +44,8 @@ Access to content is controlled thanks to `sc-download` group ACL permissions.
 ### Option 1 - Full Shared Folder access
 
 * Open DSM Control Panel, Shared Folder
-* Edit Shared Folder, open "Permissions" tab and select "Local Groups" view
-* Select either "Read only" on "Read/Write" for group `sc-download`
+* Edit Shared Folder, open "Permissions" tab and select "System internal user" view
+* Select either "Read only" on "Read/Write" for package user e.g. `sc-jellyfin`
 
 ![Share Folder permissions in Control Panel](https://user-images.githubusercontent.com/5497998/113527738-fbb8b880-95ad-11eb-86e1-a21441b88ac3.png "Share Folder permissions in Control Panel")
 
@@ -55,8 +55,7 @@ Validate with OK.
 
 In DSM File Station, select target folder, open "Properties" with right click.
 
-In "Permissions" properties, Create a new permission with group `sc-download`
-group with all Read rights and if relevant Write rights.
+In "Permissions" properties, Create a new permission with System internal user for the package e.g. `sc-jellyfin` with all Read rights and if relevant Write rights.
 
 ![Permission edition in File Station](https://user-images.githubusercontent.com/5497998/113527735-f9565e80-95ad-11eb-8bda-864be22ec7b4.png "Permission edition in File Station")
 
