@@ -47,7 +47,7 @@ Access to content is controlled thanks to `sc-download` group ACL permissions.
 * Edit Shared Folder, open "Permissions" tab and select "Local Groups" view
 * Select either "Read only" on "Read/Write" for group `sc-download`
 
-![Share Folder permissions in Control Panel](files/Permissions_ControlPanel_SharedFolder.png "Share Folder permissions in Control Panel")
+![Share Folder permissions in Control Panel](https://user-images.githubusercontent.com/5497998/113527738-fbb8b880-95ad-11eb-86e1-a21441b88ac3.png "Share Folder permissions in Control Panel")
 
 Validate with OK.
 
@@ -58,12 +58,12 @@ In DSM File Station, select target folder, open "Properties" with right click.
 In "Permissions" properties, Create a new permission with group `sc-download`
 group with all Read rights and if relevant Write rights.
 
-![Permission edition in File Station](files/Permissions_FileStation_Editor.png "Permission edition in File Station")
+![Permission edition in File Station](https://user-images.githubusercontent.com/5497998/113527735-f9565e80-95ad-11eb-8bda-864be22ec7b4.png "Permission edition in File Station")
 
 For any parent folder, up to Shared Folder root, add a permission with
 "Traverse folders" and "List folders" in mode "Apply To": "This Folder".
 
-![Folder parent permission in File Station](files/Permissions_FileStation_ParentFolder.png "Folder parent permission in File Station")
+![Folder parent permission in File Station](https://user-images.githubusercontent.com/5497998/113527739-fce9e580-95ad-11eb-8414-74f5ee672c4d.png "Folder parent permission in File Station")
 
 ## Troubleshooting
 
