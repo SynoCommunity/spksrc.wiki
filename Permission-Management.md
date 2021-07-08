@@ -40,7 +40,7 @@ Access to content is controlled thanks to `sc-download` group ACL permissions.
 
 ## DSM 7 Migration
 
-With DSM 7 we can't support the above group concept any more<sub>(We have some possible ideas to bring the concept back, but the DSM6 groups would be incompatible anyway)</sub>, so we need to migrate to the "System internal user". Please follow the instructions below. Once done you can remove the old `sc-download` and `sc-media` groups.
+With DSM 7 we can't support the above group concept any more, so we need to migrate to the "System internal user". Please follow the instructions below. Once done you can remove the old `sc-download` and `sc-media` groups.
 
 
 ## How to grant permissions for applications
