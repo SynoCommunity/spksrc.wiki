@@ -4,7 +4,7 @@ As most of SynoCommunity applications are content-related, and Synology DSM may
 be used in shared context with multiple users, security improvements have been
 implemented with DSM 6 support.
 
-## Context
+## DSM 6 Context
 
 Before DSM 6 support, all SynoCommunity applications were granted `users` group
 membership, allowing them to provide content to any regular DSM users or to any
@@ -23,7 +23,7 @@ services as non-privileged user account instead of `root`. Such account is not
 manageable with DSM Control Panel Users and Groups and is not member of `users`
 group.
 
-## Concept
+## DSM 6 Concept
 
 Access to content is controlled thanks to `sc-download` group ACL permissions.
 
@@ -37,6 +37,10 @@ Access to content is controlled thanks to `sc-download` group ACL permissions.
 - "Consumer" application like indexer, media reader... can read folders thanks
   to `sc-download` group permission (or `sc-media`, refer to application
   specific documentation/FAQ).
+
+## DSM 7 Migration
+
+With DSM 7 we can't support the above group concept anymore, so we to migrate to the "System internal user". Please follow the instructions below. Once done you can remove the old `sc-download` and `sc-media` groups.
 
 
 ## How to grant permissions for applications
@@ -60,7 +64,8 @@ In "Permissions" properties, Create a new permission with System internal user f
 ![Permission edition in File Station](https://user-images.githubusercontent.com/5497998/113527735-f9565e80-95ad-11eb-8bda-864be22ec7b4.png "Permission edition in File Station")
 
 For any parent folder, up to Shared Folder root, add a permission with
-"Traverse folders" and "List folders" in mode "Apply To": "This Folder".
+"Traverse folders" and "List folders" in mode "Apply To": "This Folder". 
+If you have a deep folder hierarchy you can set "Apply to this folder, sub-folders and files:" option, it will apply the settings recursively for you.
 
 ![Folder parent permission in File Station](https://user-images.githubusercontent.com/5497998/113527739-fce9e580-95ad-11eb-8414-74f5ee672c4d.png "Folder parent permission in File Station")
 
