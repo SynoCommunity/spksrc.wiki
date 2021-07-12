@@ -40,9 +40,9 @@ make && make TCVERSION=7.0
         * pre-DSM7, `SYNOPKG_PKGVAR` gets set to `SYNOPKG_PKGDEST/var` to keep forwards compatibility and make migrating packages easier.
     * package files are only moved to permanent storage if `SYNOPKG_PKGVAR` is empty
     * `/var/packages/{package}/target/var` -> `/var/packages/{package}/var`
-    * Why? On dsm7 SYNOPKG_PKGDEST gets overridden during package upgrades. See the Package Filesystem Hierarchy Standard (FHS) below.
+    * Why? On DSM7 `SYNOPKG_PKGDEST` gets overridden during package upgrades. See the Package Filesystem Hierarchy Standard (FHS) below.
 * generic uninstall script:
-    * new uninstall wizard which allows the user to choice whether to remove all files in
+    * new uninstall wizard which allows the user to choose whether to remove all files in
         * `/var/packages/{package}/var`
         * `/var/packages/{package}/etc`
         * `/var/packages/{package}/home`
@@ -50,7 +50,7 @@ make && make TCVERSION=7.0
 * newer GCC versions
 * packages are executed with `package` permissions
 * new log file location during install
-    * /var/log/packages/{package}.log
+    * `/var/log/packages/{package}.log`
 
 ### Deprecated/Unsupported
 
