@@ -24,7 +24,7 @@
   - [Permission Management](Permission-Management)
   - [Update Policy](Update-Policy)
 - [Development](Developers-HOW-TO)
-  - [DSM 7.0-Beta](DSM-7.0-Beta)
+  - [DSM 7.0-Beta](DSM-7.0)
   - [Package Server](Package-Server)
   - [Package Migration](Package-Migration)
   - [Package Specification](Package-Center-Specifications)
