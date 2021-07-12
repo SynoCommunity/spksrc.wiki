@@ -37,8 +37,8 @@ make && make TCVERSION=7.0
 
 * `${SYNOPKG_PKGDEST}/var/` -> `${SYNOPKG_PKGVAR}`
     * migrate files to preserve user settings/preferences from a DSM 6 package
-        * pre-DSM7, SYNOPKG_PKGVAR gets set to SYNOPKG_PKGDEST/var to keep backwards compatibility and make migrating packages easier.
-    * package files are only moved to permanent storage if SYNOPKG_PKGVAR is empty
+        * pre-DSM7, `SYNOPKG_PKGVAR` gets set to `SYNOPKG_PKGDEST/var` to keep forwards compatibility and make migrating packages easier.
+    * package files are only moved to permanent storage if `SYNOPKG_PKGVAR` is empty
     * `/var/packages/{package}/target/var` -> `/var/packages/{package}/var`
     * Why? On dsm7 SYNOPKG_PKGDEST gets overridden during package upgrades. See the Package Filesystem Hierarchy Standard (FHS) below.
 * generic uninstall script:
