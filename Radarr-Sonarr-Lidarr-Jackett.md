@@ -8,7 +8,7 @@ If you are unsure what architecture your NAS is running, you can look it up here
 
 It's a known issue when running multiple *arr applications. Stopping Sonarr then updating Radarr resolves the issue.
 
-Issues: [#4679](https://github.com/SynoCommunity/spksrc/issues/4679), [#4621](https://github.com/SynoCommunity/spksrc/issues/4621)
+Issues: [#4679](https://github.com/SynoCommunity/spksrc/issues/4679), [#4621](https://github.com/SynoCommunity/spksrc/issues/4621), [discord](https://discord.com/channels/264387956343570434/816637845397307392/852194478164410398)
 
 
 ## rtd1296 (armv8) devices and Mono
