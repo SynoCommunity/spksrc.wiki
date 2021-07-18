@@ -81,5 +81,6 @@ Variable name|Explanation|Example
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `INSTALL_PREFIX`| **Obsolete**. Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target` and must not be changed.|
 `POST_STRIP_TARGET`|Process extra installation after the stripping to the target files. |`POST_STRIP_TARGET = deluge_extra_install`
-`SPK_COMMANDS`|List of commands to create soft links in `/usr/local/` for command line tools.<br>That requires not to use custom `INSTALLER_SCRIPT` nor `SERVICE_SETUP`. |`SPK_COMMANDS = bin/lua bin/luac`
-`SPK_LINKS`|List of `target:command` to create soft links with different names for command line tools.<br>That requires not to use custom `INSTALLER_SCRIPT` nor `SERVICE_SETUP`. |`SPK_LINKS = /usr/local/bin/mutt:bin/mutt-utf8`
+`SPK_COMMANDS`|List of `folder/command` to create soft links in `/usr/local/{folder}` for command line tools.<br>Requires use of generic installer. |`SPK_COMMANDS = bin/lua bin/luac`
+`SPK_USR_LOCAL_LINKS` |List of `folder:command` to create soft links for command line tools that are not located in a standard folder one level below the installation target.<br>Requires use of generic installer. | `SPK_USR_LOCAL_LINKS = bin:env/bin/borg bin:env/bin/borgmatic`
+`SPK_LINKS` _(deprecated)_|List of `target:command` to create soft links with different names for command line tools.<br>Deprecated, as not supported with DSM 7. Use `SPK_USR_LOCAL_LINKS` or `SKP_COMMANDS`. | 
