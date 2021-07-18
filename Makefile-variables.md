@@ -74,7 +74,7 @@ Variable name|Explanation|Example
 `SERVICE_WIZARD_SHARE`|Variable name from wizard which holds service storage on Shared Folder|`SERVICE_WIZARD_SHARE = wizard_share`
 `SERVICE_WIZARD_GROUP`|Variable name from wizard which holds group name which controls service permissions to files on Shared Folder|`SERVICE_WIZARD_GROUP = wizard_group`
 `SERVICE_COMMAND`|Service complete command line to fork with [generic service support](Service-Support)|`SERVICE_COMMAND = $${SYNOPKG_PKGDEST}/bin/myservice --port $${SERVICE_PORT}`
-`SERVICE_EXE`|Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
+`SERVICE_EXE` _(deprecated)_ |Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)<br>Deprecated as not supported with DSM 7.|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
 `SERVICE_OPTIONS`|Process options for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_OPTIONS = --configuration $${SYNOPKG_PKGDEST}/var/myservice.conf --port $${SERVICE_PORT}`
 `INSTALLER_SCRIPT`|Location of package specific installer script. Replace generic installer. Use `SERVICE_SETUP` instead, when possible. |`INSTALLER_SCRIPT = src/installer.sh`
 `SSS_SCRIPT`|Location of package specific DSM `start-stop-status`. Use `SERVICE_SETUP` instead, when possible. |`SSS_SCRIPT = src/dsm-control.sh`
