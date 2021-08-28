@@ -60,14 +60,14 @@ State as of Home Assistant Package Versions
 - 2021.4.6 (not released as package)
 - 2021.5.4 (not released as package)
 - 2021.7.4 (not released as package)
-- 2021.8.7-14
+- 2021.8.8-14
 
 | 🏁	| Name	| Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
 | ✔️	| 1-Wire	| 0.118.5	| 	|
 | ✔️	| Abode	| 0.114.2	| 	|
 | ✔️	| AccuWeather	| 0.114.2	| 	|
-| ✔️	| Adax	| 2021.8.7	| 	|
+| ✔️	| Adax	| 2021.8.8	| 	|
 | ✔️	| AdGuard Home	| 0.114.2	| 	|
 | ✔️	| Advantage Air	| 0.118.5	| 	|
 | ✔️	| AEMET OpenData	| 2021.4.6	| 	|
@@ -109,7 +109,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Certificate Expiry	| 0.114.2	| 	|
 | ✔️	| ClimaCell	| 2021.4.6	| 	|
 | ✔️	| Cloudflare	| 0.118.5	| 	|
-| ✔️	| CO2 Signal	| 2021.8.7	| 	|
+| ✔️	| CO2 Signal	| 2021.8.8	| 	|
 | ✔️	| Coinbase	| 2021.7.4	| 	|
 | ✔️	| Control4	| 0.114.2	| 	|
 | ✔️	| CoolMasterNet	| 0.114.2	| 	|
@@ -123,7 +123,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Dialogflow	| 0.114.2	| web hook	|
 | ✔️	| DirecTV	| 0.114.2	| 	|
 | ✔️	| DoorBird	| 0.114.2	| 	|
-| ✔️	| DSMR Slimme Meter	| 2021.8.7	| 	|
+| ✔️	| DSMR Slimme Meter	| 2021.8.8	| 	|
 | ✔️	| Dune HD	| 0.114.2	| 	|
 | ✔️	| ecobee	| 0.114.2	| 	|
 | ✔️	| Elexa Guardian	| 0.114.2	| 	|
@@ -139,7 +139,7 @@ State as of Home Assistant Package Versions
 | ✔️	| FAA Delays	| 2021.4.6	| 	|
 | ✔️	| FireServiceRota	| 2021.1.5	| 	|
 | ✔️	| Flick Electric	| 0.114.2	| 	|
-| ✔️	| Flipr	| 2021.8.7	| 	|
+| ✔️	| Flipr	| 2021.8.8	| 	|
 | ✔️	| Flo	| 0.118.5	| 	|
 | ✔️	| Flu Near You	| 0.114.2	| 	|
 | ✔️	| Flume	| 0.114.2	| 	|
@@ -178,7 +178,7 @@ State as of Home Assistant Package Versions
 | ✔️	| HomeKit-Controller	| 0.114.2	| 	|
 | ✔️	| HomematicIP Cloud	| 0.114.2	| 	|
 | ☑️	| Honeywell Lyric	| 2021.4.6	| needs manual configuration	|
-| ✔️	| Honeywell Total Connect Comfort (US)	| 2021.8.7	| 	|
+| ✔️	| Honeywell Total Connect Comfort (US)	| 2021.8.8	| 	|
 | ✔️	| Huawei LTE	| 0.114.2	| 	|
 | ✔️	| Huisbaasje	| 2021.4.6	| 	|
 | ✔️	| Hunter Douglas PowerView	| 0.114.2	| 	|
@@ -203,7 +203,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Kostal Plenticore Solar Inverter	| 2021.5.4	| 	|
 | ✔️	| Kraken	| 2021.7.4	| 	|
 | ✔️	| Kuler Sky	| 2021.1.5	| 	|
-| ☑️	| Legrand Home+ Control	| 2021.8.7	| needs manual configuration	|
+| ☑️	| Legrand Home+ Control	| 2021.8.8	| needs manual configuration	|
 | ✔️	| Life360	| 0.114.2	| 	|
 | ✔️	| LIFX	| 0.114.2	| 	|
 | ✔️	| LiteJet	| 2021.4.6	| 	|
@@ -247,7 +247,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Nexia/American Standard/Trane	| 0.114.2	| 	|
 | ✔️	| Nightscout	| 0.118.5	| 	|
 | ✔️	| NOAA Aurora-Sensor	| 2021.4.6	| 	|
-| ✔️	| Notifications for Android TV / Fire TV	| 2021.8.7	| 	|
+| ✔️	| Notifications for Android TV / Fire TV	| 2021.8.8	| 	|
 | ✔️	| Notion	| 0.114.2	| 	|
 | ✔️	| NuHeat	| 0.114.2	| 	|
 | ✔️	| Nuki	| 2021.4.6	| 	|
@@ -274,12 +274,12 @@ State as of Home Assistant Package Versions
 | ✔️	| PoolSense	| 0.114.2	| 	|
 | ✔️	| Profiler	| 0.118.5	| 	|
 | ✔️	| ProgettiHWSW Automation	| 0.118.5	| 	|
-| ✔️	| Prosegur Alarm	| 2021.8.7	| 	|
+| ✔️	| Prosegur Alarm	| 2021.8.8	| 	|
 | ✔️	| Rachio	| 0.114.2	| 	|
 | ✔️	| RainMachine	| 0.114.2	| 	|
 | ✔️	| Raspberry Pi Power Supply Checker	| 0.118.5	| 	|
 | ✔️	| ReCollect Waste	| 2021.1.5	| 	|
-| ✔️	| Renault	| 2021.8.7	| 	|
+| ✔️	| Renault	| 2021.8.8	| 	|
 | ✔️	| RFXCOM RFXtrx	| 0.118.5	| 	|
 | ✔️	| Rheem EcoNet Products	| 2021.4.6	| 	|
 | ✔️	| Ring	| 0.114.2	| 	|
@@ -323,7 +323,7 @@ State as of Home Assistant Package Versions
 | ✔️	| SRP Energy	| 2021.1.5	| 	|
 | ✔️	| StarLine	| 0.114.2	| 	|
 | ✔️	| Subaru	| 2021.4.6	| 	|
-| ✔️	| Switcher	| 2021.8.7	| 	|
+| ✔️	| Switcher	| 2021.8.8	| 	|
 | ✔️	| Syncthing	| 2021.7.4	| 	|
 | ✔️	| Synology DSM	| 0.114.2	| 	|
 | ✔️	| System-Bridge	| 2021.7.4	| 	|
@@ -365,9 +365,9 @@ State as of Home Assistant Package Versions
 | ✔️	| Xbox	| 0.118.5	| 	|
 | ✔️	| Xiaomi Gateway (Aqara)	| 0.118.5-11	| 	|
 | ✔️	| Xiaomi Miio	| 0.118.5-11	| 	|
-| ✔️	| Yale Smart Living	| 2021.8.7	| 	|
+| ✔️	| Yale Smart Living	| 2021.8.8	| 	|
 | ✔️	| Yeelight	| 0.118.5	| 	|
-| ✔️	| YouLess	| 2021.8.7	| 	|
+| ✔️	| YouLess	| 2021.8.8	| 	|
 | ❌️	| Z-Wave (deprecated)	| 0.114.2	| deprecated as of 2021.4.6, failed to build homeassistant-pyozw	|
 | ✔️	| Z-Wave JS	| 2021.4.6	| 	|
 | ✔️	| Zerproc	| 0.114.2	| 	|
