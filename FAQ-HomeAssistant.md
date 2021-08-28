@@ -47,6 +47,12 @@ sudo nano /var/packages/homeassistant/target/var/config/configuration.yaml
 
 When restarting the service after configuration changes, please check the service log in the webui (or in `/var/packages/homeassistant/target/var/homeassistant.log`).
 
+## Trouble shooting
+
+As homeassistant has such a lot of dependent python packages, there are still incompatible packages after installation.
+
+When an integration fails to install within homeassistant, this can often be solved by restarting homeassistant (either with restart in homeassistant or stop/run in the DSM package center).
+
 ## Related discussions
 
 - How to give access to usb device [#4651](https://github.com/SynoCommunity/spksrc/issues/4651#issuecomment-850561562)
