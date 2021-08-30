@@ -21,9 +21,9 @@
 1. Open GitHub.com and navigate to the build action: https://github.com/{YOUR_GITHUB_USERNAME}/spksrc/actions/workflows/build.yml
 2. Click the `Run Workflow` button. Enter the package name you want to publish 
 3. Type "true" in the `Publish to repository` field and click `Run Workflow`
-5. If everything went well, you should see the package build and published to synocommunity.com
-6. Do final tests and finally Activate your package
-7. Celebrate! 🥳
+4. If everything went well, you should see the package build and published to synocommunity.com
+5. Do final tests and finally Activate your package
+6. Celebrate! 🥳
 
 ## CLI ([github cli](https://cli.github.com/))
 
