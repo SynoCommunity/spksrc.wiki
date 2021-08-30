@@ -14,6 +14,8 @@
 
 **Make sure you test your package toughly before proceeding.**
 
+https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow
+
 ## Web GUI
 
 ![](https://user-images.githubusercontent.com/5497998/131292424-e07f466f-00ee-4173-b21e-fca297776cd5.png)
@@ -27,7 +29,8 @@
 
 ## CLI ([github cli](https://cli.github.com/))
 
-1. `gh workflow run build.yml -f package=syno-magnet -f publish=true`
+1. `gh workflow -R {YOUR_GITHUB_USERNAME}/spksrc run build.yml -f package=nop -f publish=false`
+    1. See the build status `gh run -R {YOUR_GITHUB_USERNAME}/spksrc watch && notify-send "🛠 Build is done! 🎉"`
 2. If everything went well, you should see the package build and published to synocommunity.com
 3. Do final tests and finally Activate your package
 4. Celebrate! 🥳
