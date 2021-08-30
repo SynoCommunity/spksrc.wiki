@@ -1,5 +1,4 @@
-Add the following changes to your branch or wait until they are merged: [#4491](https://github.com/SynoCommunity/spksrc/pull/4491)
-
+# Setup
 1. Get your API KEY
 2. Set up [GitHub Secrets](https://docs.github.com/en/actions/reference/encrypted-secrets) in GitHub Action workflow
     1. On GitHub, navigate to the main page of your fork of this repository.
@@ -10,11 +9,33 @@ Add the following changes to your branch or wait until they are merged: [#4491](
     6. Paste your API KEY as the value for your secret.
     7. Click Add secret.
     ![GitHub Secrets](https://user-images.githubusercontent.com/5497998/111942047-6d7f0580-8aca-11eb-8c3b-ce178cd4765e.png)
-3. **Make sure you test your package toughly before proceeding.**
-3. Create a tag with the following format: `packagename-version` 
+
+# Run Build/Publish workflow
+
+**Make sure you test your package toughly before proceeding.**
+
+## Web GUI
+
+![](https://user-images.githubusercontent.com/5497998/131292424-e07f466f-00ee-4173-b21e-fca297776cd5.png)
+
+1. Open GitHub.com and navigate to the build action: https://github.com/{YOUR_GITHUB_USERNAME}/spksrc/actions/workflows/build.yml
+2. Click the `Run Workflow` button. Enter the package name you want to publish and type "true" in the `Publish to repository` field.
+3  Finally click `Run Workflow`
+4. If everything went well, you should see the package build and published to synocommunity.com
+5. Do final tests and finally Activate your package
+6. Celebrate! 🥳
+
+## CLI ([github cli](https://cli.github.com/))
+
+1. `gh workflow run build.yml -f package=syno-magnet -f publish=true`
+2. If everything went well, you should see the package build and published to synocommunity.com
+3. Do final tests and finally Activate your package
+4. Celebrate! 🥳
+
+# Optional - make a GitHub release:
+
+1. Create a tag with the following format: `packagename-version` 
     * `git tag -a -s -m lidarr-0.8.0.2042 lidarr-0.8.0.2042`
-4. Push the tag to your fork:
+2. Push the tag to your fork:
     * `git push --tags origin lidarr-0.8.0.2042`
-5. If everything went well, you should see the package artifacts attached to your GitHub release and published to synocommunity.com
-6. Do final tests and finally Activate your package
-7. Celebrate! 🥳
+3. If everything went well, you should see the package artifacts attached to your GitHub release.
