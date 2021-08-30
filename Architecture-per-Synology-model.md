@@ -13,6 +13,8 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 ----------
 
 ### armada37xx (armv8)
+* **x20 Series**
+    * DS120j
 * **x19 Series**
     * DS119j
 
