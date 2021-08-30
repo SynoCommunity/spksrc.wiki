@@ -30,7 +30,7 @@ https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-wor
 ## CLI ([github cli](https://cli.github.com/))
 
 1. `gh workflow -R {YOUR_GITHUB_USERNAME}/spksrc run build.yml -f package=nop -f publish=false`
-    1. See the build status `gh run -R {YOUR_GITHUB_USERNAME}/spksrc watch && notify-send "🛠 Build is done! 🎉"`
+    1. See the build status `gh run -R {YOUR_GITHUB_USERNAME}/spksrc watch && notify-send -i "github" -a "GitHub" "🛠 Build is done! 🎉" "To view the build visit https://synocommunity.com/admin/build"`
 2. If everything went well, you should see the package build and published to synocommunity.com
 3. Do final tests and finally Activate your package
 4. Celebrate! 🥳
