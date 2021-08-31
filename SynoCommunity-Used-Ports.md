@@ -67,6 +67,7 @@ HTPC-Manager | 8087
 OctoPrint | 8088
 Sabnzbd-testing (obsolete) | 8089
 Mylar | 8090
+FileBrowser | 8091
 Jellyfin | 8096 (http webgui)
 Deluge | 8112 (http webgui), 6881-6891 (incoming)
 Home Assistant (hass.io as well as [HA Core](https://github.com/SynoCommunity/spksrc/wiki/FAQ-HomeAssistant)) | 8123
@@ -91,6 +92,7 @@ Sonarr (Nzbdrone) | 8989
 Minio | tcp/9000 (http)
 Transmission | tcp/9091, udp/9091 (bittorrent)
 Jackett | 9117
+Prowlarr |9696
 Tvheadend | 9981 (http), 9982 (https)
 RabbitMQ | 15672 (http webgui)
 Ps3netsrv | 38008
