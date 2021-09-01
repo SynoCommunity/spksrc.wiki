@@ -52,6 +52,6 @@ Please check that you have given `sc-jellyfin` the correct permissions. If you a
 
 ### armadaxp (DS414) `Illegal instruction`
 
-This CPU architecture is not supported at the moment. see #4790
+This CPU architecture is not supported at the moment. See https://github.com/SynoCommunity/spksrc/pull/4790 and https://github.com/SynoCommunity/spksrc/pull/4793
 
 
