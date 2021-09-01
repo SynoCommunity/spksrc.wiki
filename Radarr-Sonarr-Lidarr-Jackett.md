@@ -24,6 +24,10 @@ and install manually,
 
 Ignore advice's to update Mono and Sonarr to the latest versions.
 
+### Radarr on DS715 (alpine) `Killed`/`terminated with status 1` 
+
+This CPU architecture is not supported at the moment. See [#4546](https://github.com/SynoCommunity/spksrc/issues/4546) and [#4793](https://github.com/SynoCommunity/spksrc/pull/4793)
+
 ### Downgrade mono without uninstalling (Advanced)
 
 Instead of uninstalling the (higher) version, you can fake a lower version number by modification of the INFO file of the installed package.
