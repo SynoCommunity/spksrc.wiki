@@ -18,6 +18,9 @@ Salt Master: `/var/packages/salt-master/etc/salt`
 
 Salt Minion: `/var/packages/salt-minion/etc/salt`
 
+---
+Todo
+
 ## Running salt commands
 
 ```sh
@@ -25,8 +28,6 @@ salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
 ```
 
 ## Example
-
-ToDo @arnebjarne
 
 ```
 config file changes for a minimal example if any
