@@ -1,4 +1,4 @@
-# [SaltStack](https://docs.saltproject.io/en/getstarted/)
+# [SaltStack Documentation](https://docs.saltproject.io/en/getstarted/)
 
 ## Salt Master
 
