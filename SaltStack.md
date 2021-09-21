@@ -6,7 +6,7 @@ This package is used to **send commands** and configurations to the Salt minion 
 
 ### Caveats
 
-Salt master is running as nonroot: https://docs.saltproject.io/en/latest/ref/configuration/nonroot.html
+Salt master is running as non-root: https://docs.saltproject.io/en/latest/ref/configuration/nonroot.html
 
 ## Salt Minion
 
@@ -21,7 +21,7 @@ Salt Minion: `/var/packages/salt-minion/etc/salt`
 ## Running salt commands
 
 ```sh
-salt -c /var/packages/salt-master/etc/salt
+salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l /etc'
 ```
 
 ## Example
