@@ -24,7 +24,8 @@ Todo
 ## Running salt commands
 
 ```sh
-sudo salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
+$ sudo su sc-salt-master -s /usr/bin/bash
+$ salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
 ```
 
 ## Example
