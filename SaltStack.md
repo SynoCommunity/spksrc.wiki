@@ -33,3 +33,7 @@ config file changes for a minimal example if any
 
 Any commands needed to make the example work on the localhost (DSM)
 ```
+
+## Troubleshooting
+
+**Authentication error occurred.**
