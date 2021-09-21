@@ -21,7 +21,7 @@ Salt Minion: `/var/packages/salt-minion/etc/salt`
 ## Running salt commands
 
 ```sh
-salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l /etc'
+salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
 ```
 
 ## Example
