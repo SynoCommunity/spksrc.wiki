@@ -44,3 +44,9 @@ If you get a "Startup failure" make sure to enable Settings -> Actions -> Action
 2. Push the tag to your fork:
     * `git push --tags origin lidarr-0.8.0.2042`
 3. If everything went well, you should see the package artifacts attached to your GitHub release.
+
+# Troubleshooting
+
+**Startup failure Error**
+
+Fix: goto Settings -> Actions and choose "allow all actions" from the options.
