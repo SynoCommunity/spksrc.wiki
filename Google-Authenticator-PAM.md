@@ -43,7 +43,7 @@ $ sudo vim /etc/pam.d/sshd
 ```diff
   ...
   auth    requisite                     pam_syno_ipblocklist.so
-+ auth    required /volume1/@appstore/google-authenticator-libpam/lib/security/pam_google_authenticator.so nullok
++ auth    required /var/packages/google-authenticator-libpam/target/lib/security/pam_google_authenticator.so nullok
   auth    [success=3 default=ignore]    pam_unix.so
   auth    [success=2 default=ignore]    pam_winbind.so use_first_pass
   auth    [success=1 default=ignore]    pam_ldap.so
@@ -78,6 +78,11 @@ XXXXXXXX
 XXXXXXXX
 ```
 
+Note: on some NAS you might need to run
+```sh
+$ google-autenticator -Q ANSI
+```
+instead, otherwise the generated password might contained illegal characters, e.g. `/`, which is illegal for some android app.
 
 ## Result
 
