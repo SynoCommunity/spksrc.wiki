@@ -27,6 +27,8 @@ https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-wor
 5. Do final tests and finally Activate your package
 6. Celebrate! 🥳
 
+If you get a "Startup failure" make sure to enable Settings -> Actions -> Actions permissions -> Allow all actions
+
 ## CLI ([github cli](https://cli.github.com/))
 
 1. `gh workflow -R {YOUR_GITHUB_USERNAME}/spksrc run build.yml -f package=nop -f publish=false`
