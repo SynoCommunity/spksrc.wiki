@@ -36,7 +36,7 @@ PermitRootLogin no
 
 ## Edit /etc/pam.d/sshd
 
-Assuming that you had installed this package to volume 1:
+Assuming that you had installed this package to `volume 1`:
 ```sh
 $ sudo vim /etc/pam.d/sshd
 ```
