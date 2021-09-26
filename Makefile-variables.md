@@ -1,3 +1,19 @@
+## Available Variables in `local.mk`
+
+Variable name|Explanation|Example
+-----------------------|-----------|----
+`PUBLISH_URL`||
+`PUBLISH_API_KEY`||
+`MAINTAINER`||
+`MAINTAINER_URL`||
+`DISTRIBUTOR`||
+`DISTRIBUTOR_URL`||
+`PUBLISH_URL`||
+`REPORT_URL`||
+`DEFAULT_TC`||
+`PSTAT`||
+`PARALLEL_MAKE`|Ability to build multiple archs in parallel.<br>This also honor the `-j` flag within each arch parallel builds|`PARALLEL_BUILD=4 make -j4 all-supported`<br>`PARALLEL_BUILD=max make all-supported`
+
 ## Available Variables in cross/ Makefiles
 
 Variable name|Explanation|Example
