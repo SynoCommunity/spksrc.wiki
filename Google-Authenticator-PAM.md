@@ -80,7 +80,7 @@ XXXXXXXX
 
 Note: on some NAS you might need to run
 ```sh
-$ google-autenticator -Q ANSI
+$ google-authenticator -Q ANSI
 ```
 instead, otherwise the generated password might contained illegal characters, e.g. `/`, which is illegal for some android app.
 
