@@ -77,6 +77,11 @@ XXXXXXXX
 XXXXXXXX
 ```
 
+Make sure that the file is less permissive than 600, e.g.
+```sh
+sudo chmod 600 ~/.google_authenticator
+```
+
 Note: on some NAS you might need to run
 ```sh
 $ google-authenticator -Q ANSI
