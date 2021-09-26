@@ -10,8 +10,8 @@ Variable name|Explanation|Example
 `DISTRIBUTOR_URL`||
 `PUBLISH_URL`||
 `REPORT_URL`||
-`DEFAULT_TC`||
-`PSTAT`||
+`DEFAULT_TC`|Define default DSM version to be built by default.<br>Multiple version can be passed in argument.<br>This will be used to build all required packages when using `make all-supported`|`DEFAULT_TC = 6.1 7.0`
+`PSTAT`|Enable parallel compile stats using `time` when compiling<br>This generates a `build.stats.log` in the working directory|`===>  MAKELEVEL: 1, PARALLEL_MAKE: max, ARCH: native, NAME: python3`<br>`90.55user 7.09system 0:11.58elapsed 842%CPU (0avgtext+0avgdata 115260maxresident)k`<br>`649375inputs+219627outputs (30major+1471914minor)pagefaults 0swaps`
 `PARALLEL_MAKE`|Ability to build multiple archs in parallel.<br>This also honor the `-j` flag within each arch parallel builds|`PARALLEL_BUILD=4 make -j4 all-supported`<br>`PARALLEL_BUILD=max make all-supported`
 
 ## Available Variables in cross/ Makefiles
