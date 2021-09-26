@@ -5,6 +5,11 @@ To achieve that result, during building the package, the following happens:
 - Anything _not_ included in `PLIST` is not included in `$(STAGING_DIR)`;
 - `spksrc/mk/spksrc.strip.mk` [strips](https://sourceware.org/binutils/docs/binutils/strip.html#strip) unnecessary information from binary files (specifically from the file types `bin` and `lib`)
 
+# When to use PLIST.auto?
+The `PLIST.auto` empty file allows using the content of the auto-generated `work-<arch>-<dsm-version>/dependency.plist.auto` file for processing the list of files to be included in the SPK package creation for this specific dependency.
+
+This should only be used for trivial packages such as web-site or other ensemble of static files.  It can also be used in exceptional cases when the dependency is much too complex and varies depending of the arch being built.
+
 # How do I prepare a PLIST file?
 When you build a package with `make arch-<ARCH>`, `spksrc/mk/spksrc.install.mk` creates a file called `<package>.plist` in `$(WORK_DIR)`. This file can be used as a starting point to create a correct PLIST file.
 
