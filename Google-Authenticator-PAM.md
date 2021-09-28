@@ -56,7 +56,7 @@ $ sudo vim /etc/pam.d/sshd
 ## Generate config for Google authenticator
 Use the packaged binary to generates the config for google_authenticator
 ```sh
-$ google-authenticator
+$ sc-google-authenticator
 
 Do you want authentication tokens to be time-based (y/n) y
 Warning: pasting the following URL into your browser exposes the OTP secret to Google:
@@ -82,11 +82,7 @@ Make sure that the file is less permissive than 600, e.g.
 sudo chmod 600 ~/.google_authenticator
 ```
 
-Note: on some NAS you might need to run
-```sh
-$ google-authenticator -Q ANSI
-```
-instead, otherwise the generated password might contained illegal characters, e.g. `/`, which is illegal for some android app.
+Note: on some NAS it might already contains their own version of `google-authenticator` at system path, which is likely how Synology implements their own customised version of their 2FA solution. However, it was found to generates invalid base64 encoded secrets (which is not usable on common 2FA android app). See [#4852](https://github.com/SynoCommunity/spksrc/pull/4852#issuecomment-927355125) for details. Therefore, the version that this package provides is symlinked as `sc-google-authenticator` instead to avoid name conflict.
 
 ## Result
 
