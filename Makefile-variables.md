@@ -14,6 +14,13 @@ Variable name|Explanation|Example
 `PSTAT`|Enable parallel compile stats using `time` when compiling<br>This generates a `build.stats.log` in the working directory|`===>  MAKELEVEL: 1, PARALLEL_MAKE: max, ARCH: native, NAME: python3`<br>`90.55user 7.09system 0:11.58elapsed 842%CPU (0avgtext+0avgdata 115260maxresident)k`<br>`649375inputs+219627outputs (30major+1471914minor)pagefaults 0swaps`
 `PARALLEL_MAKE`|Ability to build multiple archs in parallel.<br>This also honor the `-j` flag within each arch parallel builds|`PARALLEL_BUILD=4 make -j4 all-supported`<br>`PARALLEL_BUILD=max make all-supported`
 
+## Available Variables in `src/service-setup.sh`
+
+Variable name|Explanation|Example
+-----------------------|-----------|----
+`SYNOPKG_PKGDEST`|Default application path under `/var/packages/<app>/target`|
+`SYNOPKG_SPKVAR`|Default application var directory|DSM6: `/var/packages/<app>/target/var`<br>DSM7: `/var/packages/<app>/var`
+
 ## Available Variables in cross/ Makefiles
 
 Variable name|Explanation|Example
