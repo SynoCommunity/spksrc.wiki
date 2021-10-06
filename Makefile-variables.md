@@ -18,7 +18,7 @@ Variable name|Explanation|Example
 
 Variable name|Explanation|Example
 -----------------------|-----------|----
-`SYNOPKG_PKGDEST`|Default application path: `/var/packages/<app>/target`|
+`SYNOPKG_PKGDEST`|Default application path. Variable provided by Synology DSM environment directly.|Ex: `/var/packages/<app>/target`
 `SYNOPKG_SPKVAR`|Default application var directory|DSM6:<br>`/var/packages/<app>/target/var`<br>DSM7:<br>`/var/packages/<app>/var`
 
 ## Available Variables in cross/ Makefiles
