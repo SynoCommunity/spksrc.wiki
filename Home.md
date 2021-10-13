@@ -9,6 +9,6 @@ software for Synology NAS devices. Packages are made available via the
 
 For developers, here are some helpful links to get you started:
 
-* [README](https://github.com/SynoCommunity/spksrc/blob/master/README.rst)
+* [README](https://github.com/SynoCommunity/spksrc#readme)
 * [CONTRIBUTE](https://github.com/SynoCommunity/spksrc/blob/master/CONTRIBUTING.md)
 * [[Developers HOW-TO|Developers-HOW-TO]]
