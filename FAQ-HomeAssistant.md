@@ -67,6 +67,7 @@ State as of Home Assistant Package Versions
 - 2021.5.4 (not released as package)
 - 2021.7.4 (not released as package)
 - 2021.8.8-14
+- 2021.9.7-15
 
 | 🏁	| Name	| Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
@@ -80,12 +81,13 @@ State as of Home Assistant Package Versions
 | ✔️	| Agent DVR	| 0.114.2	| 	|
 | ✔️	| Airly	| 0.114.2	| 	|
 | ✔️	| AirNow	| 2021.4.6	| 	|
+| ✔️	| AirTouch 4	| 2021.9.7	| 	|
 | ✔️	| AirVisual	| 0.114.2	| 	|
 | ✔️	| AlarmDecoder	| 0.118.5	| 	|
 | ✔️	| Almond	| 0.114.2	| 	|
 | ✔️	| Ambee	| 2021.7.4	| 	|
 | ☑️	| Ambiclimate	| 0.114.2	| needs manual configuration	|
-| ✔️	| Ambient Weather Station	| 0.114.2	| 	|
+| ❌️	| Ambient Weather Station	| 0.114.2	| 2021.9.7 No module named 'urlparse'	|
 | ✔️	| Antifurto365 iAlarm	| 2021.5.4	| 	|
 | ✔️	| Apple iCloud	| 0.114.2	| 	|
 | ❌️	| Apple TV	| 2021.1.5	| failed to integrate dependency 'google'	|
@@ -93,7 +95,6 @@ State as of Home Assistant Package Versions
 | ✔️	| ASUSWRT	| 2021.4.6	| 	|
 | ✔️	| Atag	| 0.114.2	| 	|
 | ✔️	| August	| 0.114.2	| 	|
-|   | Aurora	| ==2021.1.5	| 	|
 | ✔️	| AVM FRITZ!Box Call Monitor	| 2021.4.6	| 	|
 | ✔️	| AVM FRITZ!Box Tools	| 2021.5.4	| 	|
 | ✔️	| AVM FRITZ!SmartHome	| 0.114.2	| 	|
@@ -144,6 +145,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Ezwiz	| 2021.5.4	| 	|
 | ✔️	| FAA Delays	| 2021.4.6	| 	|
 | ✔️	| FireServiceRota	| 2021.1.5	| 	|
+| ❌️	| Fjäråskupan	| 2021.9.7	| No such file or directory: 'bluetoothctl'	|
 | ✔️	| Flick Electric	| 0.114.2	| 	|
 | ✔️	| Flipr	| 2021.8.8	| 	|
 | ✔️	| Flo	| 0.118.5	| 	|
@@ -195,6 +197,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Insteon	| 0.118.5	|  	|
 | ✔️	| Instituto Português do Mar e Atmosfera (IPMA)	| 0.114.2	| 	|
 | ✔️	| Internet Printing Protocol (IPP)	| 0.114.2	| 	|
+| ✔️	| iotawatt	| 2021.9.7	| 	|
 | ✔️	| IQVIA	| 0.118.5-12	| 	|
 | ✔️	| iRobot Roomba	| 0.114.2	| 	|
 | ✔️	| Islamic Prayer Times	| 0.114.2	| 	|
@@ -252,6 +255,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Network UPS Tools (NUT)	| 0.114.2	| 	|
 | ✔️	| Nexia/American Standard/Trane	| 0.114.2	| 	|
 | ✔️	| Nightscout	| 0.118.5	| 	|
+| ✔️ 	| Nmap Tracker	| 2021.9.7	| 	|
 | ✔️	| NOAA Aurora-Sensor	| 2021.4.6	| 	|
 | ✔️	| Notifications for Android TV / Fire TV	| 2021.8.8	| 	|
 | ✔️	| Notion	| 0.114.2	| 	|
@@ -266,6 +270,7 @@ State as of Home Assistant Package Versions
 | ☑️	| OpenZWave (beta)	| 0.114.2	| needs configured mqtt integration	|
 | ✔️	| OVO Energy	| 0.114.2	| 	|
 | ✔️	| OwnTracks	| 0.118.5	| 	|
+| ✔️	| P1 Monitor	| 2021.9.7	| 	|
 | ✔️	| Panasonic Viera	| 0.114.2	| 	|
 | ✔️	| Pentair ScreenLogic	| 2021.4.6	| 	|
 | ☑️	| Philips Dynalite	| 0.114.2	| needs manual configuration [see here](https://github.com/home-assistant/core/issues/38105)	|
@@ -282,6 +287,7 @@ State as of Home Assistant Package Versions
 | ✔️	| ProgettiHWSW Automation	| 0.118.5	| 	|
 | ✔️	| Prosegur Alarm	| 2021.8.8	| 	|
 | ✔️	| Rachio	| 0.114.2	| 	|
+| ✔️	| Rainforest Eagle	| 2021.9.7	| 	|
 | ✔️	| RainMachine	| 0.114.2	| 	|
 | ✔️	| Raspberry Pi Power Supply Checker	| 0.118.5	| 	|
 | ✔️	| ReCollect Waste	| 2021.1.5	| 	|
@@ -334,7 +340,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Synology DSM	| 0.114.2	| 	|
 | ✔️	| System-Bridge	| 2021.7.4	| 	|
 | ✔️	| Tado	| 0.114.2	| 	|
-| ❌️	| Tasmota | 0.118.5	| >=2021.4.6 fails to setup mqtt	|
+| ❌️	| Tasmota | 0.118.5	| >=2021.4.6 Setup failed for dependencies: mqtt	|
 | ✔️	| Telldus Live	| 0.114.2	| 	|
 | ✔️	| Tesla	| 0.114.2	| 	|
 | ✔️	| Tesla Powerwall	| 0.114.2	| 	|
@@ -344,6 +350,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Total Connect	| 2021.4.6	| 	|
 | ✔️	| TP-Link Kasa Smart	| 0.114.2	| 	|
 | ✔️	| Traccar	| 0.114.2	| 	|
+| ✔️	| Tractive	| 2021.9.7	| 	|
 | ✔️	| Transmission	| 0.114.2	| 	|
 | ✔️	| Tuya	| 0.114.2	| 	|
 | ✔️	| Twente Milieu	| 0.114.2	| 	|
@@ -354,6 +361,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Universal Powerline Bus (UPB)	| 0.114.2	| 	|
 | ✔️	| UpCloud	| 0.118.5	| 	|
 | ✔️	| UPnP/IGD	| 0.114.2	| 	|
+| ✔️	| Uptime Robot	| 2021.9.7	| 	|
 | ✔️	| Velbus	| 0.114.2	| 	|
 | ✔️	| Vera	| 0.114.2	| 	|
 | ✔️	| Verisure	| 2021.4.6	| 	|
@@ -378,5 +386,3 @@ State as of Home Assistant Package Versions
 | ✔️	| Z-Wave JS	| 2021.4.6	| 	|
 | ✔️	| Zerproc	| 0.114.2	| 	|
 | ✔️	| Zigbee Home Automation	| 0.118.5	| 	|
-
-
