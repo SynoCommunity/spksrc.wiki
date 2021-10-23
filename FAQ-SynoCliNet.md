@@ -15,8 +15,6 @@ The `synocli-net` package provides some network related tools to advanced Linux 
 
 - [sshfs](https://github.com/libfuse/sshfs) <br/> sshfs is a network filesystem client to connect to SSH servers. [GPLv2]
 
-- [mosh](https://mosh.org) (removed)<br/> Mosh: the mobile shell. [GPLv3+] <br/>SynoCliNet v1.5-5 and later do not contain `mosh` (mosh is available as dedicated package).
-
 - [socat](http://www.dest-unreach.org/socat/) <br/> socat - Multipurpose relay \(SOcket CAT)\. Socat is a command line based utility that establishes two bidirectional byte streams and transfers data between them. Because the streams can be constructed from a large set of different types of data sinks and sources, and because lots of address options may be applied to the streams, socat can be used for many different purposes. [GPLv2]
 
 - [fritzctl (removed)](https://github.com/bpicode/fritzctl) <br/> fritzctl is a command line client for the AVM FRITZ!Box primarily focused on the AVM Home Automation HTTP Interface. [MIT]

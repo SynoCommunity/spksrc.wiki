@@ -15,7 +15,4 @@ upload their SPKs.
 
 ## Sources
 
-Package Server sources are available at https://github.com/Diaoul/spkrepo
-
-Pending improvements are located at
-https://github.com/ymartin59/spkrepo/tree/updates-dsm6
+Package Server sources are available at https://github.com/SynoCommunity/spkrepo

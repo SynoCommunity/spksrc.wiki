@@ -31,6 +31,7 @@ Variable name|Explanation|Example
 `ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
 `DEPENDS`|package depends on those tools or libraries. |`DEPENDS = cross/openssl`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
+`OPTIONAL_DEPENDS`|package depends conditonally for instance only for some arch, used for dependency scanning |`OPTIONAL_DEPENDS = cross/rnm`
 `UNSUPPORTED_ARCHS`|exclude those arches from being built|`UNSUPPORTED_ARCHS=cedarview`
 `KERNEL_ROOT`|Root directory of the kernel source tree.<br>Enabled when `REQUIRE_KERNEL = 1`|`spksrc/cross/<app>/work-<arch>-<v>/linux`
 `REQUIRE_KERNEL`|The build process will prepare corresponding DSM kernel for module building. |`REQUIRE_KERNEL = 1`
@@ -107,4 +108,4 @@ Variable name|Explanation|Example
 `POST_STRIP_TARGET`|Process extra installation after the stripping to the target files. |`POST_STRIP_TARGET = deluge_extra_install`
 `SPK_COMMANDS`|List of `folder/command` to create soft links in `/usr/local/{folder}` for command line tools.<br>Requires use of generic installer. |`SPK_COMMANDS = bin/lua bin/luac`
 `SPK_USR_LOCAL_LINKS` |List of `folder:command` to create soft links for command line tools that are not located in a standard folder one level below the installation target.<br>Requires use of generic installer. | `SPK_USR_LOCAL_LINKS = bin:env/bin/borg bin:env/bin/borgmatic`
-`SPK_LINKS` _(deprecated)_|List of `target:command` to create soft links with different names for command line tools.<br>Deprecated, as not supported with DSM 7. Use `SPK_USR_LOCAL_LINKS` or `SKP_COMMANDS`. | 
+`SPK_LINKS` _(deprecated)_|List of `target:command` to create soft links with different names for command line tools.<br>Deprecated, as not supported with DSM 7. Use `SPK_USR_LOCAL_LINKS` or `SKP_COMMANDS`. |

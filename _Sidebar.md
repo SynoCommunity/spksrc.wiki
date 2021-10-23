@@ -12,6 +12,7 @@
   - [Google Authenticator](Google-Authenticator-PAM)
   - [Home Assistant Core](FAQ-HomeAssistant)
   - [[Jellyfin]]
+  - [Mosh](FAQ-mosh)
   - [Mosquitto](FAQ-Mosquitto)
   - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
   - [SickBeard Custom](FAQ-SickBeard-custom)
@@ -20,6 +21,7 @@
   - [SynoCLI-Kernel](FAQ-SynocliKernel-(usbserial,-linuxtv))
   - [SynoCLI-Monitor](FAQ-SynoCliMonitor)
   - [SynoCLI-NET](FAQ-SynoCliNet)
+  - [Synogear](FAQ-synogear)
 - Concepts
   - [Users and Permissions](Permission-Concept)
   - [Permission Management](Permission-Management)
@@ -43,5 +45,3 @@
   - [CPU Models](Architecture-per-Synology-model)
   - [Ports by Synology](Synology-Used-Ports)
   - [Ports by SynoCommunity packages](SynoCommunity-Used-Ports)
-
-
