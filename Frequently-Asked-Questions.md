@@ -7,11 +7,15 @@ Follow the instructions on https://synocommunity.com.
 ### I'm getting `Invalid location` when trying to add the repository?
 
 Try again at a later time. If the issue persists, here are some troubleshooting suggestions:
+- Are you running DSM version older than 6.2.4-25556 Update 2 
+    - From the Changelog: *10. Updated the OpenSSL setting in response to new rules of Let's Encrypt certificates*
+    - Please update the DSM to update the Certificate trust store.
+    - Alternatively run `sudo mv /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt.bak && sudo curl -Lko /etc/ssl/certs/ca-certificates.crt https://curl.se/ca/cacert.pem`
 - Are you connected via a VPN? Use a direct/local connection instead.
-- Is your NAS able to succesfully resolve `packages.synocommunity.com` to an IP address?
+- Is your NAS able to successfully resolve `packages.synocommunity.com` to an IP address?
     - Log in to your NAS via SSH;
     - Run `nslookup packages.synocommunity.com`. You should get an IP address back (e.g. `104.31.95.179`)
-- What is the DNS server configured on your NAS? A possible workaround is to set set one or two public DNS servers in your Synology:
+- What is the DNS server configured on your NAS? A possible workaround is to set one or two public DNS servers in your Synology:
     - Open `Control Panel`>`Network`;
     - On the `General` tab, activate the checkbox called `Manually configure DNS server`;
     - Add in one or two of the DNS servers you want to use. (Google: `8.8.8.8`/`8.8.4.4`, OpenDNS: `208.67.222.222`/`208.67.220.220`);
@@ -52,15 +56,9 @@ At this point, anyone can build packages for that model.
 ### Which DSM versions do you support?
 
 * spksrc can build packages for DSM4.0 and newer. However, due to the age of the toolchains, not all software can be compiled anymore.
-* By default we publish the latest supported major DSM version in the SynoCommunity package repository; our latest supported version is currently DSM 5.
-* Upon request, and based on best effort, we can publish packages for the previous DSM major version (currently DSM 4.3) on the SynoCommunity repository.
+* By default we publish the latest supported major DSM version in the SynoCommunity package repository; our latest supported version is currently DSM 7.
+* Upon request, and based on best effort, we can publish packages for the previous DSM major version (currently DSM 5) on the SynoCommunity repository.
 * For DSM4.2 and older, we might not be able to provide packages. You can try to build the packages yourself.
-
-At the moment, DSM 6.x packages are not available from the online repository at https://packages.synocommunity.com . To provide these packages, SynoCommunity need to:
-
-1. Import the DSM 6.x toolchains [#2666](https://github.com/SynoCommunity/spksrc/pull/2666) [#2727](https://github.com/SynoCommunity/spksrc/pull/2727)
-2. Test (and potentially make changes to) the packages [#2661](https://github.com/SynoCommunity/spksrc/pull/2661)
-3. Rewrite the repository server [https://github.com/Diaoul/spkrepo/pull/8](https://github.com/Diaoul/spkrepo/pull/8)
 
 ### A package should be available for my model and DSM version, but I can't find it in Package Center. What do I do?
 
@@ -69,9 +67,7 @@ At the moment, DSM 6.x packages are not available from the online repository at 
 
 ### Do you provide direct/manual downloads for packages?
 
-We don't provide direct/manual download links for packages published on the SynoCommunity package repository.
-However, all of the source code of our packages is published, allowing you to build the packages yourself. 
-Set up a [Development Environment](https://github.com/SynoCommunity/spksrc#setup-development-environment) first, and see the [Developers HOW-TO](https://github.com/SynoCommunity/spksrc/wiki/Developers-HOW-TO#getting-started-with-spksrc) for information on how to build packages.
+Yes, at https://synocommunity.com/packages
 
 ### I tried to install a package, and I get `Failed to install {package}`. What do I do?
 
