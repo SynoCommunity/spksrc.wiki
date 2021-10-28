@@ -85,6 +85,7 @@ The next step is to create the SPK itself:
   into your new SPK directory ``spksrc/spk/newspk``;
 * Edit the Makefile so it fits the new SPK;
 * Build and test to make sure the package works. Take into consideration that package updates should work correctly.
+  * Install your package via ``sudo synopkg install <path to .spk file (packages/newspk_ARCH-OS_...)>``
 
 ## Some helpful links for developing packages:
 * [Compile and build rules](https://github.com/SynoCommunity/spksrc/wiki/Compile-and-build-rules)
