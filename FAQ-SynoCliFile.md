@@ -19,7 +19,7 @@ The `synocli-file` package provides some file related tools to advanced Linux us
 
 - [rnm](https://neurobin.org/projects/softwares/unix/rnm/) <br/> rnm renames files/directories in bulk. Naming scheme (Name String) can be applied or regex replace can be performed to modify file names on the fly. It uses PCRE2 (revised version of PCRE) regex to provide search (and replace) functionality. [GPLv3]
 
-- [file](http://www.darwinsys.com/file/) <br/> The file command is "a file type guesser", that is, a command-line tool that tells you in words what kind of data a file contains. Unlike most GUI systems, command-line UNIX systems - with this program leading the charge - don't rely on filename extentions to tell you the type of a file, but look at the file's actual contents. This is, of course, more reliable, but requires a bit of I/O. [[licence](https://github.com/file/file/blob/master/COPYING)]
+- [file](http://www.darwinsys.com/file/) <br/> The file command is "a file type guesser", that is, a command-line tool that tells you in words what kind of data a file contains. Unlike most GUI systems, command-line UNIX systems - with this program leading the charge - don't rely on filename extentions to tell you the type of a file, but look at the file's actual contents. This is, of course, more reliable, but requires a bit of I/O. [[license](https://github.com/file/file/blob/master/COPYING)]
 
 - [fzf (fuzzy finder)](https://github.com/junegunn/fzf) <br/> A command-line fuzzy finder. It's an interactive Unix filter for command-line that can be used with any list; files, command history, processes, hostnames, bookmarks, git commits, etc. [MIT]
 
@@ -39,6 +39,10 @@ regex pattern. [public domain/Unlicense]
 - [fd (fd-file)](https://github.com/sharkdp/fd) <br/> fd is a program to find entries in your filesystem. It is a simple, fast and user-friendly alternative to find. While it does not aim to support all of find's powerful functionality, it provides sensible (opinionated) defaults for a majority of use cases. [Apache 2/MIT]
 
 - [mg - Micro (GNU) emacs-like text editor](https://man.troglobit.com/man1/mg.1.html) <br/> `mg` is intended to be a small, fast, and portable editor for people who can't (or don't want to) run emacs for one reason or another, or are not familiar with the vi(1) editor. It is compatible with emacs because there shouldn't be any reason to learn more editor types than emacs or vi.  [public domain]
+
+- [bat](https://github.com/sharkdp/bat) <br/> A cat(1) clone with wings. [MIT or Apache 2.0]
+
+- [exa](https://the.exa.website/) <br/> A modern replacement for `ls`. [MIT]
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your
 system.
