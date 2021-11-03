@@ -81,8 +81,9 @@ Once the Python packages are succesfully created and included in the package, yo
 
 # Tips and tricks
 - Generally speaking, you should start with the assumption that all the required Python packages are pure-python. When building a pure-python wheel fails, the build process will halt with an error, after which you can decide what to do. A good next step is to assume that one or more packages should be cross-compiled, which means adding `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` and see if that works better.
-- In a number of cases, the wheels name can help you see if a package is pure-python or not. E.g. if maintainers have uploaded wheels to PyPI, pure-python packages generally end with a format like `py2-none-any.whl` or `py2.py3-none-any.whl`. Packages with C-extensions might end with `cp34-cp34m-manylinux1_x86_64.whl`.
-This also applies to wheels created by spksrc.
+- To identify if a package pure-python or not, in most cases the wheels name can tell you. If the wheel package is uploaded on [PyPI](https://pypi.org/) you can search for the package. The following also applies to wheels created by spksrc:
+  - Pure-python packages generally end with a format like `py2-none-any.whl` or `py2.py3-none-any.whl` e.g. [chardet](https://pypi.org/project/chardet/#files). 
+  - Packages with C-extensions might end with `cp34-cp34m-manylinux1_x86_64.whl` e.g. [lxml](https://pypi.org/project/lxml/#files).
 - It is required to pin packages to a specific version. Example: `mercurial==4.0.1`. Other version specifiers are not allowed.
 - It is required to add _all_ requirements to the package. Upstream maintainers sometimes only list so-called top-level requirements for their packages, and rely on `pip` to process dependencies during installation. This can cause issues during installation of SynoCommunity packages. To make sure all the requirements are included in your final requirements.txt, run `pip install -r requirements.txt` (without specifying `--no-deps`) in a separate virtualenv. After pip has procesed all the requirements, run `pip freeze`, and use that output as starting point for the final requirements.txt.
 - References to `setuptools`, `pip` or `wheel` should not be included in requirements.txt or be commented out.
