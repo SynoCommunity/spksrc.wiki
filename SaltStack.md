@@ -34,7 +34,7 @@ $ salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
 
 2. Add salt-minion to salt-master (via ssh):
 
-```ssh
+```sh
 $ sudo su sc-salt-master -s /usr/bin/bash
 $ salt-key -c /var/packages/salt-master/etc/salt --list all
 $ salt-key -c /var/packages/salt-master/etc/salt -a dsm6
@@ -46,3 +46,5 @@ $ salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
 ## Troubleshooting
 
 **Authentication error occurred.**
+
+* Make sure that you are running commands as the salt-master user: `sudo su sc-salt-master -s /usr/bin/bash`
