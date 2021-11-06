@@ -18,9 +18,6 @@ Salt Master: `/var/packages/salt-master/etc/salt`
 
 Salt Minion: `/var/packages/salt-minion/etc/salt`
 
----
-Todo
-
 ## Running salt commands
 
 ```sh
