@@ -15,6 +15,7 @@
 * [Mosh](FAQ-mosh)
 * [Mosquitto](FAQ-Mosquitto)
 * [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
+* [[SaltStack]]
 * [SickBeard-custom](FAQ-SickBeard-custom)
 * [Subliminal](https://rawgit.com/SynoCommunity/spksrc/master/spk/subliminal/src/app/help/enu/index.html)
 * [Synology synogear "Diagnosis Tool"](FAQ-synogear)
