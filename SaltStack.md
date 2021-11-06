@@ -30,10 +30,17 @@ $ salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
 
 ## Example
 
-```
-config file changes for a minimal example if any
+1. Install both salt-minion and salt-master
 
-Any commands needed to make the example work on the localhost (DSM)
+2. Add salt-minion to salt-master (via ssh):
+
+```ssh
+$ sudo su sc-salt-master -s /usr/bin/bash
+$ salt-key -c /var/packages/salt-master/etc/salt --list all
+$ salt-key -c /var/packages/salt-master/etc/salt -a dsm6
+# Test and run commands:
+$ salt -c /var/packages/salt-master/etc/salt '*' test.ping
+$ salt -c /var/packages/salt-master/etc/salt '*' cmd.run 'ls -l'
 ```
 
 ## Troubleshooting
