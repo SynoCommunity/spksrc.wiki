@@ -62,3 +62,9 @@ Available nsock engines: epoll poll select
 
 Package Center now shows an installed package "Diagnosis Tool". Select
 "Uninstall" action to proceed.
+
+Or on the commandline:
+```
+(synogear) # synogear remove
+DiagnosisTools are removed completely, you can issue exit to close this session.
+```
