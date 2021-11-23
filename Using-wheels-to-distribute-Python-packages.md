@@ -20,17 +20,19 @@ By default spksrc consider all packages to be of cross-compiled type thus allowi
 - `requirements-pure.txt` is user for pure-python packages
 - `requirements-abi3.txt` is for api/abi limited packages
 
-## Pure-Python packages
-Add the package `requirements-pure.txt` file to the `WHEELS` variable in the SPKs Makefile. In order to create reproducible builds, all the required packages should be frozen to a specific version (e.g. `docutils==0.12`).
+Add the package `requirements-cross|pure|abi3.txt` file to the `WHEELS` variable in the SPKs Makefile. In order to create reproducible builds, all the required packages should be frozen to a specific version (e.g. `docutils==0.12`).
 
-spksrc will store a requirements-pure.txt in `$(WORK_DIR)/wheelhouse`. Using that requirements file, spksrc will create a pure-python wheel by clearing all the build flags. The original wheel is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for packaging along with creating a consolidated `requirements.txt` that will include all cross, pure and abi3 resulting wheels.
+spksrc will store a `requirements-cross|pure|abi3.txt` in `$(WORK_DIR)/wheelhouse`.  From there it will compile each of the needed types of wheels and then store the original in `$(WORK_DIR)/wheelhouse`.  Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for packaging along with creating a consolidated `requirements.txt` that will include all cross, pure and abi3 resulting wheels.
+
+## Pure-Python packages
+Using the `requirements-pure.txt` file, spksrc will create a pure-python wheel by **clearing** all the build flags and using the `native/python310` python interpreter.  The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing. 
 
 ## Packages with C-extensions
-- Add `BUILD_DEPENDS = cross/python` to the SPKs Makefile.
-This ensures that Python is cross-compiled and other requirements are setup correctly to create cross-compiled wheels.
-- Add the package to `WHEELS` in spk/Makefile (either directly, or by using a requirements.txt). In order to create reproducible builds, all the required packages are frozen to a specific version (e.g. `mercurial==4.0.1`).
-
-spksrc will store a requirements.txt in `$(WORK_DIR)/wheelhouse`. It will then cross-compile Python and process `python-cc.mk`. Using the requirements file, spksrc will create cross-compiled wheel which is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
+1. It mandatory requires to add `BUILD_DEPENDS += cross/python310` to the SPKs Makefile.  This ensures that Python is cross-compiled and other requirements are setup correctly to create cross-compiled wheels.  At the end of the `cross/python310` compilation it generate a full `crossenv` that includes `pip`, `wheel`, `setuptools`, `cffi` and `cryptography` and `poetry`.  This crossenv is key to generate  cross-compiled wheels later-on in the build process;
+2. Add the requirement filename to the `WHEELS` variable in spk/Makefile.  We suggest using the default `requirements.txt` filename when there only are cross-compiled wheels OR always use `requirements-cross.txt` when there also is pure|abi3 wheels to be created. In order to create reproducible builds, all the required packages are frozen to a specific version (e.g. `mercurial==4.0.1`);
+3. spksrc will create a cross-compiled wheel by **including** all the build flags and using the `crossenv` python interpreter;
+4. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing;
+5. Finally, spksrc it will rename the wheel so it matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for packaging.
 
 ## Python packages using a cross package
 - Create a new package in cross/ with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile, so spksrc knows what to do with the package.
