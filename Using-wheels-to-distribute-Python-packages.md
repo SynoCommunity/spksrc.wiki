@@ -41,13 +41,12 @@ Usage of `cross/` python wheels can often be circumvented by:
 3. Adding the required packages frozen to a specific version (e.g. `pycares==4.1.2`)
 
 When that is insufficient we must then use a cross package:
-- Create a new package in cross/ with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile so spksrc knows what to do with the package.
-- Add `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` to the SPKs Makefile.
-This ensures that Python is cross-compiled and other requirements are setup correctly to create cross-compiled wheels.
-- Also add the new cross package to `BUILD_DEPENDS` in the SPKs Makefile.
-In contrast to the other two types, this type of package should _not_ be included in WHEELS or requirements.txt.
+1. Create a new package in cross/ with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile so spksrc knows how to build the package;
+2. Add `BUILD_DEPENDS = cross/python` to the SPKs Makefile.  This ensures that Python is cross-compiled and that the `crossenv` requirements are setup correctly to create cross-compiled wheels;
+3. Add the new cross package to `DEPENDS` in the SPKs Makefile;
+4. In contrast to the other two types, this type of package should normally _not_ be included in any `requirements-cross|pure|abi3.txt`.
 
-spksrc will cross-compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a cross-compiled wheel. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
+spksrc will cross-compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a cross-compiled wheel.  The resulting wheel is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
 
 ## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
