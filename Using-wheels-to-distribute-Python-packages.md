@@ -60,8 +60,7 @@ After the above, spksrc will resume its normal activities to build the SPK.
 ```
  
 
-# Example
-Let's look at the Mercurial SPK
+# Example: Let's look at the Mercurial SPK
 
 ## Add python wheels
 The Mercurial SPK contains two Python packages: Mercurial itself, and Docutils, which is a dependency of Mercurial.
