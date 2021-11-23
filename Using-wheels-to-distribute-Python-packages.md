@@ -35,7 +35,13 @@ Using the `requirements-pure.txt` file, spksrc will create a pure-python wheel b
 5. Finally, spksrc it will rename the wheel so it matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for packaging.
 
 ## Python packages using a cross package
-- Create a new package in cross/ with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile, so spksrc knows what to do with the package.
+Usage of `cross/` python wheels can often be circumvented by:
+1. Adding the needed `DEPENDS +=` to the SPKs Makefile (ex: `DEPENDS += cross/c-ares`);
+2. Including in the shell environment the needed arguments (ex: `ENV += PYCARES_USE_SYSTEM_LIB=1`);
+3. Adding the required packages frozen to a specific version (e.g. `pycares==4.1.2`)
+
+When that is insufficient we must then use a cross package:
+- Create a new package in cross/ with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile so spksrc knows what to do with the package.
 - Add `BUILD_DEPENDS = cross/python cross/setuptools cross/pip cross/wheel` to the SPKs Makefile.
 This ensures that Python is cross-compiled and other requirements are setup correctly to create cross-compiled wheels.
 - Also add the new cross package to `BUILD_DEPENDS` in the SPKs Makefile.
