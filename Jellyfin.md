@@ -10,6 +10,8 @@
 
 [Minimum CPU guideline per resolution](https://support.plex.tv/articles/201774043-what-kind-of-cpu-do-i-need-for-my-server/#toc-1)
 
+Test files: https://jell.yfish.us/
+
 TLDR: [maybe don’t bother transcoding 4k](https://trash-guides.info/Misc/x265-4k/#some-extra-info-about-4kx265). Always prefer to store your media in a compatible format for direct play. Plex has come a long way since but the ffmpeg version in use here isn't the proprietary Plex transcoder (ffmpeg fork).
 
 ### [Verifying Transcodes](https://jellyfin.org/docs/general/administration/hardware-acceleration.html#verifying-transcodes)
