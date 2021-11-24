@@ -2,11 +2,11 @@
 If your SPK uses Python packages you can use the 'wheel' format to distribute the packages together with your SPK. 
 Read up on the format [here](http://wheel.readthedocs.io/en/latest/).
 
-## Pure-python, cross-compiling or api/abi limited
+## Pure-python, cross-compiling using python `crossenv` or api/abi limited
 Generally speaking, there are tree types of Python packages: 
-1. Pure-python packages. Wheels are platform independent and are self-contained for the most part in terms of dependencies;
-2. Packages with (optional) C-extensions. These packages have to be compiled with GCC, and require a (cross-)compiled Python to be available along with setting up a `crossenv`;
-3. Packages forced using api/abi limited that may need to limit API compatibility to Python 3.x (`cp3x`) and ABI to Python 3 (`abi3`).
+1. Pure-python packages. Wheels are platform independent and self-contained for the most part in terms of dependencies;
+2. Packages with (optional) C-extensions. These packages have to be compiled with GCC, and require a (cross-)compiled Python to be available along with setting up a Python `crossenv` being setup;
+3. Packages with enforced limited api/abi where you may need to limit API compatibility to Python 3.x (`cp3x`) and ABI to Python 3 (`abi3`).  Other than that theses are similar in every way to (cross-)compiled wheels using Python `crossenv`.
 
 For spksrc specifically, we also define a fourth type of package that meat any of the following two types:
 - Packages with C-extensions, which depend on other cross-packages at build time;
@@ -15,7 +15,9 @@ For spksrc specifically, we also define a fourth type of package that meat any o
 This type of package generally requires a new spksrc cross package to be created. Generally speaking, these packages will also require a (cross-)compiled Python to be available.
 
 # How does spksrc handle wheels?
-By default spksrc consider all packages to be of Python crossenv (cross-)compiled type thus allowing you to use any given name for the requirement file (although Python default normally is `requirements.txt`).  Otherwise, spksrc uses 3x distinct requirement files to handle wheels:
+By default spksrc consider all packages to be of Python `crossenv` (cross-)compiled type thus allowing you to use any given name for the requirement file (although Python default normally is `requirements.txt`).  This behavior can be changed by setting `WHEEL_DEFAULT_PREFIX=pure` as needed.
+
+Otherwise, spksrc uses 3x distinct requirement files to handle wheels:
 - `requirements-crossenv.txt` is used for cross-compiled packages using python `crossenv`
 - `requirements-pure.txt` is user for pure-python packages
 - `requirements-abi3.txt` is for api/abi limited packages
@@ -30,9 +32,12 @@ Using the `requirements-pure.txt` file, spksrc will create a pure-python wheel b
 ## Packages with C-extensions
 1. It mandatory requires to add `BUILD_DEPENDS += cross/python310` to the SPKs Makefile.  This ensures that Python is (cross-)compiled and other requirements are setup correctly to create a `crossenv` that includes `pip`, `wheel`, `setuptools`, `cffi` and `cryptography` and `poetry`.  This crossenv is key to generate  (cross-)compiled wheels later-on in the build process;
 2. Add the requirement filename to the `WHEELS` variable in spk/Makefile.  We suggest using the default `requirements.txt` filename when there only are cross-compiled wheels OR always use `requirements-crossenv.txt` when there also is pure|abi3 wheels to be created. In order to create reproducible builds, all the required packages are frozen to a specific version (e.g. `mercurial==4.0.1`);
-3. spksrc will create a cross-compiled wheel by **including** all the build flags and using the `crossenv` python interpreter along with the TC_ARCH toolchain;
+3. spksrc will build a cross-compiled wheel using `pip` by **including** all the build flags and using the `crossenv` python interpreter along with the TC_ARCH toolchain;
 4. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing;
-5. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for packaging.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
+5. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
+
+## Packages with limited API/ABI
+There are managed exactly the same way as packages with C-extensions above with the exception of using a `requirements-abi3.txt` file.  The API/ABI limitation can be set with the PYTHON_LIMITED_API variable such as `PYTHON_LIMITED_API = cp35` (which will fallback to Python 3.5 API).
 
 ## Python packages using a cross package
 Usage of `cross/` python wheels can often be circumvented by:
@@ -40,13 +45,16 @@ Usage of `cross/` python wheels can often be circumvented by:
 2. Including in the shell environment the package needed arguments (ex: `ENV += PYCARES_USE_SYSTEM_LIB=1`);
 3. Adding the required packages frozen to a specific version (e.g. `pycares==4.1.2`)
 
-When that is insufficient we must then fallback to using a cross package:
-1. Create a new package in cross/ with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile so spksrc knows how to build the package;
+When above procedure is insufficient we must then fallback to using a cross package:
+1. Create a new package in `cross/` with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile so spksrc knows how to build the package;
 2. Add `BUILD_DEPENDS = cross/python` to the SPKs Makefile.  This ensures that Python is cross-compiled and that the `crossenv` requirements are setup correctly to create cross-compiled wheels;
 3. Add the new cross package to `DEPENDS` in the SPKs Makefile;
-4. In contrast to the other two types, this type of package should normally _not_ be included in any `requirements-cross|pure|abi3.txt`.
+4. In contrast to the other two types, this type of package should normally _not_ be included in any `requirements-crossenv|pure|abi3.txt`.
 
-spksrc will cross-compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a cross-compiled wheel.  The resulting wheel is stored in `$(WORK_DIR)/wheelhouse`. Finally, spksrc will rename and copy the wheel to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for further processing.
+The building steps are such as:
+5. spksrc will (cross-)compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a (cross-)compiled wheel.  Wheel building process is invoked using `python -c "import setuptools;...` call instead of using `pip` like it does for usual `crossenv` wheels.
+6. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing;
+7. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
 
 ## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
