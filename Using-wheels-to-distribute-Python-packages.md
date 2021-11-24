@@ -54,7 +54,7 @@ There are managed exactly the same way as packages with C-extensions above with 
 Usage of `cross/` python wheels can often be circumvented by:
 1. Adding the needed `DEPENDS +=` to the SPKs Makefile (ex: `DEPENDS += cross/c-ares`);
 2. Including in the shell environment the package needed arguments (ex: `ENV += PYCARES_USE_SYSTEM_LIB=1`);
-3. Adding the required packages frozen to a specific version (e.g. `pycares==4.1.2`)
+3. Adding packages frozen to a specific version (e.g. `pycares==4.1.2`) into `requirements-crossenv.txt`.
 
 When above procedure is insufficient we must then fallback to using a cross package:
 1. Create a new package in `cross/` with the correct details. Add an include to `spksrc.python-wheel.mk` in the Makefile so spksrc knows how to build the package;
