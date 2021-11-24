@@ -24,7 +24,10 @@ Otherwise, spksrc uses 3x distinct requirement files to handle wheels:
 
 The package `requirements-crossenv|pure|abi3.txt` filename needs to be added to the `WHEELS` variable in the SPKs Makefile. In order to create reproducible builds, all the required packages should be frozen to a specific version (e.g. `docutils==0.17.1`).
 
-spksrc will store a `requirements-crossenv|pure|abi3.txt` in `$(WORK_DIR)/wheelhouse`.  From there it will compile each of the needed types of wheels and then store the original in `$(WORK_DIR)/wheelhouse`.  Finally, spksrc will rename and copy the wheels to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` (also referred as `$(STAGING_INSTALL_WHEELHOUSE)`) for packaging along with creating a consolidated `requirements.txt` that will include all wheels of any given type.
+The general building steps are the following:
+1. spksrc will store a `requirements-crossenv|pure|abi3.txt` in `$(WORK_DIR)/wheelhouse`.
+2. From there it will compile each of the needed types of wheels and then store the original in `$(WORK_DIR)/wheelhouse`.
+3. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging along with creating a consolidated `requirements.txt` that will include all wheels of any given type.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
 
 ## Pure-Python packages
 Using the `requirements-pure.txt` file, spksrc will create a pure-python wheel by **clearing** all the build flags and using the `native/python310` python interpreter.  The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing. 
@@ -33,8 +36,7 @@ Using the `requirements-pure.txt` file, spksrc will create a pure-python wheel b
 1. It mandatory requires to add `BUILD_DEPENDS += cross/python310` to the SPKs Makefile.  This ensures that Python is (cross-)compiled and other requirements are setup correctly to create a `crossenv` that includes `pip`, `wheel`, `setuptools`, `cffi` and `cryptography` and `poetry`.  This crossenv is key to generate  (cross-)compiled wheels later-on in the build process;
 2. Add the requirement filename to the `WHEELS` variable in spk/Makefile.  We suggest using the default `requirements.txt` filename when there only are cross-compiled wheels OR always use `requirements-crossenv.txt` when there also is pure|abi3 wheels to be created. In order to create reproducible builds, all the required packages are frozen to a specific version (e.g. `mercurial==4.0.1`);
 3. spksrc will build a cross-compiled wheel using `pip` by **including** all the build flags and using the `crossenv` python interpreter along with the TC_ARCH toolchain;
-4. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing;
-5. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
+4. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging;
 
 ## Packages with limited API/ABI
 There are managed exactly the same way as packages with C-extensions above with the exception of using a `requirements-abi3.txt` file.  The API/ABI limitation can be set with the PYTHON_LIMITED_API variable such as `PYTHON_LIMITED_API = cp35` (which will fallback to Python 3.5 API).
@@ -52,9 +54,8 @@ When above procedure is insufficient we must then fallback to using a cross pack
 4. In contrast to the other two types, this type of package should normally _not_ be included in any `requirements-crossenv|pure|abi3.txt`.
 
 The building steps are such as:
-5. spksrc will (cross-)compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a (cross-)compiled wheel.  Wheel building process is invoked using `python -c "import setuptools;...` call instead of using `pip` like it does for usual `crossenv` wheels.
-6. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing;
-7. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
+1. spksrc will (cross-)compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a (cross-)compiled wheel.  Wheel building process is invoked using `python -c "import setuptools;...` call instead of using `pip` like it does for usual `crossenv` wheels.
+2. The resulting wheel is stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging;
 
 ## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
