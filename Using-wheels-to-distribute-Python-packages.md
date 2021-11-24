@@ -30,7 +30,7 @@ The general building steps are the following:
 3. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging along with creating a consolidated `requirements.txt` that will include all wheels of any given type.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
 
 ## Pure-Python packages
-Rule of thumb is that most packages will only require (cross-)compiled wheels.  Although when a wheel doesn't compile properly in `crossenv` we then fallback to pure-python wheels.  These are managed exactly the same way as packages with C-extensions below with the exception of using a `requirements-pure.txt` file.  This default behavior of (cross-)compiling using Python `crossenv` can be changed by setting `WHEEL_DEFAULT_PREFIX=pure` as needed.
+Rule of thumb is that most packages will only require (cross-)compiled wheels.  Although when building a `noarch` package or if a wheel doesn't compile properly in `crossenv` we then fallback to pure-python wheels.  These are managed exactly the same way as packages with C-extensions below with the exception of using a `requirements-pure.txt` file.  This default behavior of (cross-)compiling using Python `crossenv` can be changed by setting `WHEEL_DEFAULT_PREFIX=pure` as needed.
 
 Using the `requirements-pure.txt` file, spksrc will create a pure-python wheel by **clearing** all the build flags and using the `native/python310` host Python interpreter.  The resulting wheels and `requirements-pure.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging.
 
