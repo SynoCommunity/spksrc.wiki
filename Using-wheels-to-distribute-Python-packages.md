@@ -29,6 +29,8 @@ The general building steps are the following:
 2. From there it will compile each of the needed types of wheels and then store the original in `$(WORK_DIR)/wheelhouse`.
 3. Finally, spksrc it will rename the wheel so it always matches the machine-name of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging along with creating a <u>consolidated</u> `requirements.txt` that will include all wheels of any given type.  The renaming process is mandatory for `arm` arches as they need to exactly refer to the device machine hardware name (e.g. `armv5tel` and `armv7l`)
 
+As for the fourth type of package (e.g. with C-extensions, which depend on other cross-packages at build time or that needs patches to be applied), a `requirements-cross.txt` is being generated in background and added to the <u>consolidated</u> `requirements.txt` used at installation time.
+
 ## Pure-Python packages
 Rule of thumb is that most packages will only require (cross-)compiled wheels.  Although when building a `noarch` package or if a wheel doesn't compile properly in `crossenv` we then fallback to pure-python wheels.
 
@@ -46,10 +48,12 @@ PIP = $(WORK_DIR)/../../../native/python310/work-native/install/usr/local/bin/pi
 ```
 
 ## Packages with C-extensions
-1. It mandatory requires to add `BUILD_DEPENDS += cross/python310` to the SPKs Makefile.  This ensures that Python is (cross-)compiled and other requirements are setup correctly to create a `crossenv` that includes `pip`, `wheel`, `setuptools`, `cffi` and `cryptography` and `poetry`.  This crossenv is key to generate  (cross-)compiled wheels later-on in the build process;
-2. Add the requirement filename to the `WHEELS` variable in spk/Makefile.  We suggest using the default `requirements.txt` filename when there only are cross-compiled wheels OR always use `requirements-crossenv.txt` when there also is pure|abi3 wheels to be created. In order to create reproducible builds, all the required packages are frozen to a specific version (e.g. `mercurial==4.0.1`);
-3. spksrc will build a cross-compiled wheel using `pip` by **including** all the build flags and using the `crossenv` python interpreter along with the TC_ARCH toolchain;
-4. The resulting wheels and `requirements-crossenv.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging;
+It requires and does the following:
+1. Add `BUILD_DEPENDS += cross/python310` to the SPKs Makefile.  This ensures that Python is (cross-)compiled and other requirements are setup correctly to create a `crossenv` that includes `pip`, `wheel`, `setuptools`, `cffi` and `cryptography` and `poetry`.  This crossenv is key to generate  (cross-)compiled wheels later-on in the build process;
+2. Add the requirement filename to the `WHEELS` variable in spk/Makefile.  We suggest using the default `requirements.txt` filename when there only are cross-compiled wheels OR always use `requirements-crossenv.txt` when there also is pure|abi3 wheels to be created.
+3. In order to create reproducible builds, all the required packages are frozen to a specific version (e.g. `mercurial==4.0.1`);
+4. spksrc will build a (cross-)compiled wheel using `pip` by **including** all the build flags and using the `crossenv` python interpreter along with the TC_ARCH toolchain;
+5. The resulting wheels and `requirements-crossenv.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging;
 
 ## Packages with limited API/ABI
 There are managed exactly the same way as packages with C-extensions above with the exception of using a `requirements-abi3.txt` file.  The API/ABI limitation can be set with the PYTHON_LIMITED_API variable such as `PYTHON_LIMITED_API = cp35` (which will fallback to Python 3.5 API).
