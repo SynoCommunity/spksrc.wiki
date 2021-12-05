@@ -15,27 +15,31 @@ For spksrc specifically, we also define a fourth type of package that meat any o
 This type of package generally requires a new spksrc cross package to be created. Generally speaking, these packages will also require a (cross-)compiled Python to be available.
 
 # How does spksrc handle wheels?
-By default spksrc consider all packages to be of Python `crossenv` (cross-)compiled type thus allowing you to use any given name for the requirement file (although Python default normally is `requirements.txt`).
+By default spksrc <u>does not</u> include pure-python wheels but rather download them at installation time using `pip`. 
 
-Otherwise, spksrc uses 3x distinct requirement files to handle wheels:
+Otherwise, spksrc uses 3x distinct requirement files to handle wheels to be added to the `WHEELS` variable in the SPKs Makefile:
 - `requirements-crossenv.txt` is used for cross-compiled packages using python `crossenv`
 - `requirements-pure.txt` is user for pure-python packages
 - `requirements-abi3.txt` is for api/abi limited packages
 
-The package `requirements-crossenv|pure|abi3.txt` filename needs to be added to the `WHEELS` variable in the SPKs Makefile. In order to create reproducible builds, all the required packages should be frozen to a specific version (e.g. `docutils==0.17.1`).
+Any other given name will be treated as Python `crossenv` (cross-)compiled type (although Python default normally is `requirements.txt`).  This default behavior of (cross-)compiling using Python `crossenv` can be changed by setting `WHEEL_DEFAULT_PREFIX=pure` as needed.  In order to create reproducible builds, all the required packages should be frozen to a specific version (e.g. `docutils==0.17.1`).
 
 The general building steps are the following:
 1. spksrc will store a `requirements-crossenv|pure|abi3.txt` in `$(WORK_DIR)/wheelhouse`.
 2. From there it will compile each of the needed types of wheels and then store the original in `$(WORK_DIR)/wheelhouse`.
-3. Finally, spksrc it will rename the wheel so it always matches the `uname -m` of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging along with creating a consolidated `requirements.txt` that will include all wheels of any given type.  This is mainly useful for `arm` arches as they need to exactly refer to the device machine hardware name (`armv5tel`, `armv7`, `armv7l`, etc.)
+3. Finally, spksrc it will rename the wheel so it always matches the machine-name of the target DSM and copy to `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` for later packaging along with creating a <u>consolidated</u> `requirements.txt` that will include all wheels of any given type.  The renaming process is mandatory for `arm` arches as they need to exactly refer to the device machine hardware name (e.g. `armv5tel` and `armv7l`)
 
 ## Pure-Python packages
-Rule of thumb is that most packages will only require (cross-)compiled wheels.  Although when building a `noarch` package or if a wheel doesn't compile properly in `crossenv` we then fallback to pure-python wheels.  These are managed exactly the same way as packages with C-extensions below with the exception of using a `requirements-pure.txt` file.  This default behavior of (cross-)compiling using Python `crossenv` can be changed by setting `WHEEL_DEFAULT_PREFIX=pure` as needed.
+Rule of thumb is that most packages will only require (cross-)compiled wheels.  Although when building a `noarch` package or if a wheel doesn't compile properly in `crossenv` we then fallback to pure-python wheels.
 
-Using the `requirements-pure.txt` file, spksrc will create a pure-python wheel by **clearing** all the build flags and using the `native/python310` host Python interpreter.  The resulting wheels and `requirements-pure.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging.
+By default spksrc framework doesn't build the pure-python wheels but instead download them using `pip` at installation time on your NAS device.  As such, the `requirements-pure.txt` file is used to provide the list of wheels to be downloaded at installation time.
 
-For `noarch` packages (such as `beets` for example) it needs the following:
-1. It mandatory requires to add `BUILD_DEPENDS += native/python310` to the SPKs Makefile.  This ensures having a host native Python and that other requirements are met.
+If needed, it is possible to force building theses pure-python wheels by setting `WHEELS_PURE_PYTHON_PACKAGING_ENABLE = 1` in spk Makefile.  With that being set pure-python wheels become managed exactly the same way as packages with C-extensions below with the exception of using a `requirements-pure.txt` file.
+
+When building pure-python wheels using the `requirements-pure.txt` file, spksrc will **clear** all the build flags and use the `native/python310` host Python interpreter.  The resulting wheels and `requirements-pure.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging.
+
+For `noarch` packages it needs the following:
+1. Add `BUILD_DEPENDS += native/python310` to the SPKs Makefile.  This ensures having a host native Python and that other requirements are met.
 2. Define the location of `pip` to point towards native Python such as:
 ```
 PIP = $(WORK_DIR)/../../../native/python310/work-native/install/usr/local/bin/pip
