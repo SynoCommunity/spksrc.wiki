@@ -19,5 +19,28 @@ You can use the direct download or download with bittorrent protocol.
 5. Open the Content on your kiwix page - refresh page of pos. 2 and navigate into Project Gutenberg.
 
 
+## Hints
+
+If you don't want to use `ssh` to login into the diskstation, you can use an alternate approach.
+
+Create a script file with the command(s) you want to execute and make sure the file has unix line endings.
+To make the (error) output visible, redirect output to a text file.
+`job.sh`
+```
+#!/bin/bash
+
+kiwix-manage /volume1/kiwix-share/library.xml add /volume1/kiwix-share/gutenberg_de_all_2021-10.zim &> /volume1/kiwix-share/job.out.txt
+
+```
+
+To execute the script, open the `Control Panel` in your DiskStation and select `Task Scheduler`. Create a `Scheduled Task` with a `user defined script`. For manual execution select a Schedule running on a date in the past. In `Task Settings` under `Run command` define the user-defined script: `bash /volume1/kiwix-share/job.sh`.
+To execure your script just run the Task. Under `Action` - `View Result` you can see the `Current status`. Normal (0) stands for success. Otherwise you can find the error in job.out.txt.
+
+You can adjust the script and execute it as you want.
+
+To show the details of the library use the command:
+
+`kiwix-manage /volume1/kiwix-share/library.xml show &> /volume1/kiwix-share/job.out.txt`
+
 
 
