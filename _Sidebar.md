@@ -12,6 +12,7 @@
   - [Google Authenticator](Google-Authenticator-PAM)
   - [Home Assistant Core](FAQ-HomeAssistant)
   - [[Jellyfin]]
+  - [[Kiwix]]
   - [Mosh](FAQ-mosh)
   - [Mosquitto](FAQ-Mosquitto)
   - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
