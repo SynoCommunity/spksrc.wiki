@@ -12,6 +12,7 @@
 * [HAProxy](https://rawgit.com/SynoCommunity/spksrc/master/spk/haproxy/src/app/help/enu/index.html)
 * [Home Assistant](FAQ-HomeAssistant)
 * [[Jellyfin]]
+* [[Kiwix]]
 * [Mosh](FAQ-mosh)
 * [Mosquitto](FAQ-Mosquitto)
 * [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
