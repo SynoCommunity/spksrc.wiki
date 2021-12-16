@@ -40,4 +40,9 @@ For fingerprinting and resource updates the `Perl` package is required. [MIT]
 
 - [etherwake](https://linux.die.net/man/8/ether-wake) <br/> Generate and transmit a Wake-On-LAN (WOL) Magic Packet. [GPL]
 
+- telnet and whois from [inetutils](https://www.gnu.org/software/inetutils/) <br/> GNU network utilities. [GPLv3]
+
+- dig, mdig, delv and arpaname from [ISC](https://www.isc.org/) <br/> BIND (Berkeley Internet Name Domain) is a complete, highly portable implementation of the DNS (Domain Name System) protocol. [MPL 2.0]
+
+
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your system.
