@@ -21,6 +21,7 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 | FS3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	|
 | FS3400 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | FS3017 | Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
+| FS2500 | AMD Ryzen V1780B	| V1000	| v1000	| x86_64	|
 | FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | FS1018 | Intel Pentium D1508	| Broadwellnk	| broadwellnk	| x86_64	|
 ---
