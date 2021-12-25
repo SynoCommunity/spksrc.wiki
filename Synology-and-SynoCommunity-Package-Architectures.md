@@ -172,6 +172,26 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 | DS110+, DS210+, DS410	| Freescale MPC8533E	| Ppc853x	| ppc853x	| ppc	|
 | DS110j, DS210j, DS410j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
 ---
+### x09 Series [Latest DSM: 4.2-3259]
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS109+, DS209+II, DS409+, DS409RP+, DS509+	| Freescale MPC8533	| Ppc853x	| ppc853x	| ppc	|
+| DS209+	| Freescale MPC8241	| Ppc824x	| ppc824x	| ppc	|
+| DS109, DS209, DS409, DS409slim, RS409	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
+| DS109j, DS209j	| Freescale MPC8241	| Powerpc	| powerpc	| ppc	|
+---
+### x08 Series [Latest DSM: 4.0-2265]
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS408, RS408, RS408RP, DS508	| Freescale MPC8533	| Ppc854x	| ppc854x	| ppc	|
+| DS108j	| Freescale MPC8241	| Powerpc	| powerpc	| ppc	|
+---
+### x07 Series [Latest DSM: 3.1-1639]
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS107+, DS207+, CS407, RS407	| Marvell Feroceon 88f5281	| 88f5281	| 	| armv5	|
+| DS107, DS107e, DS207, CS407e	| Freescale MPC8241	| Powerpc	| 	| ppc	|
+---
 ### Router Models
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
