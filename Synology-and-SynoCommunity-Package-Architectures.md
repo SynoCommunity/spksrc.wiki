@@ -176,7 +176,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | RT2600ac	| Qualcomm IPQ8065	| ipq806x	| ipq806x	| armv7	|
 | RT1900ac	| Broadcom BCM58622	| northstarplus	| northstarplus	| armv7	|
 ---
-### Network Video Recorders
+### Network Video Recorder
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | DVA3221	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
@@ -184,7 +184,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | NVR1218	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
 | NVR216	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
 ---
-### Video Stations
+### VisualStation
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | VS960HD	| HiSilicon Hi3536	| hi3536	| 	| 	|
