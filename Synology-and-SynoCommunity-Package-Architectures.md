@@ -134,15 +134,15 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS214play	| Intel Atom CE5335	| Evansport	| evansport	| i686	|
 ---
 ### x13 Series
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
-| DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	|
-| DS213+, DS413	| Freescale P1022	| Qoriq	| qoriq	| ppc	|
-| DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	|
-| DS213j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	| Latest DSM	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
+| RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
+| DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 	|
+| DS213+, DS413	| Freescale P1022	| Qoriq	| qoriq	| ppc	| 6.2.4-25556 Update 2	|
+| DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	| 6.2.4-25556 Update 2	|
+| DS213j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 	|
 ---
-### x12 Series
+### x12 Series [Latest DSM: 6.2.4-25556 Update 2]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | DS3612xs, RS3412xs, RS3412RPxs	| Intel Core i3-2100	| Bromolow	| bromlow	| x86_64	|
@@ -152,7 +152,7 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS212j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
 | DS112j	| Marvell Kirkwood 88F6702	| 88f628x	| 88f6281	| armv5	|
 ---
-### x11 Series
+### x11 Series [Latest DSM: 6.2.4-25556 Update 2]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | DS3611xs, RS3411xs, RS3411RPxs	| Intel Core i3-2100	| Bromolow	| bromlow	| x86_64	|
@@ -161,13 +161,13 @@ The Generic Architecture may be used for Packages that do not depend on Kernel m
 | DS111, DS211, DS211+, DS411slim, DS411, RS411	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	|
 | DS211j, DS411j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
 ---
-### x10 Series
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	| Latest DSM Release	|
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
-| DS1010+, RS810+, RS810RP+	| Intel Atom D510	| X86	| x86	| x86_64	| 5.2-5967 Update 9	|
-| DS710+	| Intel Atom D410	| X86	| x86	| x86_64	| 5.2-5967 Update 9	|
-| DS110+, DS210+, DS410	| Freescale MPC8533E	| Ppc853x	| ppc853x	| ppc	| 5.2-5967 Update 9	|
-| DS110j, DS210j, DS410j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	| 5.2-5967 Update 9	|
+### x10 Series [Latest DSM: 5.2-5967 Update 9]
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS1010+, RS810+, RS810RP+	| Intel Atom D510	| X86	| x86	| x86_64	|
+| DS710+	| Intel Atom D410	| X86	| x86	| x86_64	|
+| DS110+, DS210+, DS410	| Freescale MPC8533E	| Ppc853x	| ppc853x	| ppc	|
+| DS110j, DS210j, DS410j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
 ---
 ### Routers
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
