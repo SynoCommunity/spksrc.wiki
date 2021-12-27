@@ -74,6 +74,20 @@ The building steps are such as:
 1. spksrc will (cross-)compile Python, then process `python-cc.mk`. Due to `include ../../mk/spksrc.python-wheel.mk`, spksrc creates a (cross-)compiled wheel.  Wheel building process is invoked using `python -c "import setuptools;...` call instead of using `pip` like it does for usual `crossenv` wheels.
 2. The resulting wheels and `requirements-cross.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging;
 
+## Advanced options
+It is possible to pass arguments to `pip` wheel building process by using the `WHEELS_BUILD_ARGS` variable such as:
+```
+WHEELS_BUILD_ARGS  = build_ext
+WHEELS_BUILD_ARGS += --disable-platform-guessing
+WHEELS_BUILD_ARGS += --enable-freetype
+WHEELS_BUILD_ARGS += --enable-jpeg
+WHEELS_BUILD_ARGS += --enable-zlib
+```
+Theses will get converted into `--global-option=build_ext --global-option=--disable-platform-guessing ...` and will be captured by `setup.py` in the build process.
+
+It is important to note that the usage of such extra argument is being captured by all wheels to be processed within that single `requirements-crossenv.txt` file.  While exceptional, these could have side effect on other cross-compiled wheels being processed during the batch mode.
+
+
 ## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
 - To include `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` in the SPK itself, add `rsc:share/wheelhouse` to the SPKs PLIST.
