@@ -77,15 +77,14 @@ The building steps are such as:
 ## Advanced options
 It is possible to pass arguments to `pip` wheel building process by using the `WHEELS_BUILD_ARGS` variable such as:
 ```
-WHEELS_BUILD_ARGS  = build_ext
+WHEELS_BUILD_ARGS  = [Pillow]
+WHEELS_BUILD_ARGS += build_ext
 WHEELS_BUILD_ARGS += --disable-platform-guessing
 WHEELS_BUILD_ARGS += --enable-freetype
 WHEELS_BUILD_ARGS += --enable-jpeg
 WHEELS_BUILD_ARGS += --enable-zlib
 ```
-Theses will get converted into `--global-option=build_ext --global-option=--disable-platform-guessing ...` and will be captured by `setup.py` in the build process.
-
-It is important to note that the usage of such extra argument is being captured by all wheels to be processed within that single `requirements-crossenv.txt` file.  While exceptional, these could have side effect on other cross-compiled wheels being processed during the batch mode.
+Theses will get converted into `--global-option=build_ext --global-option=--disable-platform-guessing ...` and will be captured by `setup.py` in the build process.  The first argument of the list in brackets `[...]` must match the wheel name (and is case sensitive).  The usage of such extra argument is being captured <u>only</u> by the wheel as specified as the first argument.  No other wheel builds are affected by it.
 
 
 ## Next steps
