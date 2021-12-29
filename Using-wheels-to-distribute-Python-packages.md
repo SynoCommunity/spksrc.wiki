@@ -75,6 +75,7 @@ The building steps are such as:
 2. The resulting wheels and `requirements-cross.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging;
 
 ## Advanced options
+### pip arguments
 It is possible to pass arguments to `pip` wheel building process by using the `WHEELS_BUILD_ARGS` variable such as:
 ```
 WHEELS_BUILD_ARGS  = [Pillow]
@@ -86,6 +87,12 @@ WHEELS_BUILD_ARGS += --enable-zlib
 ```
 Theses will get converted into `--global-option=build_ext --global-option=--disable-platform-guessing ...` and will be captured by `setup.py` in the build process.  The first argument of the list in brackets `[...]` must match the wheel name (and is case sensitive).  The usage of such extra argument is being captured <u>only</u> by the wheel as specified as the first argument.  No other wheel builds are affected by it.
 
+### build FLAGS
+It is also possible to pass extra `CFLAGS`, `LDFLAGS`, `CPPFLAGS` and `CXXFLAGS` to the `pip` build cross-compiling environment.  It is done similarly to pip arguments above such as:
+```
+WHEELS_CPPFLAGS = [numpy] -std=c++0x
+```
+The first argument of the list in brackets `[...]` must match the wheel name (and is case sensitive).  The remaining arguments will be added to the default FLAG environment variable when calling `pip` for the cross-compiling build <u>only</u> for that specific wheel.
 
 ## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
