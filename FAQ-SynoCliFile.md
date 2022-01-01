@@ -44,5 +44,8 @@ regex pattern. [public domain/Unlicense]
 
 - [exa](https://the.exa.website/) <br/> A modern replacement for `ls`. [MIT]
 
-As requirement, [enable SSH service](FAQ-ssh) to gain access to your
+- [jupp](http://www.mirbsd.org/jupp.htm) <br/>text editor jupp comes with the editor flavours known from joe, specifically, jmacs, joe, jpico, jstar, and rjoe. [GPLv1]
+
+
+As **requirement**, [enable SSH service](FAQ-ssh) to gain access to your
 system.
