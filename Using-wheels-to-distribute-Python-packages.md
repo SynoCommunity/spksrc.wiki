@@ -94,6 +94,15 @@ WHEELS_CPPFLAGS = [numpy] -std=c++0x
 ```
 The first argument of the list in brackets `[...]` must match the wheel name (and is case sensitive).  The remaining arguments will be added to the default FLAG environment variable when calling `pip` for the cross-compiling build <u>only</u> for that specific wheel.
 
+### Non-PyPi requirement source
+It is possible to use non-PyPi URL such as github to download and install wheels.  More information available: https://pip.pypa.io/en/stable/topics/vcs-support/
+
+In order for wheels to be installed properly at destination you must also specify the version that the resulting wheel will have as suffix to the `egg=` portion of the URL such as:
+```
+git+https://github.com/wiseman/py-webrtcvad@3bd761332a9404f5c9276105070ee814c4428342#egg=webrtcvad==2.0.10
+```
+When building the final package which will be including the various wheels, the resulting `requirement.txt` file will be post-processed such as it will remove the URL prefix leaving only the wheel `wheel_name==version` such as `webrtcvad==2.0.10`.  This will allow `pip` to look for such wheel version on file when processing wheels at installation time on the NAS.
+
 ## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
 - To include `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` in the SPK itself, add `rsc:share/wheelhouse` to the SPKs PLIST.
