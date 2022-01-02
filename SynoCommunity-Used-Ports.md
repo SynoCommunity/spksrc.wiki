@@ -17,7 +17,6 @@ Bicbucstriim | 80 | /bbs
 COPS | 80 | /cops
 Fengoffice | 80 | /fengoffice
 Full-text-rss | 80 | /full-text-rss
-Git-server | 80 | /gitweb/gitweb.cgi
 Horde | 80 | /horde
 Jappix | 80 | /jappix
 MantisBT | 80 | /mantisbt
@@ -88,6 +87,7 @@ Flexget | 8290
 Shairport Sync | tcp/8303, udp/8304-8313
 Radarr | tcp/8310
 [Syncthing](https://docs.syncthing.net/users/firewall.html) | tcp/8384 (http gui), tcp/22000, udp/21027
+Gitea | 8418
 Demoservice | 8888
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
