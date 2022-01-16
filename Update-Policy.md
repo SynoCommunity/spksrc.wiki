@@ -36,11 +36,11 @@ Here are known troubles detected when updating package and their dependencies:
 * `openssl` 1.1 breaks API compatibility preventing `rtmpdump` to compile,
   requirement for `ffmpeg`
 
-* `fontconfig` 2.12.91 requires `itstool` even with `--disable-docs` switch
+* ~~`fontconfig` 2.12.91 requires `itstool` even with `--disable-docs` switch~~ (no issue with `fontconfig` 2.13.1)
 
 * `x265` 2.6 `cmake` command fails unexpectedly
 
-* `libvpx` 1.7.0 no longer support ppc architecture
+* `libvpx` 1.7.0 no longer supports ppc architectures
 
 * `chromaprint` 1.4.x no longer builds for `88f6281` because of toolchain GCC version
 
