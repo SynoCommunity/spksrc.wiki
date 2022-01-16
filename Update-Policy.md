@@ -164,7 +164,7 @@ packages specific for DSM 5.2:
 make arch-qoriq-5.2 arch-x64-5.2 arch-evansport-5.2 arch-88f6281-5.2
 ```
 
-Apply test process either on DSM 5.2 XPEnology except if you still runs DSM 5.2
+Apply test process either on DSM 5.2 XPEnology except if you still run DSM 5.2
 on some devices.
 
 Publish without parallelization:
