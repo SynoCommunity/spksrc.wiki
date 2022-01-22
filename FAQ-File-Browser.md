@@ -1,4 +1,4 @@
-# SynoCommunity Filw Browser package specific FAQ
+# SynoCommunity File Browser package specific FAQ
 
 A file browser for the file system.
 
