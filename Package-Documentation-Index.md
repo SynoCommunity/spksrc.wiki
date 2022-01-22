@@ -6,6 +6,7 @@
 * [Duplicity](Duplicity)
 * [DNSCrypt-proxy](FAQ-dnscrypt-proxy)
 * [FFmpeg](FAQ-FFmpeg)
+* [File Browser](FAQ-File-Browser)
 * [Firefox Sync Server 1.5](Firefox-Sync-Server-1.5)
 * [Gentoo Chroot](https://rawgit.com/SynoCommunity/spksrc/master/spk/gentoo-chroot/src/app/help/enu/index.html)
 * [Google Authenticator](Google-Authenticator-PAM)
