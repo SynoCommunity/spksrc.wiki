@@ -46,6 +46,9 @@ regex pattern. [public domain/Unlicense]
 
 - [jupp](http://www.mirbsd.org/jupp.htm) <br/>text editor jupp comes with the editor flavours known from joe, specifically, jmacs, joe, jpico, jstar, and rjoe. [GPLv1]
 
+- [nnn](https://github.com/jarun/nnn) <br/>nnn (n³) is a full-featured terminal file manager. [2-clause BSD]
+
+---
 
 As **requirement**, [enable SSH service](FAQ-ssh) to gain access to your
 system.
