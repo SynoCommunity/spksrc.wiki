@@ -4,7 +4,7 @@ FFmpeg provides a set of command line tools to process audio and video media
 files.
 
 Commands accessible from `/usr/local/ffmpeg/bin` and libraries are required by
-other packages. (In DSM 7.0 its located in /volume1/\@appstore/ffmpeg/bin) 
+other packages. (In DSM 7.0 its located in `/volume1/\@appstore/ffmpeg/bin`) 
 
 Reference documentation: https://www.ffmpeg.org/documentation.html
 
