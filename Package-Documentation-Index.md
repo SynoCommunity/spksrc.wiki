@@ -20,9 +20,9 @@
 * [[SaltStack]]
 * [SickBeard-custom](FAQ-SickBeard-custom)
 * [Subliminal](https://rawgit.com/SynoCommunity/spksrc/master/spk/subliminal/src/app/help/enu/index.html)
-* [Synology synogear "Diagnosis Tool"](FAQ-synogear)
 * SynoCommunity CLI packages
   * [SynoCli Disk](FAQ-SynoCliDisk)
   * [SynoCli File](FAQ-SynoCliFile)
   * [SynoCli Monitor](FAQ-SynoCliMonitor)
   * [SynoCli Network](FAQ-SynoCliNet)
+* [Synology synogear "Diagnosis Tool"](FAQ-synogear)
