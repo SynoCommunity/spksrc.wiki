@@ -4,8 +4,6 @@ Variable name|Explanation|Example
 -----------------------|-----------|----
 `PUBLISH_URL`||
 `PUBLISH_API_KEY`||
-`MAINTAINER`||
-`MAINTAINER_URL`| deprecated |
 `DISTRIBUTOR`||
 `DISTRIBUTOR_URL`||
 `PUBLISH_URL`||
