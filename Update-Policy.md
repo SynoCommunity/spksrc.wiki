@@ -125,7 +125,6 @@ In order to publish packages online you need a `local.mk` configuration file.  T
 PUBLISH_URL=https://api.synocommunity.com
 PUBLISH_API_KEY=<MYKEY>
 MAINTAINER?=
-MAINTAINER_URL?=
 DISTRIBUTOR=SynoCommunity
 DISTRIBUTOR_URL=https://synocommunity.com/
 REPORT_URL=https://github.com/SynoCommunity/spksrc/issues
