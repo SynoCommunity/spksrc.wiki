@@ -5,7 +5,7 @@ Variable name|Explanation|Example
 `PUBLISH_URL`||
 `PUBLISH_API_KEY`||
 `MAINTAINER`||
-`MAINTAINER_URL`||
+`MAINTAINER_URL`| deprecated |
 `DISTRIBUTOR`||
 `DISTRIBUTOR_URL`||
 `PUBLISH_URL`||
@@ -75,7 +75,8 @@ Variable name|Explanation|Example
 `FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
 `OS_MIN_VERS`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VERS = 6.2-23739`
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
-`MAINTAINER`|The creator of the package or current maintainer. Please use a github username.|`MAINTAINER = Diaoul`
+`MAINTAINER`|The creator of the package or current maintainer. Please use a github username. If you don't use a github username, you must define the `MAINTAINER_URL` |`MAINTAINER = Diaoul`
+`MAINTAINER_URL`| URL of the creator or maintainer of the package. If the `MAINTAINER` is a valid github user the `MAINTAINER_URL` is evaluated to the github user account. If the `MAINTAINER` is not a github user, you sould define a valid URL. |`MAINTAINER_URL = https://gihub.com/synocommunity`
 `DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Double quotes must be escaped by backslash. |`DESCRIPTION = "It's a \"great\" package"`, `DESCRIPTION_FRE = "C'est un \"super\" package (in French)"`
 `ADMIN_PORT`|Port for web based management interface of package. For new packages please choose a free port and update the list [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports) |`ADMIN_PORT = 9091`
 `ADMIN_PROTOCOL`|Protocol for web based management interface. Optional|`ADMIN_PROTOCOL = http`
