@@ -11,3 +11,6 @@ The `synocli-disk` package provides some disk related tools to advanced Linux us
 - [ddrescue](http://www.gnu.org/software/ddrescue/) <br/>GNU ddrescue is a data recovery tool. It copies data from one file or block device (hard disc, cdrom, etc) to another, trying hard to rescue data in case of read errors. [GNU GPL]
 - [duf](https://github.com/muesli/duf) <br/> Disk Usage/Free Utility - a better 'df' alternative. [MIT]
 - [gdu](https://github.com/dundee/gdu) <br/> Fast disk usage analyzer with console interface written in Go. [MIT]
+- [dua](https://lib.rs/crates/dua-cli) <br/> A tool to conveniently learn about the disk usage of directories, fast! [MIT]
+- [dutree](https://ownyourbits.com/2018/03/25/analyze-disk-usage-with-dutree/) <br/> A tool to analyze file system usage written in Rust. [GPLv3]
+- [tdu](https://github.com/josephpaul0/tdu) <br/> Top Disk Usage. You want to know what is using all your disk space? This command-line tool estimates the disk space occupied by all files in a given path. It displays a sorted list of the biggest items. The estimation method is similar to the 'du -skx' command from GNU Coreutils package. [GPLv2]
