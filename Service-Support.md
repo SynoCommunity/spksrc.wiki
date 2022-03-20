@@ -26,6 +26,7 @@ possibility to adapt default behavior thanks to hooks as shell functions.
 - Share folder creation based on wizard variable (`SERVICE_WIZARD_SHARE`)
 - Group creation for managing access to share folder (`SERVICE_WIZARD_GROUP`)
 - Service port (`SERVICE_PORT`) configuration for firewall and DSM shortcut
+- TLS certificate (`SERVICE_CERT`) integration with DSM's certificate management
 - Logging support in both `installer` and `start-stop-status` script
 - Hooks in package specific script (`SERVICE_SETUP`)
 - A specific `start-stop-status` script is provided for package with `STARTABLE=no`
@@ -123,6 +124,26 @@ If that default behaviour do not suit your need (for instance to declare two
 ports), provide a package specific file relative path as `FWPORTS`
 variable. File is then copied as `conf/resource/SPK_NAME.sc` and handled by
 `installer` script as standard one.
+
+
+#### Worker: service configuration for managed certificates integration
+
+**This feature is reverse-engineered and undocumented in Synology's Package
+Developer Guide. Starting with DSM 7.0, packages using it even fail to install
+because they are using a function intended "only for Synology packages".
+Therefore, this functionality is ignored when building a DSM >= 7.0 package.**
+
+A configuration block is added to `conf/resource` if `SERVICE_CERT` is provided
+in the Makefile. The value must be one of the service names defined in the
+`FWPORTS` file, or the generated equivalent.
+
+When a new certificate is assigned to the service by DSM (user change or
+renewal), DSM can execute a script to cause the service to reload its
+certificate. Such a script is service-specific and needs to be provided for
+each package individually. The path given in the Makefile as
+`SERVICE_CERT_RELOAD` is relative to the package directory layout after
+installation, so you need copy it to the `STAGING_DIR` in an `*_extra_install`
+target as appropriate.
 
 
 ### Scripts
