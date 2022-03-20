@@ -97,6 +97,8 @@ Variable name|Explanation|Example
 `NO_SERVICE_SHORTCUT`|Prevents DSM shortcut generation if set, when `SERVICE_PORT` does not provide http|`NO_SERVICE_SHORTCUT = true`
 `SERVICE_WIZARD_SHARE`|Variable name from wizard which holds service storage on Shared Folder|`SERVICE_WIZARD_SHARE = wizard_share`
 `SERVICE_WIZARD_GROUP`|Variable name from wizard which holds group name which controls service permissions to files on Shared Folder|`SERVICE_WIZARD_GROUP = wizard_group`
+`SERVICE_CERT`|Configure DSM certificate management for this service name from the firewall config file (*.sc). If several services are defined, only one can be picked here.|`SERVICE_CERT = syncthing_webui`
+`SERVICE_CERT_RELOAD`|Package-relative path to a script for reloading the service after certificate changes|`SERVICE_CERT_RELOAD = tools/ca_reloader.sh`
 `SERVICE_COMMAND`|Service complete command line to fork with [generic service support](Service-Support)|`SERVICE_COMMAND = $${SYNOPKG_PKGDEST}/bin/myservice --port $${SERVICE_PORT}`
 `SERVICE_EXE` _(deprecated)_ |Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)<br>Deprecated as not supported with DSM 7.|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
 `SERVICE_OPTIONS`|Process options for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_OPTIONS = --configuration $${SYNOPKG_PKGDEST}/var/myservice.conf --port $${SERVICE_PORT}`
