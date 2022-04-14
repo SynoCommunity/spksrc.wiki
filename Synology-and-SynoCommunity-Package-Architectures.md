@@ -189,8 +189,13 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 ### x07 Series [Latest DSM: 3.1-1639]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	|
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| DS107+, DS207+, CS407, RS407	| Marvell Feroceon 88f5281	| 88f5281	| 	| armv5	|
-| DS107, DS107e, DS207, CS407e	| Freescale MPC8241	| Powerpc	| 	| ppc	|
+| DS107+, DS207+, CS407, RS407	| Marvell Feroceon 88f5281	| 88f5281	| 88f5281	| armv5	|
+| DS107, DS107e, DS207, CS407e	| Freescale MPC8241	| Powerpc	| powerpc	| ppc	|
+---
+### USB Station [Latest DSM: 3.2-1983]
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| USB Station 2	| Marvel Kirkwood 88F6180	| 88f6180	| 88f6180	| armv5	|
 ---
 ### Router Models
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
