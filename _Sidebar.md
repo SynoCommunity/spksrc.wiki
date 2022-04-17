@@ -15,6 +15,7 @@
   - [[Kiwix]]
   - [Mosh](FAQ-mosh)
   - [Mosquitto](FAQ-Mosquitto)
+  - [[Node-Exporter]]
   - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
   - [[SaltStack]]
   - [SickBeard Custom](FAQ-SickBeard-custom)
