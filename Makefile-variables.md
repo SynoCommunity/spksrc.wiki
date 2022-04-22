@@ -34,8 +34,9 @@ Variable name|Explanation|Example
 `KERNEL_ROOT`|Root directory of the kernel source tree.<br>Enabled when `REQUIRE_KERNEL = 1`|`spksrc/cross/<app>/work-<arch>-<v>/linux`
 `REQUIRE_KERNEL`|The build process will prepare corresponding DSM kernel for module building. |`REQUIRE_KERNEL = 1`
 `REQUIRE_TOOLKIT`|The build process will download and extract the corresponding DSM development toolkit. |`REQUIRE_TOOLKIT = 1`
-`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.2`
-`REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
+`REQUIRED_MIN_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_MIN_DSM = 5.2`
+`REQUIRED_MAX_DSM`|The build process will exit when a higher than DSM toolchain version is used. Used for DSM archs only. |`REQUIRED_MAX_DSM = 6.999` to disable build for DSM >= 7
+`REQUIRED_MIN_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_MIN_SRM = 1.2`
 `PKG_DIST_NAME`|The name of the source file to download. When this name does not contain the package name add a definition for PKG_DIST_FILE | `PKG_DIST_NAME = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
 `PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_NAME = v$(PKG_VERS).$(PKG_EXT)` <br/> `PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
 `PKG_DIST_ARCH` `PKG_DIST_ARCH_LIST`| For packages that have arch specific source files. Use `PKG_DIST_ARCH` in the definition of `PKG_DIST_NAME` and define a list of all dist archs with `PKG_DIST_ARCH_LIST`. As example see cross/libstd++ | `PKG_DIST_NAME = $(PKG_NAME).master.$(PKG_VERS).linux-core-$(PKG_DIST_ARCH).$(PKG_EXT)` <br/> `PKG_DIST_ARCH_LIST = x64 arm arm64`
@@ -68,8 +69,9 @@ Variable name|Explanation|Example
 `DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
 `WHEELS`|See [Using Python wheels](Using-wheels-to-distribute-Python-packages)|`WHEELS = src/requirements.txt`
 `SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python3>=3.7.7-15:gnupg>=2.1.6"`
-`REQUIRED_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_DSM = 5.0`
-`REQUIRED_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_SRM = 1.2`
+`REQUIRED_MIN_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_MIN_DSM = 5.2`
+`REQUIRED_MAX_DSM`|The build process will exit when a higher than DSM toolchain version is used. Used for DSM archs only. |`REQUIRED_MAX_DSM = 6.999` to disable build for DSM >= 7
+`REQUIRED_MIN_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_MIN_SRM = 1.2`
 `FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
 `OS_MIN_VERS`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VERS = 6.2-23739`
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
