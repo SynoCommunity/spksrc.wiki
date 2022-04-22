@@ -78,7 +78,7 @@ Variable name|Explanation|Example
 `MAINTAINER`|The creator of the package or current maintainer. Please use a github username. If you don't use a github username, you must define the `MAINTAINER_URL` |`MAINTAINER = Diaoul`
 `MAINTAINER_URL`| URL of the creator or maintainer of the package. If the `MAINTAINER` is a valid github user the `MAINTAINER_URL` is evaluated to the github user account. If the `MAINTAINER` is not a github user, you sould define a valid URL. |`MAINTAINER_URL = https://gihub.com/synocommunity`
 `DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Double quotes must be escaped by backslash. |`DESCRIPTION = "It's a \"great\" package"`, `DESCRIPTION_FRE = "C'est un \"super\" package (in French)"`
-`ADMIN_PORT`|Port for web based management interface of package. For new packages please choose a free port and update the list [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports) |`ADMIN_PORT = 9091`
+`ADMIN_PORT`|Port for web based management interface of package. Used to create a link in DSM package center. Required only if `SERVICE_PORT` is not defined or different. Another use case is to define `ADMIN_PORT = $(SERVICE_PORT)` together with `NO_SERVICE_SHORTCUT = true` to get the web interface in the DSM package center but not in the DSM UI. |`ADMIN_PORT = 9091`
 `ADMIN_PROTOCOL`|Protocol for web based management interface. Optional|`ADMIN_PROTOCOL = http`
 `ADMIN_URL`|URL context for web based management interface. Optional|`ADMIN_URL = /`
 `RELOAD_UI`| obsolete, not documented by synology |
@@ -91,12 +91,12 @@ Variable name|Explanation|Example
 `STARTABLE`|**Required**. Declares if package starts a service|`STARTABLE = no`
 `SERVICE_USER`|Runtime user account for [generic service support](Service-Support). `auto` is recommended|`SERVICE_USER=auto`
 `SERVICE_SETUP`|Shell script functions and variables for package [specific installation or service startup/stop process](Service-Support). Is not DSM `start-stop-status` script. When ever possible prefere `SERVICE_SETUP` over `SSS_SCRIPT` and `INSTALLER_SCRIPT`.|`SERVICE_SETUP = src/service-setup.sh`
-`SERVICE_PORT`|TCP port of [generic service support](Service-Support) for firewall and DSM shortcut. May be identical to `ADMIN_PORT`|`SERVICE_PORT = $(ADMIN_PORT)`
+`SERVICE_PORT`|TCP port of [generic service support](Service-Support) for firewall and DSM UI shortcut. For new packages please choose a free port and update the list [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports)|`SERVICE_PORT = 8080`
 `SERVICE_PORT_TITLE`|Protocol name for firewall interface. Default is package name|`SERVICE_PORT_TITLE=imaps`
 `SERVICE_PORT_PROTOCOL`|Protocol for DSM shortcut. Default is `http`|`SERVICE_PORT_PROTOCOL=https`
 `SERVICE_PORT_URL`|URL context path to access application from DSM shortcut. Default is `/`|`SERVICE_PORT_URL=/myapp`
 `SERVICE_PORT_ALL_USERS`|Grant access to DSM shortcut for all users. Default is `true`|`SERVICE_PORT_ALL_USERS = true`
-`NO_SERVICE_SHORTCUT`|Prevents DSM shortcut generation if set, when `SERVICE_PORT` does not provide http|`NO_SERVICE_SHORTCUT = true`
+`NO_SERVICE_SHORTCUT`|Prevents DSM UI shortcut generation if set, when `SERVICE_PORT` does not provide http or should not be visible in DSM UI. |`NO_SERVICE_SHORTCUT = true`
 `SERVICE_WIZARD_SHARE`|Variable name from wizard which holds service storage on Shared Folder|`SERVICE_WIZARD_SHARE = wizard_share`
 `SERVICE_WIZARD_GROUP`|Variable name from wizard which holds group name which controls service permissions to files on Shared Folder|`SERVICE_WIZARD_GROUP = wizard_group`
 `SERVICE_CERT`|Configure DSM certificate management for this service name from the firewall config file (*.sc). If several services are defined, only one can be picked here.|`SERVICE_CERT = syncthing_webui`
