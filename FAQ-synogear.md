@@ -23,25 +23,184 @@ So go on with initial setup:
 
 ## Available tools
 
-Still as `root`, invoke:
+Still as `root`, invoke: `synogear list`
 
 ```
-# synogear list
 All tools:
-addr2name	iftop	   nethogs	      pstree	     sockstat	       traceroute6
-arping		iostat	   nfsiostat-sysstat  pwdx	     speedtest-cli.py  tracert6
-ash		iotop	   nmap		      rarpd	     strace	       uptime
-bash		iperf	   nping	      rdisc	     sysctl	       vmstat
-cifsiostat	iperf3	   nslookup	      rdisc6	     sysstat	       w
-clockdiff	kill	   perf-check.py      rltraceroute6  tcpdump	       watch
-dig		killall    pgrep	      sa1	     tcpdump_wrapper   zblacklist
-domain_test.sh	ldd	   pidof	      sa2	     tcpspray	       zmap
-file		lsof	   pidstat	      sadc	     tcpspray6	       ztee
-fix_idmap.sh	ltrace	   ping		      sadf	     tcptraceroute6
-free		mpstat	   ping6	      sar	     telnet
-gcore		name2addr  pkill	      sh	     tload
-gdb		ncat	   pmap		      sid2ugid.sh    top
-gdbserver	ndisc6	   ps		      slabtop	     tracepath
+addr2line
+addr2name
+ar
+arping
+as
+autojump
+capsh
+c++filt
+cifsiostat
+clockdiff
+dig
+domain_test.sh
+elfedit
+eu-addr2line
+eu-ar
+eu-elfcmp
+eu-elfcompress
+eu-elflint
+eu-findtextrel
+eu-make-debug-archive
+eu-nm
+eu-objdump
+eu-ranlib
+eu-readelf
+eu-size
+eu-stack
+eu-strings
+eu-strip
+eu-unstrip
+file
+fio
+fix_idmap.sh
+free
+gcore
+gdb
+gdbserver
+getcap
+getpcaps
+gprof
+iftop
+iostat
+iotop
+iperf
+iperf3
+kill
+killall
+ld
+ld.bfd
+ldd
+log-analyzer.sh
+lsof
+ltrace
+mpstat
+name2addr
+ncat
+ndisc6
+nethogs
+nm
+nmap
+nping
+nslookup
+objcopy
+objdump
+perf-check.py
+pgrep
+pidof
+pidstat
+ping
+ping6
+pkill
+pmap
+ps
+pstree
+pwdx
+ranlib
+rarpd
+rdisc
+rdisc6
+readelf
+rltraceroute6
+run
+sa1
+sa2
+sadc
+sadf
+sar
+setcap
+sid2ugid.sh
+size
+slabtop
+sockstat
+speedtest-cli.py
+strace
+strings
+strip
+sysctl
+sysstat
+tcpdump_wrapper
+tcpspray
+tcpspray6
+tcptraceroute6
+telnet
+tload
+tmux
+top
+tracepath
+traceroute6
+tracert6
+uptime
+vmstat
+w
+watch
+zblacklist
+zmap
+ztee
+```
+
+On DSM 7, synogear list shows this tools:
+```
+All tools:
+autojump
+autojump_match.py
+cifsiostat
+domain_test.sh
+file
+fio
+fix_idmap.sh
+free
+iftop
+iostat
+iotop
+iperf3
+kill
+log-analyzer.sh
+lsof
+mpstat
+ncat
+nethogs
+nmap
+nping
+nslookup
+nsupdate
+perf-check.py
+pgrep
+pidof
+pidstat
+pkill
+pmap
+ps
+pwdx
+sa1
+sa2
+sadc
+sadf
+sar
+sid2ugid.sh
+slabtop
+sockstat
+speedtest-cli.py
+sysctl
+sysstat
+tcpdump
+tcpdump_wrapper
+telnet
+tload
+tmux
+top
+uptime
+vmstat
+w
+watch
+zblacklist
+zmap
+ztee
 ```
 
 ## Usage
