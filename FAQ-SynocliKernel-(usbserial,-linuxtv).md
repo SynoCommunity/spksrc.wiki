@@ -1,11 +1,43 @@
 # SynoCommunity packages Kernel specific FAQ
 
-## Packaging
+## Packages
 ### `synocli-kernel`
-A package called `synocli-kernel` provides lower-level USB helpers and scripts to help upon module loading and unloading.  This package should normally be a hard dependency to any other kernel module related package.  To do so in `spk/<package>/Makefile` should include `SPK_DEPENDS = synocli-kernel` variable.
+A package called `synocli-kernel` provides lower-level USB helpers and scripts to help upon module loading and unloading.  This package should normally be a hard dependency to any other kernel module related package.  To do so in `spk/<package>/Makefile` should include `SPK_DEPENDS = synocli-kernel` variable.  Module loading helper script can be called with `--help --verbose` in order to get additional details:
+```
+./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x --help --verbose
+                     ./synocli-kernelmodule.sh (verbose)
+              SynoCommunity kernel driver package name (SPK) [synokernel-usbserial]
+                  SynoCommunity configuration file (SPK_CFG) [synokernel-usbserial.cfg]
+             SynoCommunity configuration path (SPK_CFG_PATH) [/var/packages/synokernel-usbserial/target/etc]
+            SynoCommunity configuration option (SPK_CFG_OPT) [ch341,cp210x]
+                                    Synology NAS arch (ARCH) [apollolake]
+                          Synology DSM version (DSM_VERSION) [6.2.4]
+                               Running kernel version (KVER) [4.4.59+]
+           Module action insmod|rmmod|reload|status (ACTION) []
+                                 Kernel modules path (MPATH) [/var/packages/synokernel-usbserial/target/lib/modules]
+                            Full kernel modules path (KPATH) [/var/packages/synokernel-usbserial/target/lib/modules/apollolake-6.2.4/4.4.59+]
+                                Device firmware path (FPATH) [/var/packages/synokernel-usbserial/target/lib/firmware]
+                               Kernel objects list (KO_LIST) [usbserial ch341 cp210x]
+                             Kernel objects found (KO_FOUND) [/drivers/usb/serial/usbserial.ko /drivers/usb/serial/ch341.ko /drivers/usb/serial/cp210x.ko]
+
+   Usage : ./synocli-kernelmodule.sh [-s|--spk <package>] [<insmod|rmmod|reload|status>] module1.ko module2.ko ...
+          Optional : [-c|--config <file>:<option>]
+
+                 [-s|--spk <package>] :  SynoCommunity package name containing kernel modules
+       [<insmod|rmmod|reload|status>] :  Action to be performed
+                          [-h|--help] :  Print this help
+                       [-v|--verbose] :  Verbose mode
+
+           Examples :
+                     ./synocli-kernelmodule.sh --spk synokernel-cdrom --verbose cdrom sr_mod status
+                     ./synocli-kernelmodule.sh --spk synokernel-cdrom --config synokernel-cdrom.cfg:default status
+                     ./synocli-kernelmodule.sh --spk synokernel-usbserial --verbose usbserial ch341 cp210x status
+                     ./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x status
+```
+
 
 ### `synokernel-cdrom`
-This is a basic simple kernel module package that can used as example.  It provides `cdrom.ko` and `sr_mod.ko` that can be use to connect USB based CD-ROM to your NAS using the `synocli-kernel` helper script such as:
+This is a basic simple kernel module package that can used as example.  It provides `cdrom.ko` and `sr_mod.ko` kernel modules that can be used to connect USB based CD-ROM to your NAS using the `synocli-kernel` helper script such as:
 ```
 ./synocli-kernelmodule.sh --spk synokernel-cdrom --config synokernel-cdrom.cfg:default insmod
 ```
@@ -23,7 +55,7 @@ This is a basic simple kernel module package that can used as example.  It provi
 ```
 Unloading the module using:
 ```
-./synocli-kernelmodule.sh --spk synokernel-cdrom --config synokernel-cdrom.cfg:default rmsmod
+./synocli-kernelmodule.sh --spk synokernel-cdrom --config synokernel-cdrom.cfg:default rmmod
 ```
 Will produce following output to `dmesg`:
 ```
@@ -31,7 +63,30 @@ Will produce following output to `dmesg`:
 ```
 
 ### `synokernel-usbserial`
-This is a basic simple kernel module package that can used as example as all its dependencies are within the kernel itself (e.g. it does not refers to any `cross/*`, i.e. `DEPENDS =` variable is kept empty).
+This relatively simple kernel module package also includes `udev` rules to get access to the needed device file with proper permissions.  It provides `usbserial.ko`, `ch341.ko`, `cp210x.ko`, `pl2303.ko`, `ti_usb3410_5052.ko` and `ftdi_sio.ko` kernel modules that can be used to connect a USB-Serial adapter.  `synocli-kernel` helper script can be used such as:
+```
+./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x insmod
+```
+`dmesg` output should provide something similar to:
+```
+[3994283.661384] usbcore: registered new interface driver usbserial
+[3994283.695707] usbcore: registered new interface driver ch341
+[3994283.702615] usbserial: USB Serial support registered for ch341-uart
+[3994283.731617] usbcore: registered new interface driver cp210x
+[3994283.738064] usbserial: USB Serial support registered for cp210x
+```
+Unloading the module using:
+```
+./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x rmmod
+```
+Will produce following output to `dmesg`:
+```
+[3994653.045224] usbserial: USB Serial deregistering driver cp210x
+[3994653.052259] usbcore: deregistering interface driver cp210x
+[3994653.080559] usbserial: USB Serial deregistering driver ch341-uart
+[3994653.087806] usbcore: deregistering interface driver ch341
+[3994653.113854] usbcore: deregistering interface driver usbserial
+```
 
 ### `synokernel-linuxtv`
 This package applies https://linuxtv.org/ media-tree backport code over Synology's kernel source code in order to produce updated USB DVB driver modules.  This allows compatibility with newer USB DVB devices with recent Synology NAS (more information below).
