@@ -4,8 +4,34 @@
 ### `synocli-kernel`
 A package called `synocli-kernel` provides lower-level USB helpers and scripts to help upon module loading and unloading.  This package should normally be a hard dependency to any other kernel module related package.  To do so in `spk/<package>/Makefile` should include `SPK_DEPENDS = synocli-kernel` variable.
 
+### `synokernel-cdrom`
+This is a basic simple kernel module package that can used as example.  It provides `cdrom.ko` and `sr_mod.ko` that can be use to connect USB based CD-ROM to your NAS using the `synocli-kernel` helper script such as:
+```
+./synocli-kernelmodule.sh --spk synokernel-cdrom --config synokernel-cdrom.cfg:default insmod
+```
+`dmesg` output should provide something similar to:
+```
+[3553418.051365] usb 2-1: new SuperSpeed USB device number 2 using xhci_hcd
+[3553418.069471] usb 2-1: LPM exit latency is zeroed, disabling LPM.
+[3553418.077353] usb-storage 2-1:1.0: USB Mass Storage device detected
+[3553418.084541] scsi host6: usb-storage 2-1:1.0
+[3553419.104008] scsi 6:0:0:0: CD-ROM            PIONEER  BD-RW   BDR-XD05         3.01 PQ: 0 ANSI: 0
+[3553419.114808] scsi 6:0:0:0: Attached scsi generic sg5 type 5
+[3790953.029269] sr 6:0:0:0: [sr0] scsi3-mmc drive: 62x/62x writer dvd-ram cd/rw xa/form2 cdda tray
+[3790953.039237] cdrom: Uniform CD-ROM driver Revision: 3.20
+[3790953.045785] sr 6:0:0:0: Attached scsi CD-ROM sr0
+```
+Unloading the module using:
+```
+./synocli-kernelmodule.sh --spk synokernel-cdrom --config synokernel-cdrom.cfg:default rmsmod
+```
+Will produce following output to `dmesg`:
+```
+[3790963.004714] cdrom: Uniform CD-ROM driver unloaded
+```
+
 ### `synokernel-usbserial`
-This is a basic simple kernel module package that can used as example.  As all its dependencies are within the kernel itself (e.g. it does not refers to any `cross/*`, i.e. `DEPENDS =` variable is kept empty).
+This is a basic simple kernel module package that can used as example as all its dependencies are within the kernel itself (e.g. it does not refers to any `cross/*`, i.e. `DEPENDS =` variable is kept empty).
 
 ### `synokernel-linuxtv`
 This package applies https://linuxtv.org/ media-tree backport code over Synology's kernel source code in order to produce updated USB DVB driver modules.  This allows compatibility with newer USB DVB devices with recent Synology NAS (more information below).
