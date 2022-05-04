@@ -4,7 +4,7 @@
 ### `synocli-kernel`
 A package called `synocli-kernel` provides lower-level USB helpers and scripts to help upon module loading and unloading.  This package should normally be a hard dependency to any other kernel module related package.  To do so in `spk/<package>/Makefile` should include `SPK_DEPENDS = synocli-kernel` variable.  Module loading helper script can be called with `--help --verbose` in order to get additional details:
 ```
-./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x --help --verbose
+./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x --verbose --udev 60-synokernel-usbserial.rules status --help
                      ./synocli-kernelmodule.sh (verbose)
               SynoCommunity kernel driver package name (SPK) [synokernel-usbserial]
                   SynoCommunity configuration file (SPK_CFG) [synokernel-usbserial.cfg]
@@ -13,15 +13,18 @@ A package called `synocli-kernel` provides lower-level USB helpers and scripts t
                                     Synology NAS arch (ARCH) [apollolake]
                           Synology DSM version (DSM_VERSION) [6.2.4]
                                Running kernel version (KVER) [4.4.59+]
-           Module action insmod|rmmod|reload|status (ACTION) []
+           Module action insmod|rmmod|reload|status (ACTION) [status]
                                  Kernel modules path (MPATH) [/var/packages/synokernel-usbserial/target/lib/modules]
                             Full kernel modules path (KPATH) [/var/packages/synokernel-usbserial/target/lib/modules/apollolake-6.2.4/4.4.59+]
                                 Device firmware path (FPATH) [/var/packages/synokernel-usbserial/target/lib/firmware]
+                                   udev rules.d path (UPATH) [/var/packages/synokernel-usbserial/target/rules.d]
+                                   udev rules.d file (URULE) [60-synokernel-usbserial.rules]
                                Kernel objects list (KO_LIST) [usbserial ch341 cp210x]
-                             Kernel objects found (KO_FOUND) [/drivers/usb/serial/usbserial.ko /drivers/usb/serial/ch341.ko /drivers/usb/serial/cp210x.ko]
+                              Kernel objects found (KO_PATH) [/drivers/usb/serial/usbserial.ko /drivers/usb/serial/ch341.ko /drivers/usb/serial/cp210x.ko]
 
-   Usage : ./synocli-kernelmodule.sh [-s|--spk <package>] [<insmod|rmmod|reload|status>] module1.ko module2.ko ...
-          Optional : [-c|--config <file>:<option>]
+   Usage : ./synocli-kernelmodule.sh [-s|--spk <package>] [<insmod,start|rmmod,stop|reload,restart|status>] module1.ko module2.ko ...
+          Optional : [-c|--config <file>:<option1>,<option2>,...]
+                     [-u|--udev <file>]
 
                  [-s|--spk <package>] :  SynoCommunity package name containing kernel modules
        [<insmod|rmmod|reload|status>] :  Action to be performed
@@ -31,7 +34,7 @@ A package called `synocli-kernel` provides lower-level USB helpers and scripts t
            Examples :
                      ./synocli-kernelmodule.sh --spk synokernel-cdrom --verbose cdrom sr_mod status
                      ./synocli-kernelmodule.sh --spk synokernel-cdrom --config synokernel-cdrom.cfg:default status
-                     ./synocli-kernelmodule.sh --spk synokernel-usbserial --verbose usbserial ch341 cp210x status
+                     ./synocli-kernelmodule.sh --spk synokernel-usbserial --udev 60-synokernel-usbserial.rules usbserial ch341 cp210x status
                      ./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x status
 ```
 
@@ -65,7 +68,7 @@ Will produce following output to `dmesg`:
 ### `synokernel-usbserial`
 This relatively simple kernel module package also includes `udev` rules to get access to the needed device file with proper permissions.  It provides `usbserial.ko`, `ch341.ko`, `cp210x.ko`, `pl2303.ko`, `ti_usb3410_5052.ko` and `ftdi_sio.ko` kernel modules that can be used to connect a USB-Serial adapter.  `synocli-kernel` helper script can be used such as:
 ```
-./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x insmod
+./synocli-kernelmodule.sh --spk synokernel-usbserial --config synokernel-usbserial.cfg:ch341,cp210x --udev 60-synokernel-usbserial.rules start
 ```
 `dmesg` output should provide something similar to:
 ```
