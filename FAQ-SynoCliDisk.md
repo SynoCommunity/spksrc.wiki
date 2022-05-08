@@ -6,6 +6,19 @@ The `synocli-disk` package provides some disk related tools to advanced Linux us
 - [TestDisk](http://www.cgsecurity.org/wiki/TestDisk/) <br/> TestDisk is powerful free data recovery software.
 - [ncdu](https://dev.yorhel.nl/ncdu) <br/> Ncdu is a disk usage analyzer with an ncurses interface. It is designed to find space hogs on a remote server where you don't have an entire graphical setup available, but it is a useful tool even on regular desktop systems. [MIT]
 - [davfs2](http://savannah.nongnu.org/projects/davfs2) <br/> Mount a WebDAV resource as a regular file system. [GPLv3]
+  
+  Before you can mount webdav folders with davfs2, you have to execute once the following commands [see issue #4466](https://github.com/SynoCommunity/spksrc/issues/4466):
+  
+  Create links in `/usr/sbin`
+  ```
+  sudo ln -s /usr/local/bin/mount.davfs /usr/sbin/mount.davfs
+  sudo ln -s /usr/local/bin/umount.davfs /usr/sbin/umount.davfs
+  ```
+  Create the user `davfs2:davfs2`:
+  ```
+  sudo synouser --add davfs2 "" "" 0 "" 0
+  sudo synogroup --add davfs2 davfs2
+  ```
 - [lsscsi](http://sg.danny.cz/scsi/lsscsi.html) <br/> The lsscsi command lists information about SCSI devices in Linux. [GPLv2]
 - [dar](http://dar.linux.free.fr/) <br/> DAR is a shell command that backs up from a single file to a whole filesystems, taking care of hard links, Extended Attributes, sparse files, MacOS's file forks, any inode type (including Solaris Door inodes), etc. Notes about the internals can be found [here](http://dar.linux.free.fr/doc/Notes.html). [GPLv3]
 - [ddrescue](http://www.gnu.org/software/ddrescue/) <br/>GNU ddrescue is a data recovery tool. It copies data from one file or block device (hard disc, cdrom, etc) to another, trying hard to rescue data in case of read errors. [GNU GPL]
