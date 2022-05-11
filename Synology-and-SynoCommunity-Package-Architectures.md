@@ -200,6 +200,7 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 ### Router Models
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RT6600ax	| 	| cypress	| 	| 	|
 | MR2200ac	| Qualcomm IPQ4019	| dakota	| dakota	| armv7	|
 | RT2600ac	| Qualcomm IPQ8065	| ipq806x	| ipq806x	| armv7	|
 | RT1900ac	| Broadcom BCM58622	| northstarplus	| northstarplus	| armv7	|
