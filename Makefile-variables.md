@@ -62,6 +62,7 @@ Variable name|Explanation|Example
 `SPK_REV`|Package Revision number. Starts at `1`, goes up 1 for every subsequent release unrelated to SPK_VERS|`SPK_REV = 5`
 `SPK_ICON`|Icon to be used in DSM. Must be of quadratic shape. Use at least 256x256 pixel. |`SPK_ICON = src/deluge.png`
 `DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`. Must be defined to provide a shortcut (icon) in DSM|`DSM_UI_DIR = app`
+`DSM_UI_CONFIG`|Package specific app/config file for DSM UI integration. Must be provided when url does not match `/` or port does not match `SERVICE_PORT`.|`DSM_UI_CONFIG = src/app/config`
 `BETA`|Marks a package as beta. Remove variable if not|`BETA=1`
 `REPORT_URL`|Link to beta package feedback submission. In `local.mk`|`REPORT_URL = https://github.com/SynoCommunity/spksrc/issues`
 `ARCH`|Sets the arch to the specified value. Omitting a value sets `noarch`|`ARCH = `
