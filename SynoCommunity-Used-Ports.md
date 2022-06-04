@@ -97,6 +97,7 @@ Node Exporter | tcp/9100
 Jackett | 9117
 Prowlarr |9696
 Tvheadend | 9981 (http), 9982 (https)
+Memcached | 11211
 RabbitMQ | 15672 (http webgui)
 Ps3netsrv | 38008
 UrBackup | 55414
