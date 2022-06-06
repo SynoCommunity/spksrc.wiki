@@ -73,6 +73,7 @@ Deluge | 8112 (http webgui), 6881-6891 (incoming)
 Home Assistant (hass.io as well as [HA Core](https://github.com/SynoCommunity/spksrc/wiki/FAQ-HomeAssistant)) | 8123
 Firefox Sync Server 1.1 (obsolete) | 8130
 Firefox Sync Server 1.5 | 8132
+Vaultwarden | 8180
 Headphones | 8181
 Headphones Custom | 8182
 ympd | 8184
