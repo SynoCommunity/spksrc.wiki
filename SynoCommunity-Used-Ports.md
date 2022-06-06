@@ -75,6 +75,7 @@ Firefox Sync Server 1.1 (obsolete) | 8130
 Firefox Sync Server 1.5 | 8132
 Headphones | 8181
 Headphones Custom | 8182
+ympd | 8184
 pyLoad | 8190
 ffsync | tcp/8192
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
