@@ -27,6 +27,8 @@ Variable name|Explanation|Example
 `GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
 `ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
+`CMAKE_USE_NASM`|Disabled by default (e.g. `0`).  If set to `1` it enable building `native/nasm` and add it the the `PATH` environment variable|`CMAKE_USE_NASM = 1`
+`CMAKE_USE_NINJA`|Disabled by default (e.g. `0`).  If set to `1` it enable using Ninja for building|`CMAKE_USE_NINJA = 1`
 `CMAKE_USE_TOOLCHAIN_FILE`|By default always `ON`.  Allow using CMake build in "legacy" mode where it mimics autoconf style and set the environment as "target" hiding "host" tools instead of using normal cross-compiling mode with toolchain files https://cmake.org/cmake/help/book/mastering-cmake/chapter/Cross%20Compiling%20With%20CMake.html  This is mainly used for sources files that has issues / does not support building using normal cross-compiling toolchain files.|`CMAKE_USE_TOOLCHAIN_FILE = OFF`
 `DEPENDS`|package depends on those tools or libraries. |`DEPENDS = cross/openssl`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
