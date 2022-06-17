@@ -35,6 +35,7 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 ### x22 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RS422+	| AMD Ryzen R1600	| R1000	| 	| x86_64	|
 | DS3622xs+	| Intel Xeon D-1531	| Broadwellnk	| broadwellnk	| x86_64	|
 | DS2422+	| AMD Ryzen V1500B	| V1000	| v1000	| x86_64	|
 ---
