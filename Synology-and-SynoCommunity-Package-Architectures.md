@@ -208,6 +208,7 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 ### Network Video Recorder Models
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DVA1622	| Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
 | DVA3221	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | DVA3219	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | NVR1218	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
