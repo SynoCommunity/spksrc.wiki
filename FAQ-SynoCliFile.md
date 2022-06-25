@@ -48,6 +48,8 @@ regex pattern. [public domain/Unlicense]
 
 - [nnn](https://github.com/jarun/nnn) <br/>nnn (n³) is a full-featured terminal file manager. [2-clause BSD]
 
+- [iconv](https://linux.die.net/man/1/iconv) <br/>Convert encoding of given files from one encoding to another. [GPL]
+
 ---
 
 As **requirement**, [enable SSH service](FAQ-ssh) to gain access to your
