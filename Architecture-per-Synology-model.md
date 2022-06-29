@@ -22,6 +22,7 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * **x21 Series**
     * RS1221+
     * DS1621+
+    * DS1821+
 
 ### denverton (x64)
 * **x20 Series**
