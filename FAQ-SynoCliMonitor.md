@@ -9,6 +9,6 @@ The `synocli-monitor` package provides some monitoring related tools to advanced
 - [cpulimit](https://github.com/opsengine/cpulimit/)<br/> CPU usage limiter for Linux. [GPLv2+]
 - [bandwhich](https://github.com/imsnif/bandwhich#readme)<br/> CLI utility for displaying current network utilization by process, connection and remote 
 IP/hostname. [MIT]
-- [bottom](https://clementtsang.github.io/bottom)<br/> A customizable cross-platform graphical process/system monitor for the terminal. [MIT]
+- [btm (bottom)](https://clementtsang.github.io/bottom)<br/> A customizable cross-platform graphical process/system monitor for the terminal. [MIT]
 - [procs](https://github.com/dalance/procs#readme)<br/> A modern replacement for ps written in Rust. [MIT]
 
