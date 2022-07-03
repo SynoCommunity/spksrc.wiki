@@ -7,4 +7,8 @@ The `synocli-monitor` package provides some monitoring related tools to advanced
 - [iperf3](https://iperf.fr/) <br/> The iperf series of tools perform active measurements to determine the maximum achievable bandwidth on IP networks. It supports tuning of various parameters related to timing, protocols, and buffers. For each test it reports the measured throughput, loss, and other parameters. [three clause BSD]
 - [htop](http://hisham.hm/htop/) (you need to call this with full path, as older version of htop is included in DSM 5.1 and newer)<br/> Interactive text-mode process viewer for Unix systems. The package is intended for DSM-5.0 or earlier where it\'s not available. [GPLv2]
 - [cpulimit](https://github.com/opsengine/cpulimit/)<br/> CPU usage limiter for Linux. [GPLv2+]
+- [bandwhich](https://github.com/imsnif/bandwhich#readme)<br/> CLI utility for displaying current network utilization by process, connection and remote 
+IP/hostname. [MIT]
+- [bottom](https://clementtsang.github.io/bottom)<br/> A customizable cross-platform graphical process/system monitor for the terminal. [MIT]
+- [procs](https://github.com/dalance/procs#readme)<br/> A modern replacement for ps written in Rust. [MIT]
 
