@@ -9,4 +9,4 @@ The duplicity package also includes the rdiffdir utility. Rdiffdir is an extensi
 After the installation of the duplicity's package, you need to do some steps before lauching your first backup:
 - GPG: you will need to pass `--gpg-binary=/usr/local/gnupg/bin/gpg2` to the duplicity's command, as GPG is already available in DSM, but at an older version.
 - GPG config: you may also need to create a file `gpg-agent.conf` in `/root/.gnupg` containing only the line `allow-loopback-pinentry` to make duplicity work.
-- Archive and temp dirs: you may pass `--archive-dir=/volume1/homes/whatever/` and `--tempdir=/volume1/homes/whatever/` to duplicity's command, because these directories will grow up, and space is sparse on `/`.
+- Archive and temp dirs: you may pass `--archive-dir=/volume1/homes/whatever/` and `--tempdir=/volume1/homes/whatever/` to duplicity's command, because these directories will grow up, and space is scarce on `/`.
