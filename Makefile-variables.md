@@ -33,7 +33,8 @@ Variable name|Explanation|Example
 `DEPENDS`|package depends on those tools or libraries. |`DEPENDS = cross/openssl`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
 `OPTIONAL_DEPENDS`|package depends conditonally for instance only for some arch, used for dependency scanning |`OPTIONAL_DEPENDS = cross/rnm`
-`UNSUPPORTED_ARCHS`|exclude those arches from being built|`UNSUPPORTED_ARCHS=cedarview`
+`UNSUPPORTED_ARCHS`|exclude those arches from being built|`UNSUPPORTED_ARCHS = cedarview`
+`UNSUPPORTED_ARCHS_TCVERSION`|exclude those arches/DSM-version from being built|`UNSUPPORTED_ARCHS_TCVERSION = armv7-1.2`
 `KERNEL_ROOT`|Root directory of the kernel source tree.<br>Enabled when `REQUIRE_KERNEL = 1`|`spksrc/cross/<app>/work-<arch>-<v>/linux`
 `REQUIRE_KERNEL`|The build process will prepare corresponding DSM kernel for module building. |`REQUIRE_KERNEL = 1`
 `REQUIRE_TOOLKIT`|The build process will download and extract the corresponding DSM development toolkit. |`REQUIRE_TOOLKIT = 1`
@@ -80,7 +81,8 @@ Variable name|Explanation|Example
 `REQUIRED_MIN_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_MIN_SRM = 1.2`
 `FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
 `OS_MIN_VERS`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VERS = 6.2-23739`
-`UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS=cedarview`
+`UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS = cedarview`
+`UNSUPPORTED_ARCHS_TCVERSION`|exclude those arches/DSM-version from being built|`UNSUPPORTED_ARCHS_TCVERSION = armv7-1.2`
 `MAINTAINER`|The creator of the package or current maintainer. Please use a github username. If you don't use a github username, you must define the `MAINTAINER_URL` |`MAINTAINER = Diaoul`
 `MAINTAINER_URL`| URL of the creator or maintainer of the package. If the `MAINTAINER` is a valid github user the `MAINTAINER_URL` is evaluated to the github user account. If the `MAINTAINER` is not a github user, you sould define a valid URL. |`MAINTAINER_URL = https://gihub.com/synocommunity`
 `DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Double quotes must be escaped by backslash. |`DESCRIPTION = "It's a \"great\" package"`, `DESCRIPTION_FRE = "C'est un \"super\" package (in French)"`
