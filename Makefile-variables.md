@@ -79,7 +79,6 @@ Variable name|Explanation|Example
 `REQUIRED_MIN_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_MIN_DSM = 5.2`
 `REQUIRED_MAX_DSM`|The build process will exit when a higher than DSM toolchain version is used. Used for DSM archs only. |`REQUIRED_MAX_DSM = 6.999` to disable build for DSM >= 7
 `REQUIRED_MIN_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_MIN_SRM = 1.2`
-`FIRMWARE`|The minimum DSM version for DSM < 6.1|`FIRMWARE = 4.3-3776`
 `OS_MIN_VERS`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VERS = 6.2-23739`
 `UNSUPPORTED_ARCHS`|Exclude these arches from being built|`UNSUPPORTED_ARCHS = cedarview`
 `UNSUPPORTED_ARCHS_TCVERSION`|exclude those arches/DSM-version from being built|`UNSUPPORTED_ARCHS_TCVERSION = armv7-1.2`
