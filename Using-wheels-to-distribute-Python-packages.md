@@ -106,7 +106,7 @@ When building the final package which will be including the various wheels, the 
 ## Next steps
 After the above, spksrc will resume its normal activities to build the SPK. 
 - To include `$(INSTALL_DIR)/$(INSTALL_PREFIX)/share/wheelhouse` in the SPK itself, add `rsc:share/wheelhouse` to the SPKs PLIST.
-- In addition, the installer (usually `src/servive-setup.sh`) should contain a line to install the wheels in a Python `virtualenv` on the target device at installation time. The generic format to create a `virtualenv` and install wheels for SynoCommunity packages uses pre-defined sheel functions that are available at installation time:
+- In addition, the installer (usually `src/service-setup.sh`) should contain a line to install the wheels in a Python `virtualenv` on the target device at installation time. The generic format to create a `virtualenv` and install wheels for SynoCommunity packages uses pre-defined sheel functions that are available at installation time:
 ```
 # Define python310 binary path
 PYTHON_DIR="/var/packages/python310/target/bin"
