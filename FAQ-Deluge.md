@@ -4,7 +4,7 @@
 
 Default password for the web interface is 'deluge'.
 
-## DMS6 permissions
+## DMS6 and DSM7 permissions
 
 Permissions for all download-related packages are managed with the group
 `sc-download` in DSM.
