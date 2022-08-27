@@ -37,6 +37,7 @@ Dnscrypt Proxy | 53
 Oscam (obsolete) | 83
 DarkStat| 667
 dante-sockd | tcp/1080 (default, different port can be defined in install wizard)
+Node-RED | tcp/1880
 Mosquitto | tcp/1883
 Museek-plus (obsolete) | 2240, 2242
 Monit | 2812
