@@ -139,3 +139,26 @@ Merge with master and push
 - Push local master to remote: `git push`.
 
 If you are not familiar with git or GitHub, please refer to the excellent [GitHub help pages](https://help.github.com).
+
+# Updating & Testing the default Docker image
+The following expect you are running from a Debian/Ubuntu host and not from within a Docker image.  Also it is expected that youhave cloned the `spksrc` repository and created a new development branch.
+
+You will find the `Dockerfile` under the main `spksrc` directory.  Once you have changed the file to meet your needs you can now generate an updated docker image (may need `$ sudo usermod -aG docker $USER` for proper user permissions):
+```
+$ docker build - < Dockerfile
+...bash
+Successfully built 882a0451f1bb
+```
+You can now access the docker image:
+```bash
+$ docker run -it -v $(pwd):/spksrc 882a0451f1bb /bin/bash
+```
+As an example you can build a `python310` package or what ever you are interested at testing:
+```bash
+root@2ff602f23b71:/spksrc# cd spk/python310
+root@2ff602f23b71:/spksrc/spk/python310/# make all-supported
+```
+(OPTIONAL) For removing all docker images afterwards:
+```bash
+$ docker container rm -f $(docker container ls -aq)
+```
