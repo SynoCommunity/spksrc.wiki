@@ -69,6 +69,8 @@ OctoPrint | 8088
 Sabnzbd-testing (obsolete) | 8089
 Mylar | 8090
 FileBrowser | 8091
+Kiwix | 8092
+Mylar3 | 8093
 Jellyfin | 8096 (http webgui)
 Deluge | 8112 (http webgui), 6881-6891 (incoming)
 Home Assistant (hass.io as well as [HA Core](https://github.com/SynoCommunity/spksrc/wiki/FAQ-HomeAssistant)) | 8123
