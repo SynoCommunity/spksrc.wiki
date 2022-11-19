@@ -32,6 +32,11 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 | SA3400 | Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
 | SA3200D | Intel Xeon D-1521 x 2	| Broadwellntbap	| 	| x86_64	|
 ---
+### x23 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS923+	| AMD Ryzen R1600	| R1000	| r1000	| x86_64	|
+---
 ### x22 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
