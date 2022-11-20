@@ -29,7 +29,7 @@
 - Concepts
   - [Users and Permissions](Permission-Concept)
   - [Permission Management](Permission-Management)
-  - [Update Policy](Update-Policy)
+  - [Package Update Policy](Package-Update-Policy)
 - [Development](Developers-HOW-TO)
   - [DSM 7.0](DSM-7.0)
   - [Package Server](Package-Server)
