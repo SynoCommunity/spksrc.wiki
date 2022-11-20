@@ -25,7 +25,7 @@
   * [SynoCli Disk](FAQ-SynoCliDisk)
   * [SynoCli File](FAQ-SynoCliFile)
   * [SynoCLI-Kernel](FAQ-SynocliKernel-(usbserial,-linuxtv))
-  * [SynoCli Misc.](FAQ-SynoCliMisc)
+  * [SynoCli Miscellaneous](FAQ-SynoCliMisc)
   * [SynoCli Monitor](FAQ-SynoCliMonitor)
   * [SynoCli Network](FAQ-SynoCliNet)
 * [Synology synogear "Diagnosis Tool"](FAQ-synogear)
