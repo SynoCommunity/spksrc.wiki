@@ -22,6 +22,7 @@
   - [SynoCLI-Disk](FAQ-SynoCliDisk)
   - [SynoCLI-File](FAQ-SynoCliFile)
   - [SynoCLI-Kernel](FAQ-SynocliKernel-(usbserial,-linuxtv))
+  - [SynoCLI-Misc.](FAQ-SynoCliMisc)
   - [SynoCLI-Monitor](FAQ-SynoCliMonitor)
   - [SynoCLI-NET](FAQ-SynoCliNet)
   - [Synogear](FAQ-synogear)
