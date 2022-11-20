@@ -24,6 +24,7 @@
 * SynoCommunity CLI packages
   * [SynoCli Disk](FAQ-SynoCliDisk)
   * [SynoCli File](FAQ-SynoCliFile)
+  * [SynoCLI-Kernel](FAQ-SynocliKernel-(usbserial,-linuxtv))
   * [SynoCli Misc.](FAQ-SynoCliMisc)
   * [SynoCli Monitor](FAQ-SynoCliMonitor)
   * [SynoCli Network](FAQ-SynoCliNet)
