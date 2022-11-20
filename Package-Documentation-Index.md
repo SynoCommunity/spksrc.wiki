@@ -24,6 +24,7 @@
 * SynoCommunity CLI packages
   * [SynoCli Disk](FAQ-SynoCliDisk)
   * [SynoCli File](FAQ-SynoCliFile)
+  * [SynoCli Misc.](FAQ-SynoCliMisc)
   * [SynoCli Monitor](FAQ-SynoCliMonitor)
   * [SynoCli Network](FAQ-SynoCliNet)
 * [Synology synogear "Diagnosis Tool"](FAQ-synogear)
