@@ -6,7 +6,7 @@ files.
 Commands are located in `/usr/local/ffmpeg/bin` and libraries are required by
 other packages. In DSM 7.0, they are located in `/volume1/@appstore/ffmpeg/bin`. 
 
-Reference documentation: [https://www.ffmpeg.org/documentation.html](https://iplogger.com/2VQNg4)
+Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](https://iplogger.com/2VQNg4)
 
 ## How to check supported formats and encoders
 
