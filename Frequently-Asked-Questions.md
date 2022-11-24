@@ -109,12 +109,25 @@ export SYNOPKG_PKGNAME SYNOPKG_PKGDEST SYNOPKG_DSM_VERSION_MAJOR
 Notice that because of use of non-privileged service account for most DSM 6 packages, `start` and `stop` cannot be used to same way with `start-stop-status` package script.
 
 
+### Where are the firewall rule files (`*.sc`) located and what are there for (Advanced, requires ssh)?
+
+The rules show up in the firewall service picker. It allows easier management of firewall rules as it attaches a service name to a port number. It also ensures that the port cannot be used by a different service.
+
+They are located in `/usr/local/etc/services.d/[package-name].sc` and can easily be removed via this command: `sudo servicetool --remove-configure-file --package [package-name].sc` This might be necessary if you cannot install a package because the file was left behind after an incomplete uninstallation.
+
+### Downgrade a package without uninstalling (Advanced)
+
+Instead of uninstalling the (higher) version, you can fake a lower version number by modification of the INFO file of the installed package.
+
+   1. ssh into the diskstation
+   2. `sudo vi /var/packages/mono/INFO`
+   3. Modify version from e.g "5.20.1.34" to "1.0" and save the file
+   4. Then it will display as 1.0 in DSM package center, and you can manually downgrade to an older version of the package.
+
+
 <!--
 More topics to document:
     ### How to download beta packages built by GitHub build action?
-    ### How to downgrade a package without reinstalling?
     ### Why you should not press the repair button in DSM 7?
-    ### Where are the firewall rule files (`*.sc`) located and what are there for?
-
     ### Where are packages installed to (and why do we prefer /var/packages/ as reference)?
 --!>
