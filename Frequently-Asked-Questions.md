@@ -107,3 +107,14 @@ export SYNOPKG_PKGNAME SYNOPKG_PKGDEST SYNOPKG_DSM_VERSION_MAJOR
 /var/packages/${SYNOPKG_PKGNAME}/scripts/start-stop-status status
 ```
 Notice that because of use of non-privileged service account for most DSM 6 packages, `start` and `stop` cannot be used to same way with `start-stop-status` package script.
+
+
+<!--
+More topics to document:
+    ### How to download beta packages built by GitHub build action?
+    ### How to downgrade a package without reinstalling?
+    ### Why you should not press the repair button in DSM 7?
+    ### Where are the firewall rule files (`*.sc`) located and what are there for?
+
+    ### Where are packages installed to (and why do we prefer /var/packages/ as reference)?
+--!>
