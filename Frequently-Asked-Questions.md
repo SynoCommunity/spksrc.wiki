@@ -113,7 +113,7 @@ Notice that because of use of non-privileged service account for most DSM 6 pack
 
 The rules show up in the firewall service picker. It allows easier management of firewall rules as it attaches a service name to a port number. It also ensures that the port cannot be used by a different service.
 
-They are located in `/usr/local/etc/services.d/[package-name].sc` and can easily be removed via this command: `sudo servicetool --remove-configure-file --package [package-name].sc` This might be necessary if you cannot install a package because the file was left behind after an incomplete uninstallation.
+They are located in `/usr/local/etc/services.d/[Package_Name].sc` and can easily be removed via this command: `sudo servicetool --remove-configure-file --package [Package_Name].sc` This might be necessary if you cannot install a package because the file was left behind after an incomplete uninstallation.
 
 <img src="https://user-images.githubusercontent.com/1246923/104807240-70f9c600-57d5-11eb-89dc-7571ea4096ce.png" alt="Port 9091 configured for this package is either used by another service or reserved for system use. Please disable or modify the conflicting service, or contact the developer to modify their package configuration." width="500"/>
 
@@ -121,8 +121,8 @@ They are located in `/usr/local/etc/services.d/[package-name].sc` and can easily
 
 Instead of uninstalling the (higher) version, you can fake a lower version number by modification of the INFO file of the installed package.
 
-   1. ssh into the diskstation
-   2. `sudo vi /var/packages/mono/INFO`
+   1. SSH into the disk station
+   2. `sudo vi /var/packages/[Package_Name]/INFO`
    3. Modify version from e.g "5.20.1.34" to "1.0" and save the file
    4. Then it will display as 1.0 in DSM package center, and you can manually downgrade to an older version of the package.
 
