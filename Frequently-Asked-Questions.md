@@ -115,6 +115,8 @@ The rules show up in the firewall service picker. It allows easier management of
 
 They are located in `/usr/local/etc/services.d/[package-name].sc` and can easily be removed via this command: `sudo servicetool --remove-configure-file --package [package-name].sc` This might be necessary if you cannot install a package because the file was left behind after an incomplete uninstallation.
 
+<img src="https://user-images.githubusercontent.com/1246923/104807240-70f9c600-57d5-11eb-89dc-7571ea4096ce.png" alt="Port 9091 configured for this package is either used by another service or reserved for system use. Please disable or modify the conflicting service, or contact the developer to modify their package configuration." width="500"/>
+
 ### Downgrade a package without uninstalling (Advanced)
 
 Instead of uninstalling the (higher) version, you can fake a lower version number by modification of the INFO file of the installed package.
