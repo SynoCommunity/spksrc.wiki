@@ -8,6 +8,8 @@ other packages. In DSM 7.0, they are located in `/volume1/@appstore/ffmpeg/bin`.
 
 Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/ffmpeg-master-latest-win64-gpl.zip)
 
+FFMPEG ultimate guide: https://img.ly/blog/ultimate-guide-to-ffmpeg/
+
 ## How to check supported formats and encoders
 
 TODO retreive hgy59 reply with explanation
