@@ -10,7 +10,7 @@
 For example download the gutenberg project in german and save the file `gutenberg_de_all_2021-10.zim` in the `kiwix-share` folder.<br/>
 You can use the direct download or download with bittorrent protocol.
 
-4. **Add the ZIM File to the library**
+4. **Add the ZIM File to the library**<br/>
    login into your diskstation with `ssh` and execute the following command:
    ```
    $ kiwix-manage /volume1/kiwix-share/library.xml add /volume1/kiwix-share/gutenberg_de_all_2021-10.zim
