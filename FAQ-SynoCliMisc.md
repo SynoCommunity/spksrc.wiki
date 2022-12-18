@@ -25,10 +25,30 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 - [sponge](https://linux.die.net/man/1/sponge) - soak up standard input and write to a file. [GPLv2]
 
 ## from util-linux
-- [column](https://man7.org/linux/man-pages/man1/column.1.html) - columnate lists. [GPLv2]
 
-- [rev](https://man7.org/linux/man-pages/man1/rev.1.html) - reverse lines characterwise. [GPLv2]
+- [cal](https://linux.die.net/man/1/cal) - displays a calendar. [GPLv2]
 
+- [col](https://linux.die.net/man/1/col) - filter reverse line feeds from input. [GPLv2]
+
+- [colcrt](https://linux.die.net/man/1/colcrt) - filter nroff output for CRT previewing. [GPLv2]
+
+- [colrm](https://linux.die.net/man/1/colrm) - remove columns from a file. [GPLv2]
+
+- [column](https://linux.die.net/man/1/column) - columnate lists. [GPLv2]
+
+- [hexdump](https://linux.die.net/man/1/hexdump) - ascii, decimal, hexadecimal, octal dump. [GPLv2]
+
+- [lscpu](https://linux.die.net/man/1/lscpu) - display information about the CPU architecture. [GPLv2]
+
+- [lsipc](https://man7.org/linux/man-pages/man1/lsipc.1.html) - show information on IPC facilities currently employed in the system. [GPLv2]
+
+- [lsirq](https://man7.org/linux/man-pages/man1/lsirq.1.html) - utility to display kernel interrupt information. [GPLv2]
+
+- [rev](https://linux.die.net/man/1/rev) - reverse lines of a file or files. [GPLv2]
+
+- [wall](https://linux.die.net/man/1/wall) - send a message to everybody's terminal. [GPLv2]
+
+- [whereis](https://linux.die.net/man/1/whereis) - locate the binary, source, and manual page files for a command. [GPLv2]
 
 ---
 
