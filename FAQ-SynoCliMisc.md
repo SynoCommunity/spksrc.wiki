@@ -2,9 +2,11 @@
 
 The `synocli-misc` package provides some miscellaneous tools to advanced Linux users:
 
+## Misc.
+
 - [bc](https://www.gnu.org/software/bc/) <br/> GNU bc is an arbitrary precision numeric processing language. [GPLv3]
 
-## from [moreutils](https://joeyh.name/code/moreutils/)
+## From [moreutils](https://joeyh.name/code/moreutils/)
 
 - [errno](https://man7.org/linux/man-pages/man3/errno.3.html) - number of last error. [GPLv2]
 
@@ -24,7 +26,7 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [sponge](https://linux.die.net/man/1/sponge) - soak up standard input and write to a file. [GPLv2]
 
-## from util-linux
+## From [util-linux](https://en.wikipedia.org/wiki/Util-linux)
 
 - [cal](https://linux.die.net/man/1/cal) - displays a calendar. [GPLv2]
 
