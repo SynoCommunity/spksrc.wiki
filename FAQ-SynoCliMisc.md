@@ -4,11 +4,11 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 ## Misc.
 
-- [bc](https://www.gnu.org/software/bc/) <br/> GNU bc is an arbitrary precision numeric processing language. [GPLv3]
+- [bc](https://www.gnu.org/software/bc/manual/bc.html) - GNU bc is an arbitrary precision numeric processing language. [GPLv3]
 
 ## From [moreutils](https://joeyh.name/code/moreutils/)
 
-- [errno](https://man7.org/linux/man-pages/man3/errno.3.html) - number of last error. [GPLv2]
+- [errno](https://linux.die.net/man/3/errno) - number of last error. [GPLv2]
 
 - [ifdata](https://linux.die.net/man/1/ifdata) - get network interface info without parsing ifconfig output. [GPLv2]
 
