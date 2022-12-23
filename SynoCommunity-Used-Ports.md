@@ -55,6 +55,7 @@ BitlBee | 6667 (irc)
 Bazarr | 6767
 Nzbget | 6789
 Icecast | 8000
+Matrix Synapse | 8008
 PlexPy Custom | 8010
 Rutorrent | 8050 (rtorrent)
 Sabnzbd | 8080
