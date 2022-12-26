@@ -40,10 +40,17 @@ Most often you will disable `Open private ports` and add the ip of your device t
 
 ## Add a user
 
-To add a user you need to ssh into your device.
-Cd into the folder `/var/packages/matrix-synapse/var` and execute:
+To add a user you need to ssh into your device and execute the following command:
+
 ```shell
-/var/packages/matrix-synapse/target/env/bin/register_new_matrix_user -c ./homeserver.yaml http://localhost:8008
+/var/packages/matrix-synapse/target/env/bin/register_new_matrix_user -c /var/packages/matrix-synapse/var/homeserver.yaml http://localhost:8008
 ```
-
-
+This will prompt to add a new user:
+```
+New user localpart [root]: demo_user
+Password:
+Confirm password:
+Make admin [no]: no
+Sending registration request...
+Success!
+```
