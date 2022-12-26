@@ -12,14 +12,14 @@ For all configuration details please visit [Configuring Synapse](https://matrix-
 
 ## The installation wizard offers two options at installation time
 
-### Report usage statistics
+### 1. Report usage statistics
 
 This sets the option: `report_stats: true|false`
 
 For what's reported see [Reporting Homeserver Usage Statistics](https://matrix-org.github.io/synapse/latest/usage/administration/monitoring/reporting_homeserver_usage_statistics.html#reporting-homeserver-usage-statistics).
 
 
-### Open private ports
+### 2. Open private ports
 
 Default (disabled) will configure a listener with `bind_addresses`:
 ```yaml
