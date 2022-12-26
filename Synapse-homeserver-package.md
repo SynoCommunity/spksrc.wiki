@@ -1,4 +1,4 @@
-# [matrix] Synapse homeserver package
+# [matrix] Synapse homeserver
 
 This package installs Synapse, an open-source Matrix homeserver written and maintained by the [Matrix.org](https://matrix.org) Foundation.
 
