@@ -8,7 +8,8 @@ The homeserver config file is installed at `/var/packages/matrix-synapse/var/hom
 
 For all configuration deails please visit [Configuring Synapse](https://matrix-org.github.io/synapse/latest/usage/configuration/config_documentation.html).
 
-The installation wizard offers two options at installation time
+
+## The installation wizard offers two options at installation time
 
 ### Report usage statistics
 
