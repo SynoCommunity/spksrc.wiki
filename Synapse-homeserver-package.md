@@ -2,11 +2,11 @@
 
 This package installs Synapse, an open-source Matrix homeserver written and maintained by the [Matrix.org](https://matrix.org) Foundation.
 
-At installation time you have to configure the server name, as this cannot be changed afterwards.
+At installation time you have to configure the server name, because it cannot be changed later.
 
 The homeserver config file is installed at `/var/packages/matrix-synapse/var/homeserver.yaml` on your diskstation. For further configuration you have to ssh into your device and edit this file with a privileged user.
 
-For all configuration deails please visit [Configuring Synapse](https://matrix-org.github.io/synapse/latest/usage/configuration/config_documentation.html).
+For all configuration details please visit [Configuring Synapse](https://matrix-org.github.io/synapse/latest/usage/configuration/config_documentation.html).
 
 
 ## The installation wizard offers two options at installation time
@@ -20,4 +20,30 @@ For what's reported see [Reporting Homeserver Usage Statistics](https://matrix-o
 
 ### Open private ports
 
-Default is not set. 
+Default (disabled) will configure a listener with `bind_addresses`:
+```yaml
+listeners:
+  - port: 8008
+    tls: false
+    type: http
+    x_forwarded: true
+    bind_addresses: ['::1', '127.0.0.1']
+    resources:
+      - names: [client, federation]
+        compress: false
+```
+
+If you check `Open private ports`, the configuration will be created with `--open-private-ports`. This will create the listener on port 8008 as above, but without `bind_addresses` to listen on all local interfaces. <b>Do not enable this, unless you know what you are doing</b>.
+
+Most often you will disable `Open private ports` and add the ip of your device to the `bind_addresses` manually. This is a common use case with a [Reverse Proxy](https://matrix-org.github.io/synapse/latest/reverse_proxy.html).
+
+
+## Add a user
+
+To add a user you need to ssh into your device.
+Cd into the folder `/var/packages/matrix-synapse/var` and execute:
+```shell
+/var/packages/matrix-synapse/target/env/bin/register_new_matrix_user -c ./homeserver.yaml http://localhost:8008
+```
+
+
