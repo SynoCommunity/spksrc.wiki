@@ -5,6 +5,7 @@ This package installs Synapse, an open-source Matrix homeserver written and main
 At installation time you have to configure the server name, because it cannot be changed later.
 
 The homeserver config file is installed at `/var/packages/matrix-synapse/var/homeserver.yaml` on your diskstation. For further configuration you have to ssh into your device and edit this file with a privileged user.
+<br/>After the configuration is modified, you have to restart the service, either by stop and start the package in the DSM package center or on the command line with `sudo synopkg restart matrix-synapse`.
 
 For all configuration details please visit [Configuring Synapse](https://matrix-org.github.io/synapse/latest/usage/configuration/config_documentation.html).
 
@@ -38,7 +39,7 @@ If you check `Open private ports`, the configuration will be created with `--ope
 Most often you will disable `Open private ports` and add the ip of your device to the `bind_addresses` manually. This is a common use case with a [Reverse Proxy](https://matrix-org.github.io/synapse/latest/reverse_proxy.html).
 
 
-## Add a user
+## Add a new user
 
 To add a user you need to ssh into your device and execute the following command:
 
