@@ -10,7 +10,7 @@ Many integrations require additional native Python 3 modules that have to be
 available as compiled wheels for the respective DSM architecture.
 
 Here is an example of an error message visible in logs (accessible from webui or
-on the system at `/var/packages/homeassistant/target/var/homeassistant.log`) when
+on the system at `/var/packages/homeassistant/var/homeassistant.log`) when
 module has to be built for architecture and requires a package upgrade to do
 so:
 
@@ -41,11 +41,11 @@ Then use the following command to edit the configuration according to
 [application documentation](https://home-assistant.io/getting-started/configuration/)
 
 ```
-sudo nano /var/packages/homeassistant/target/var/config/configuration.yaml
+sudo nano /var/packages/homeassistant/var/config/configuration.yaml
 ```
 
 
-When restarting the service after configuration changes, please check the service log in the webui (or in `/var/packages/homeassistant/target/var/homeassistant.log`).
+When restarting the service after configuration changes, please check the service log in the webui (or in `/var/packages/homeassistant/var/homeassistant.log`).
 
 ## Trouble shooting
 
