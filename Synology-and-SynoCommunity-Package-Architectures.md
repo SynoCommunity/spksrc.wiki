@@ -148,11 +148,11 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
 | RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
 | DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 	|
-| DS213+, DS413	| Freescale P1022	| Qoriq	| qoriq	| ppc	| 6.2.4-25556 Update 2	|
-| DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	| 6.2.4-25556 Update 2	|
+| DS213+, DS413	| Freescale P1022	| Qoriq	| qoriq	| ppc	| 6.2.4-25556 Update 6	|
+| DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	| 6.2.4-25556 Update 6	|
 | DS213j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 	|
 ---
-### x12 Series [Latest DSM: 6.2.4-25556 Update 2]
+### x12 Series [Latest DSM: 6.2.4-25556 Update 6]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | DS3612xs, RS3412xs, RS3412RPxs	| Intel Core i3-2100	| Bromolow	| bromlow	| x86_64	|
@@ -162,7 +162,7 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 | DS212j	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
 | DS112j	| Marvell Kirkwood 88F6702	| 88f628x	| 88f6281	| armv5	|
 ---
-### x11 Series [Latest DSM: 6.2.4-25556 Update 2]
+### x11 Series [Latest DSM: 6.2.4-25556 Update 6]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | DS3611xs, RS3411xs, RS3411RPxs	| Intel Core i3-2100	| Bromolow	| bromlow	| x86_64	|
