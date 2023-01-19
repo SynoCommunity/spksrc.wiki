@@ -4,7 +4,7 @@ Similar CPU Models are shown here on the same line disregarding specific Cores/T
 
 The Generic Architecture may be used for Packages that do not depend on Kernel modules. There exist no `i686` generic packages as evensport is the only i686 arch by now.
 
-Models and Series without documented **Latest DSM** have update for DSM 7.
+Models and Series without documented **Latest DSM** will (probably) get updates for DSM 7.2.
 
 ---
 ### Common package architectures for multiple models
