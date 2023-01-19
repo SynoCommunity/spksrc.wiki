@@ -103,54 +103,54 @@ Models and Series without documented **Latest DSM** have update for DSM 7.
 | DS1517, DS1817	| Annapurna Labs Alpine AL-314	| Alpine	| alpine	| armv7	|
 ---
 ### x16 Series
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RS18016xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
-| RS2416+, RS2416RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
-| DS916+	| Intel Pentium N3710	| Braswell	| braswell	| x86_64	|
-| DS716+II	| Intel Celeron N3160	| Braswell	| braswell	| x86_64	|
-| DS716+	| Intel Celeron N3150	| Braswell	| braswell	| x86_64	|
-| DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| braswell	| x86_64	|
-| DS216+	| Intel Celeron N3050	| Braswell	| braswell	| x86_64	|
-| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	|
-| DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	|
-| DS416j	| Marvell Armada 388 88F6828	| Armada38x	| armada38x	| armv7	|
-| DS216se	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
-| DS216play	| STM STiH412	| Monaco	| monaco	| armv7	|
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
+| RS18016xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
+| RS2416+, RS2416RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	| 	|
+| DS916+	| Intel Pentium N3710	| Braswell	| braswell	| x86_64	| 	|
+| DS716+II	| Intel Celeron N3160	| Braswell	| braswell	| x86_64	| 	|
+| DS716+	| Intel Celeron N3150	| Braswell	| braswell	| x86_64	| 	|
+| DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| braswell	| x86_64	| 	|
+| DS216+	| Intel Celeron N3050	| Braswell	| braswell	| x86_64	| 	|
+| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	| 	|
+| DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	| 	|
+| DS416j	| Marvell Armada 388 88F6828	| Armada38x	| armada38x	| armv7	| 	|
+| DS216se	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962 Update 3	|
+| DS216play	| STM STiH412	| Monaco	| monaco	| armv7	| 	|
 ---
 ### x15 Series
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RC18015xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
-| DS3615xs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	|
-| DS415+, DS1515+, DS2415+, DS1815+, RS815+, RS815RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
-| DS415play	| Intel Atom CE5335	| Evansport	| evansport	| i686	|
-| DS2015xs	| Annapurna Labs Alpine AL-514	| Alpine	| alpine	| armv7	|
-| DS715, DS1515	| Annapurna Labs Alpine AL-314	| Alpine	| alpine	| armv7	|
-| DS215+	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	|
-| RS815	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	|
-| DS115, DS215j	| Marvell Armada 375 88F6720	| Armada375	| armada375	| armv7	|
-| DS115j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
+| RC18015xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
+| DS3615xs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	| 	|
+| DS415+, DS1515+, DS2415+, DS1815+, RS815+, RS815RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	| 	|
+| DS415play	| Intel Atom CE5335	| Evansport	| evansport	| i686	| 7.1.1-42962 Update 3	|
+| DS2015xs	| Annapurna Labs Alpine AL-514	| Alpine	| alpine	| armv7	| 	|
+| DS715, DS1515	| Annapurna Labs Alpine AL-314	| Alpine	| alpine	| armv7	| 	|
+| DS215+	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	| 	|
+| RS815	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	| 7.1.1-42962 Update 3	|
+| DS115, DS215j	| Marvell Armada 375 88F6720	| Armada375	| armada375	| armv7	| 7.1.1-42962 Update 3	|
+| DS115j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962 Update 3	|
 ---
 ### x14 Series
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RS3614xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
-| RS3614xs, RS3614RPxs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	|
-| RS814+, RS814RP+, RS2414+, RS2414RP+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	|
-| DS214, DS214+, DS414, RS814	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	|
-| DS114, DS214se, DS414slim, RS214, EDS14	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
-| DS414j	| Mindspeed Comcerto C2000	| Comcerto2k	| comcerto2k	| armv7	|
-| DS214play	| Intel Atom CE5335	| Evansport	| evansport	| i686	|
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
+| RS3614xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
+| RS3614xs, RS3614RPxs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	| 	|
+| RS814+, RS814RP+, RS2414+, RS2414RP+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 7.1.1-42962 Update 3	|
+| DS214, DS214+, DS414, RS814	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	| 7.1.1-42962 Update 3	|
+| DS114, DS214se, DS414slim, RS214, EDS14	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962 Update 3	|
+| DS414j	| Mindspeed Comcerto C2000	| Comcerto2k	| comcerto2k	| armv7	| 7.1.1-42962 Update 3	|
+| DS214play	| Intel Atom CE5335	| Evansport	| evansport	| i686	| 7.1.1-42962 Update 3	|
 ---
 ### x13 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	| Latest DSM	|
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
 | RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
-| DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 	|
+| DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 7.1.1-42962 Update 3	|
 | DS213+, DS413	| Freescale P1022	| Qoriq	| qoriq	| ppc	| 6.2.4-25556 Update 6	|
 | DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	| 6.2.4-25556 Update 6	|
-| DS213j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 	|
+| DS213j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962 Update 3	|
 ---
 ### x12 Series [Latest DSM: 6.2.4-25556 Update 6]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
