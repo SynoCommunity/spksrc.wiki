@@ -28,9 +28,10 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### SA Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| SA6400 | AMD EPYC 7272	| Epyc7002	| epyc7002	| x86_64	|
 | SA3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	|
 | SA3400 | Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
-| SA3200D | Intel Xeon D-1521 x 2	| Broadwellntbap	| 	| x86_64	|
+| SA3200D | Intel Xeon D-1521 x 2	| Broadwellntbap	| broadwellntbap	| x86_64	|
 ---
 ### x23 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
