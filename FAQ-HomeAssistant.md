@@ -4,6 +4,7 @@ When enabling integrations, only pure-python module or cross-compiled modules
 delivered in package as wheels will work.
 
 
+
 ## Available Integrations
 
 Many integrations require additional native Python 3 modules that have to be
@@ -25,9 +26,9 @@ Please submit a
 you are
 interested in. We will do our best to get it available in next version update.
 
-
 This section will report "integrations" for which specific components are known
 to fail or work and their current status on DSM.
+
 
 
 ## Manually edit the Configuration
@@ -44,8 +45,25 @@ Then use the following command to edit the configuration according to
 sudo nano /var/packages/homeassistant/var/config/configuration.yaml
 ```
 
-
 When restarting the service after configuration changes, please check the service log in the webui (or in `/var/packages/homeassistant/var/homeassistant.log`).
+
+
+
+## Manually adding python modules
+
+To manually add python modules for integrations you need ssh access to your system.
+
+If such modules (and their dependencies) are pure python, you will succeed to install with:
+
+`/var/packages/homeassistant/target/env/bin/pip install {module}=={version}`
+
+Such manually installed modules can be added to a custom requirements file to get re-installed on package updates (since 2022.10.5-19).
+
+For that add your custom modules to the file:
+
+`/var/packages/homeassistant/var/requirements-custom.txt`
+
+
 
 ## Trouble shooting
 
@@ -53,10 +71,10 @@ As homeassistant has such a lot of dependent python packages, there are still in
 
 When an integration fails to install within homeassistant, this can often be solved by restarting homeassistant: since Homeassistant Core 2022.10.5 the restart in homeassistant does not work anymore. You have to stop/run in the DSM package center (or `synopkg restart homeassistant` in the shell on an ssh session).
 
+
 ## Related discussions
 
 - How to give access to usb device [#4651](https://github.com/SynoCommunity/spksrc/issues/4651#issuecomment-850561562)
-
 
 ## State of the Default Integrations (Components)
 State as of Home Assistant Package Versions
