@@ -93,7 +93,7 @@ Variable name|Explanation|Example
 `ADMIN_URL`|URL context for web based management interface. Optional|`ADMIN_URL = /`
 `RELOAD_UI`| obsolete, not documented by synology |
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
-`CHANGELOG`|Description of changes related to the SPK_REV.|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br>2. Second entry"`
+`CHANGELOG`|Description of changes related to the SPK_REV.|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br/>2. Second entry"`
 `HOMEPAGE`|Software homepage|`HOMEPAGE = http://www.transmissionbt.com`
 `LICENSE`|Software license|`LICENSE  = GPLv2/GPLv3`
 `WIZARDS_DIR`|Location of the [wizard UI files](https://developer.synology.com/developer-guide/synology_package/WIZARD_UIFILES.html)|`WIZARDS_DIR = src/wizard`
