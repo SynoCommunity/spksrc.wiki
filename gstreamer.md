@@ -1,3 +1,7 @@
+# Documentation reference
+Plugins: https://gstreamer.freedesktop.org/documentation/plugins_doc.html?gi-language=c
+Tools: https://gstreamer.freedesktop.org/documentation/tutorials/basic/gstreamer-tools.html?gi-language=c
+
 # Basic Testing
 
 ## Plugin listing
