@@ -47,3 +47,11 @@ Implemented Interfaces:
   GstPreset
 ...
 ```
+Get media information
+```
+$ ./gst-discoverer-1.0 https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm -v
+Analyzing https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm
+Done discovering https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm
+Missing plugins
+ (gstreamer|1.0|gst-discoverer-1.0|HTTPS protocol source|urisource-https)
+```
