@@ -38,7 +38,7 @@ Plugin Details:
   Source module            gst-plugins-bad
   Source release date      2022-12-19
   Binary package           GStreamer Bad Plug-ins source release
-  Origin URL               Unknown package origin
+  Origin URL               https://synocommunity.com
 
 GObject
  +----GInitiallyUnowned
@@ -53,9 +53,30 @@ Implemented Interfaces:
 ```
 Get media information
 ```
-$ ./gst-discoverer-1.0 https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm -v
+$ /var/packages/gstreamer/target/bin/gst-discoverer-1.0 https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm -v
 Analyzing https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm
 Done discovering https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm
-Missing plugins
- (gstreamer|1.0|gst-discoverer-1.0|HTTPS protocol source|urisource-https)
+
+Properties:
+  Duration: 0:00:52.250000000
+  Seekable: yes
+  Live: no
+  Tags: 
+      datetime: 2012-04-11T16:08:01Z
+      container format: Matroska
+      language code: en
+      title: Audio
+      application name: ffmpeg2theora-0.24
+      encoder: Xiph.Org libVorbis I 20090709
+      encoder version: 0
+      audio codec: Vorbis
+      nominal bitrate: 80000
+      bitrate: 80000
+      video codec: VP8 video
+  container #0: video/webm
+    Tags:
+      datetime: 2012-04-11T16:08:01Z
+      container format: Matroska
+    
+    audio #1: audio/x-vorbis, channels=(int)2, rate=(int)48000, streamheader=(buffer)< 01766f72626973000000000280bb000...
 ```
