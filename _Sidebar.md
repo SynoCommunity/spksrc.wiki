@@ -9,6 +9,7 @@
   - [dnscrypt-proxy](FAQ-dnscrypt-proxy)
   - [FFmpeg](FAQ-FFmpeg)
   - [FFsync](Firefox-Sync-Server-1.5)
+  - [Gstreamer](Gstreamer)
   - [Google Authenticator](Google-Authenticator-PAM)
   - [Home Assistant Core](FAQ-HomeAssistant)
   - [[Jellyfin]]
