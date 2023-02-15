@@ -8,7 +8,7 @@ Generally speaking, there are tree types of Python packages:
 2. Packages with (optional) C-extensions. These packages have to be compiled with GCC, and require a (cross-)compiled Python to be available along with setting up a Python `crossenv` being setup;
 3. Packages with enforced limited api/abi where you may need to limit API compatibility to Python 3.x (`cp3x`) and ABI to Python 3 (`abi3`).  Other than that theses are similar in every way to (cross-)compiled wheels using Python `crossenv`.
 
-For spksrc specifically, we also define a fourth type of package that meat any of the following two types:
+For spksrc specifically, we also define a fourth type of package that meet any of the following two types:
 - Packages with C-extensions, which depend on other cross-packages at build time;
 - Packages that need patches to be applied in order to create a working wheel.
 
