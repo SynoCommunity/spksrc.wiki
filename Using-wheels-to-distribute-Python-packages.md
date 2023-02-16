@@ -56,7 +56,7 @@ It requires and does the following:
 5. The resulting wheels and `requirements-crossenv.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging;
 
 ## Packages with limited API/ABI
-There are managed exactly the same way as packages with C-extensions above with the exception of using a `requirements-abi3.txt` file.  The API/ABI limitation can be set with the PYTHON_LIMITED_API variable such as `PYTHON_LIMITED_API = cp35` (which will fallback to Python 3.5 API).
+These are managed exactly the same way as packages with C-extensions above with the exception of using a `requirements-abi3.txt` file.  The API/ABI limitation can be set with the PYTHON_LIMITED_API variable such as `PYTHON_LIMITED_API = cp35` (which will fallback to Python 3.5 API).
 
 ## Python packages using a cross package
 Usage of `cross/` python wheels can often be circumvented by:
