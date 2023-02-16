@@ -85,7 +85,7 @@ WHEELS_BUILD_ARGS += --enable-freetype
 WHEELS_BUILD_ARGS += --enable-jpeg
 WHEELS_BUILD_ARGS += --enable-zlib
 ```
-Theses will get converted into `--global-option=build_ext --global-option=--disable-platform-guessing ...` and will be captured by `setup.py` in the build process.  The first argument of the list in brackets `[...]` must match the wheel name (and is case sensitive).  The usage of such extra argument is being captured <u>only</u> by the wheel as specified as the first argument.  No other wheel builds are affected by it.
+These will get converted into `--global-option=build_ext --global-option=--disable-platform-guessing ...` and will be captured by `setup.py` in the build process.  The first argument of the list in brackets `[...]` must match the wheel name (and is case sensitive).  The usage of such extra argument is being captured <u>only</u> by the wheel as specified as the first argument.  No other wheel builds are affected by it.
 
 ### build FLAGS
 It is also possible to pass extra `CFLAGS`, `LDFLAGS`, `CPPFLAGS` and `CXXFLAGS` to the `pip` build cross-compiling environment.  It is done similarly to pip arguments above such as:
