@@ -104,6 +104,7 @@ Cockpit | 9090 (http webgui)
 Node Exporter | tcp/9100
 Jackett | 9117
 Prowlarr |9696
+ActiveBackup Prometheus Exporter | 9763
 Tvheadend | 9981 (http), 9982 (https)
 Memcached | 11211
 RabbitMQ | 15672 (http webgui)
