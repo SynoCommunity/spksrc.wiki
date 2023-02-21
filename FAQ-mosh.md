@@ -16,3 +16,10 @@ From [Fixing mosh failing on MacOS](http://pesin.space/posts/2020-10-05-mosh-mac
 ```
 export LANG=en_US.UTF-8 LC_CTYPE=en_US.UTF-8
 ```
+
+# SRM
+
+To run mosh on a Synology Router with SRM you need to manually install the Perl package provided by Synology on their [download page](https://www.synology.com/de-de/support/download)
+
+for [RT1900ac](https://www.synology.com/de-de/support/download/RT1900ac?version=1.2#packages)
+
