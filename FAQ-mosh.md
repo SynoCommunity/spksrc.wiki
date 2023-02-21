@@ -6,7 +6,7 @@ Because of package commands installation location, it is requirement to
 explicitly provide `mosh-server` full path:
 
 ```
-mosh --server=/usr/local/bin/mosh-server user@remotesystem
+mosh --server=/var/packages/mosh/target/bin/mosh-server user@remotesystem
 ```
 
 # Troubleshooting
