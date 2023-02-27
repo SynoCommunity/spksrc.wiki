@@ -44,6 +44,7 @@ Monit | 2812
 ntopng | 3000
 squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
 OwnTone (forked-daapd) | 3689
+subversion | 3691
 Salt Master | 4505, 4506
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
