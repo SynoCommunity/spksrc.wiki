@@ -49,6 +49,7 @@ MySQL | TCP | 3306
 Presto File Server | TCP/UDP | 3360, 3361
 UPS | TCP | 3493
 iTunes | TCP | 3689
+SVN | TCP | 3690
 CIFS Scale-out Cluster | TCP | 4279, 17909, 17913, 19998, 24007, 24008, 24009-24045, 38465-38501, 
 eMule | TCP | 4662
 eMule | UDP | 4672
