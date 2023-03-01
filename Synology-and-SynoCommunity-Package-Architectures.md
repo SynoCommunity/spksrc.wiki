@@ -184,7 +184,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x09 Series [Latest DSM: 4.2-3259]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	|
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| DS109+, DS209+II, DS409+, DS409RP+, DS509+	| Freescale MPC8533	| Ppc853x	| ppc853x	| ppc	|
+| DS109+, DS209+II, DS409+, RS409RP+, DS509+	| Freescale MPC8533	| Ppc853x	| ppc853x	| ppc	|
 | DS209+	| Freescale MPC8241	| Ppc824x	| ppc824x	| ppc	|
 | DS109, DS209, DS409, DS409slim, RS409	| Marvell Kirkwood 88F6281	| 88f628x	| 88f6281	| armv5	|
 | DS109j, DS209j	| Freescale MPC8241	| Powerpc	| powerpc	| ppc	|
