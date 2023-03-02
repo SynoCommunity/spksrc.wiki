@@ -36,6 +36,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x23 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS1823xs+, RS2423+, RS2423RP+	| AMD Ryzen V1780B	| V1000	| v1000	| x86_64	|
 | DS923+, DS723+	| AMD Ryzen R1600	| R1000	| r1000	| x86_64	|
 | DS223	| Realtek RTD1619B	| rtd1619b	| rtd1619b	| aarch64 (armv8)	|
 ---
