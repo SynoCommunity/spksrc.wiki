@@ -19,6 +19,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| purley	| x86_64	|
 | FS3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	|
+| FS3410 | Intel Xeon D-1541	| Broadwellnkv2	| broadwellnkv2	| x86_64	|
 | FS3400 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | FS3017 | Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
 | FS2500 | AMD Ryzen V1780B	| V1000	| v1000	| x86_64	|
@@ -29,7 +30,9 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | SA6400 | AMD EPYC 7272	| Epyc7002	| epyc7002	| x86_64	|
+| SA3610 | Intel Xeon D-1567	| Broadwellnkv2	| broadwellnkv2	| x86_64	|
 | SA3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	|
+| SA3410 | Intel Xeon D-1541	| Broadwellnkv2	| broadwellnkv2	| x86_64	|
 | SA3400 | Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
 | SA3200D | Intel Xeon D-1521 x 2	| Broadwellntbap	| broadwellntbap	| x86_64	|
 ---
