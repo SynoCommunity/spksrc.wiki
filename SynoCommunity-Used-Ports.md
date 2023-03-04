@@ -82,6 +82,7 @@ Vaultwarden | 8180
 Headphones | 8181
 Headphones Custom | 8182
 ympd | 8184
+myMPD | 8185
 pyLoad | 8190
 ffsync | tcp/8192
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
