@@ -80,7 +80,7 @@ vainfo: Supported profile and entrypoints
       VAProfileVP9Profile0            :	VAEntrypointVLD
 ```
 
-If inexistant like on virtual DSM:
+If non-existant like on virtual DSM:
 ```
 $ vainfo 
 Trying display: drm
