@@ -11,10 +11,83 @@ Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](http
 FFMPEG ultimate guide: https://img.ly/blog/ultimate-guide-to-ffmpeg/
 
 ## How to check supported formats and encoders
+Ref: https://dev.to/drsensor/list-of-helpful-ffmpeg-command-for-checking-capabilities-1110
 
-TODO retreive hgy59 reply with explanation
+How to list all filter options:
+```
+$ ffmpeg -hide_banner -filters
+Filters:
+  T.. = Timeline support
+  .S. = Slice threading
+  ..C = Command support
+  A = Audio input/output
+  V = Video input/output
+  N = Dynamic number and/or type of input/output
+  | = Source or sink filter
+ T.. adelay           A->A       Delay one or more audio channels.
+ ... aecho            A->A       Add echoing to the audio.
+...
+```
 
+How to list hardware acceleration:
+```
+$ ffmpeg -hide_banner -hwaccels
+Hardware acceleration methods:
+vaapi
+qsv
+drm
+```
 
+On Intel type processor, validate hardware acceleration:
+
+```
+$ sudo su -s /bin/bash sc-ffmpeg -c '/var/packages/ffmpeg/target/bin/vainfo'
+Trying display: drm
+libva info: VA-API version 1.16.0
+libva info: Trying to open /var/packages/ffmpeg/target/lib/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_16
+libva info: va_openDriver() returns 0
+vainfo: VA-API version: 1.16 (libva 2.16.0)
+vainfo: Driver version: Intel iHD driver for Intel(R) Gen Graphics - 22.5.4 (25c8ffa0)
+vainfo: Supported profile and entrypoints
+      VAProfileNone                   :	VAEntrypointVideoProc
+      VAProfileNone                   :	VAEntrypointStats
+      VAProfileMPEG2Simple            :	VAEntrypointVLD
+      VAProfileMPEG2Main              :	VAEntrypointVLD
+      VAProfileH264Main               :	VAEntrypointVLD
+      VAProfileH264Main               :	VAEntrypointEncSlice
+      VAProfileH264Main               :	VAEntrypointFEI
+      VAProfileH264Main               :	VAEntrypointEncSliceLP
+      VAProfileH264High               :	VAEntrypointVLD
+      VAProfileH264High               :	VAEntrypointEncSlice
+      VAProfileH264High               :	VAEntrypointFEI
+      VAProfileH264High               :	VAEntrypointEncSliceLP
+      VAProfileVC1Simple              :	VAEntrypointVLD
+      VAProfileVC1Main                :	VAEntrypointVLD
+      VAProfileVC1Advanced            :	VAEntrypointVLD
+      VAProfileJPEGBaseline           :	VAEntrypointVLD
+      VAProfileJPEGBaseline           :	VAEntrypointEncPicture
+      VAProfileH264ConstrainedBaseline:	VAEntrypointVLD
+      VAProfileH264ConstrainedBaseline:	VAEntrypointEncSlice
+      VAProfileH264ConstrainedBaseline:	VAEntrypointFEI
+      VAProfileH264ConstrainedBaseline:	VAEntrypointEncSliceLP
+      VAProfileVP8Version0_3          :	VAEntrypointVLD
+      VAProfileVP8Version0_3          :	VAEntrypointEncSlice
+      VAProfileHEVCMain               :	VAEntrypointVLD
+      VAProfileHEVCMain               :	VAEntrypointEncSlice
+      VAProfileHEVCMain               :	VAEntrypointFEI
+      VAProfileHEVCMain10             :	VAEntrypointVLD
+      VAProfileVP9Profile0            :	VAEntrypointVLD
+```
+
+If inexistant like on virtual DSM:
+```
+$ vainfo 
+Trying display: drm
+error: failed to initialize display
+```
+
+### x265 specific
 For a specific feature like [10bits support in HEVC](https://askubuntu.com/questions/922563/set-bit-depth-in-ffmpeg-encoding-for-hevc):
 
 ```
