@@ -40,7 +40,7 @@ drm
 
 On Intel type processor, validate hardware acceleration:
 * Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
-* As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group
+* As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group.
 ```
 $ sudo su -s /bin/bash sc-ffmpeg -c '/var/packages/ffmpeg/target/bin/vainfo'
 Trying display: drm
@@ -86,6 +86,30 @@ If access restricted or non-existant such as on virtual DSM:
 $ vainfo 
 Trying display: drm
 error: failed to initialize display
+```
+
+How to list encoders|decoders|codecs
+```
+$ ffmpeg -hide_banner -encoders
+$ ffmpeg -hide_banner -decoders
+$ ffmpeg -hide_banner -codecs
+```
+
+How to list details of a specific encoder|decoder|codec
+```
+$ ffmpeg -hide_banner -h encoder=<encoder>
+$ ffmpeg -hide_banner -h decoder=<decoder>
+```
+Example for HEVC:
+```
+$ ffmpeg -hide_banner -h decoder=hevc
+Decoder hevc [HEVC (High Efficiency Video Coding)]:
+    General capabilities: dr1 delay threads 
+    Threading capabilities: frame and slice
+    Supported hardware devices: vaapi 
+HEVC decoder AVOptions:
+  -apply_defdispwin  <boolean>    .D.V....... Apply default display window from VUI (default false)
+  -strict-displaywin <boolean>    .D.V....... stricly apply default display window size (default false)
 ```
 
 ### x265 specific
