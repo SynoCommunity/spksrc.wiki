@@ -39,7 +39,8 @@ drm
 ```
 
 On Intel type processor, validate hardware acceleration:
-
+* Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
+* As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group
 ```
 $ sudo su -s /bin/bash sc-ffmpeg -c '/var/packages/ffmpeg/target/bin/vainfo'
 Trying display: drm
@@ -80,7 +81,7 @@ vainfo: Supported profile and entrypoints
       VAProfileVP9Profile0            :	VAEntrypointVLD
 ```
 
-If non-existant like on virtual DSM:
+If access restricted or non-existant such as on virtual DSM:
 ```
 $ vainfo 
 Trying display: drm
