@@ -3,8 +3,14 @@
 FFmpeg provides a set of command line tools to process audio and video media
 files.
 
-Commands are located in `/usr/local/ffmpeg/bin` and libraries are required by
-other packages. In DSM 7.0, they are located in `/volume1/@appstore/ffmpeg/bin`. 
+Commands are located in `/usr/local/ffmpeg<version>/bin` and libraries are required by
+other packages. In DSM 7.0, they are located in `/volume1/@appstore/ffmpeg<version>/bin`.
+
+Symbolic links are made available thru `/usr/local/bin` as the following where the latest installed version will become default `ffmpeg`:
+* `ffmpeg4`
+* `ffmpeg5`
+* `ffmpeg6`
+* `ffmpeg` -> Last installed version
 
 Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/ffmpeg-master-latest-win64-gpl.zip)
 
