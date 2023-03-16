@@ -90,7 +90,6 @@ error: failed to initialize display
 
 ### x265 specific
 For a specific feature like [10bits support in HEVC](https://askubuntu.com/questions/922563/set-bit-depth-in-ffmpeg-encoding-for-hevc):
-
 ```
 $ /usr/local/ffmpeg/bin/x265 -V -D10
 
