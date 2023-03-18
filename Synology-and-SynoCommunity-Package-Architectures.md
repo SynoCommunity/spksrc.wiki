@@ -27,6 +27,11 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | FS1018 | Intel Pentium D1508	| Broadwellnk	| broadwellnk	| x86_64	|
 ---
+### HD Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| HD6500 | Intel Xeon Silver 4210R x 2	| Purley	| purley	| x86_64	|
+---
 ### SA Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
