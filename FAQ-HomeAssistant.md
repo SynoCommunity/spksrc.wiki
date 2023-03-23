@@ -71,6 +71,11 @@ As homeassistant has such a lot of dependent python packages, there are still in
 
 When an integration fails to install within homeassistant, this can often be solved by restarting homeassistant: since Homeassistant Core 2022.10.5 the restart in homeassistant does not work anymore. You have to stop/run in the DSM package center (or `synopkg restart homeassistant` in the shell on an ssh session).
 
+Home Assistant logs are located in the directory:
+`/var/packages/homeassistant/var`
+For example: homeassistant.log
+
+ 
 
 ## Related discussions
 
