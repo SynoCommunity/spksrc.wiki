@@ -15,6 +15,7 @@
   - [[Jellyfin]]
   - [[Kiwix]]
   - [[matrix] Synapse homeserver](https://github.com/SynoCommunity/spksrc/wiki/Synapse-homeserver-package)
+  - [Mono](FAQ-Mono)
   - [Mosh](FAQ-mosh)
   - [Mosquitto](FAQ-Mosquitto)
   - [[Node-Exporter]]
