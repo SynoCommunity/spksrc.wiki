@@ -45,4 +45,4 @@ There is another option to update the ca certificate store
 
 _There where some long lasting issues, that are fixed now_
 - Until Version `5.20.1.34-19` there was an issue on DSM 7 (fixed in [Mono: fix DSM 7 compatibility (#5604)](https://github.com/SynoCommunity/spksrc/pull/5604))
-- Packages for aarch64 on DSM 6.1 had an error in the TSL library for all mono packages with versions > 5.8 (see [Mono 5.18 SSL store problems on aarch64 platforms](https://github.com/SynoCommunity/spksrc/issues/3666))
+- Packages for aarch64 on DSM 6.1 had an error in the TLS library for all mono packages with versions > 5.8 (see [Mono 5.18 SSL store problems on aarch64 platforms](https://github.com/SynoCommunity/spksrc/issues/3666))
