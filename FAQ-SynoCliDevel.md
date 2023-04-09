@@ -1,4 +1,4 @@
-Starting page related to SynoCommunity Command Line Interface (CLI) Development package.
+Placeholder page related to SynoCommunity Command Line Interface (CLI) Development package.
 
 This package provides the following:
 - automake 1.65.5
