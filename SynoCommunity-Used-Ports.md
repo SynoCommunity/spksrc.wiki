@@ -97,6 +97,7 @@ Radarr | tcp/8310
 [Syncthing](https://docs.syncthing.net/users/firewall.html) | tcp/8384 (http gui), tcp/22000, udp/21027
 Gitea | 8418
 restic-rest-server | 8500
+Readarr | 8787
 Demoservice | 8888
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
