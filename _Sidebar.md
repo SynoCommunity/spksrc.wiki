@@ -23,6 +23,7 @@
   - [[SaltStack]]
   - [SickBeard Custom](FAQ-SickBeard-custom)
   - [SynoCLI-Disk](FAQ-SynoCliDisk)
+  - [SynoCLI-Devel](FAQ-SynoCliDevel)
   - [SynoCLI-File](FAQ-SynoCliFile)
   - [SynoCLI-Kernel](FAQ-SynocliKernel-(usbserial,-linuxtv))
   - [SynoCLI-Misc.](FAQ-SynoCliMisc)
