@@ -332,6 +332,7 @@ State as of Home Assistant Package Versions
 | ✔️	| LIFX	| 0.114.2	| 	|
 | ✔️	| LiteJet	| 2021.4.6	| 	|
 | ✔️	| Litter-Robot	| 2021.4.6	| 	|
+| ✔️	| LIVISI Smart Home	| 2023.1.7	| 	|
 | ✔️	| Local IP-Address	| 0.114.2	| 	|
 | ✔️	| Locative	| 0.114.2	| Webhook	|
 | ✔️	| Logi Circle	| 0.114.2	| 	|
