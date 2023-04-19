@@ -150,7 +150,6 @@ sudo mv -f /var/packages/VideoStation/target/lib/libsynovte.so.old /var/packages
 ```
 (Thanks [@GermanChap](https://github.com/GermanChap))
 
-Recent VideoStation version no longer loads SynoCommunity ffmpeg libraries. I
-should not recommend that but there is a process to downgrade it:
-https://github.com/SynoCommunity/spksrc/issues/2952#issuecomment-337214013
+Recent VideoStation version no longer natively loads SynoCommunity ffmpeg libraries. 
+There is a maintained automated patcher based on previous Gist: https://github.com/AlexPresso/VideoStation-FFMPEG-Patcher
 
