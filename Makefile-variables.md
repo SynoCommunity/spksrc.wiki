@@ -26,10 +26,11 @@ Variable name|Explanation|Example
 `%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=umurmur_configure` `POST_PATCH_TARGET=python_post_patch`
 `ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
+`CMAKE_DISABLE_EXE_LINKER_FLAGS`| Normally part of the CMAKE toolchain file are being set both `CMAKE_EXE_LINKER_FLAGS` and `CMAKE_SHARED_LINKER_FLAGS`.  Although in some rare cases `CMAKE_EXE_LINKER_FLAGS` ends-up mixing-up linking where libraries aren't being found.|`CMAKE_DISABLE_EXE_LINKER_FLAGS = 1`
 `CMAKE_USE_NASM`|Disabled by default (e.g. `0`).  If set to `1` it enable building `native/nasm` and add it the the `PATH` environment variable|`CMAKE_USE_NASM = 1`
 `CMAKE_USE_NINJA`|Disabled by default (e.g. `0`).  If set to `1` it enable using Ninja for building|`CMAKE_USE_NINJA = 1`
 `CMAKE_USE_TOOLCHAIN_FILE`|By default always `ON`.  Allow using CMake build in "legacy" mode where it mimics autoconf style and set the environment as "target" hiding "host" tools instead of using normal cross-compiling mode with toolchain files https://cmake.org/cmake/help/book/mastering-cmake/chapter/Cross%20Compiling%20With%20CMake.html.  This is mainly used for sources that have issues / do not support building with normal cross-compiling toolchain files.|`CMAKE_USE_TOOLCHAIN_FILE = OFF`
-`COMPILE_MAKE_OPTIONS`| Additional parameters to add to the make command for package compilation | `COMPILE_MAKE_OPTIONS = -f Makefile.linux` 
+`COMPILE_MAKE_OPTIONS`| Additional parameters to add to the make command for package compilation | `COMPILE_MAKE_OPTIONS = -f Makefile.linux`
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
 `DEPENDS`|package depends on those tools or libraries. |`DEPENDS = cross/openssl`
 `GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
