@@ -40,6 +40,8 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [hexdump](https://linux.die.net/man/1/hexdump) - ascii, decimal, hexadecimal, octal dump. [GPLv2]
 
+- [lsblk](https://linux.die.net/man/8/lsblk) - list block devices. [GPLv2]
+
 - [lscpu](https://linux.die.net/man/1/lscpu) - display information about the CPU architecture. [GPLv2]
 
 - [lsipc](https://man7.org/linux/man-pages/man1/lsipc.1.html) - show information on IPC facilities currently employed in the system. [GPLv2]
