@@ -2,6 +2,7 @@
 - [Packages](Package-Documentation-Index)
   - [[Adminer]]
   - [Beets](FAQ-beets)
+  - [[cloudflared]]
   - [[Comskip]]
   - [Debian Chroot](Debian-Chroot)
   - [Deluge](FAQ-Deluge)
