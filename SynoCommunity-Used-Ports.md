@@ -51,6 +51,7 @@ Couchpotatoserver Custom | 5053
 Nzbhydra | 5075
 Ejabberd | tcp/5280 (http webgui)
 plexivity | 6060
+redis | 6379
 mpd | 6600 (daemon) 6680 (http stream)
 BitlBee | 6667 (irc)
 Bazarr | 6767
