@@ -7,7 +7,9 @@ With synocli-net >= v2.0 the fritzctl tool is not bundled anymore. The respectiv
 ---
 
 The `synocli-net` package provides some network related tools to advanced Linux users:
-- [nmap](https://nmap.org/) <br/> Nmap ("Network Mapper") is a free and open source utility for network discovery and security auditing. [GPLv2]
+- [nmap](https://nmap.org/) <br/> Nmap ("Network Mapper") is a free and open source utility for network discovery and security auditing. Tools in package: `nmap`, `ncat`, `ndiff`, `nping`. [GPLv2]
+
+- [netcat](https://netcat.sourceforge.net/) <br/> Netcat is a featured networking utility which reads and writes data across network connections, using the TCP/IP protocol. [GPLv2]
 
 - [tmux](http://tmux.github.io) <br/> tmux is a terminal multiplexer, it enables a number of terminals or windows to be accessed and controlled from a single terminal. tmux is intended to be a simple, modern, BSD-licensed alternative to programs such as GNU screen. [BSD]
 
@@ -40,9 +42,9 @@ For fingerprinting and resource updates the `Perl` package is required. [MIT]
 
 - [etherwake](https://linux.die.net/man/8/ether-wake) <br/> Generate and transmit a Wake-On-LAN (WOL) Magic Packet. [GPL]
 
-- telnet and whois from [inetutils](https://www.gnu.org/software/inetutils/) <br/> GNU network utilities. [GPLv3]
+- `telnet` and `whois` from [inetutils](https://www.gnu.org/software/inetutils/) <br/> GNU network utilities. [GPLv3]
 
-- dig, mdig, delv and arpaname from [ISC](https://www.isc.org/) <br/> BIND (Berkeley Internet Name Domain) is a complete, highly portable implementation of the DNS (Domain Name System) protocol. [MPL 2.0]
+- `dig`, `mdig`, `delv` and `arpaname` from [ISC](https://www.isc.org/) <br/> BIND (Berkeley Internet Name Domain) is a complete, highly portable implementation of the DNS (Domain Name System) protocol. [MPL 2.0]
 
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your system.
