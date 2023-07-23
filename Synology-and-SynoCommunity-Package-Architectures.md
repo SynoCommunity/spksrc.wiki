@@ -42,6 +42,12 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | SA3400 | Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
 | SA3200D | Intel Xeon D-1521 x 2	| Broadwellntbap	| broadwellntbap	| x86_64	|
 ---
+### x24 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS224+	| Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
+| DS124	| Realtek RTD1619B	| rtd1619b	| rtd1619b	| aarch64 (armv8)	|
+---
 ### x23 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
