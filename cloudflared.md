@@ -26,6 +26,6 @@ There have been several reports of service working correctly for some time and t
 ![task scheduler task settings tab](https://github.com/SynoCommunity/spksrc/assets/55098497/841d9503-6d04-4d50-969f-26cb5f9a2b95)
 
 ## Client is showing up as outdated in the dashboard/When is update
-TL;DR: It doesn't matter, everything will keep working as intended, most likely the newer version isn't faster/safer/etc. than the one you currently have.
+TL;DR: It doesn't matter, everything will keep working as intended, most likely the newer version isn't faster/safer/etc. than the one you currently have. [Cloudflare supports the previous year of `cloudflared` releases](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/#deprecated-releases).
 
 Updating the package takes time and everyone here is a volunteer, so don't expect every little patch to be packaged. Update frequency will highly depend on actual changes in cloudflared, the list of which you can find [here](https://github.com/cloudflare/cloudflared/blob/master/RELEASE_NOTES). As you can see, a lot of changes are related only to the development and the official packaging processes and will not affect you in any meaningful way. If you feel like the package needs to updated, please specify what changes do you find important to warrant a package update. If you'd like you can explain how it affects your workflow, but simply mentioning the change will likely be enough most of the time.
