@@ -6,6 +6,8 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [bc](https://www.gnu.org/software/bc/manual/bc.html) - GNU bc is an arbitrary precision numeric processing language. [GPLv3]
 
+- [uhubctl](https://github.com/mvp/uhubctl) - USB hub per-port power control. [GPLv2]
+
 ## From [moreutils](https://joeyh.name/code/moreutils/)
 
 - [errno](https://linux.die.net/man/3/errno) - number of last error. [GPLv2]
@@ -54,6 +56,7 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [whereis](https://linux.die.net/man/1/whereis) - locate the binary, source, and manual page files for a command. [GPLv2]
 
+- [zramctl](https://man7.org/linux/man-pages/man8/zramctl.8.html) - set up and control zram devices. [GPLv2]
 ---
 
 As **requirement**, [enable SSH service](FAQ-ssh) to gain access to your
