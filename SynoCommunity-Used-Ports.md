@@ -115,6 +115,7 @@ Tvheadend | 9981 (http), 9982 (https)
 Memcached | 11211
 RabbitMQ | 15672 (http webgui)
 Ps3netsrv | 38008
+Kopia | 51515
 UrBackup | 55414
 uMurmur (µMurmur) | tcp/64738 (server), udp/64738 (voip)
 
