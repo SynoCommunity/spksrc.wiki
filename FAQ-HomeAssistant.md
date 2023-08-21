@@ -86,7 +86,7 @@ State as of Home Assistant Package Versions
 - 2021.9.7-15
 - 2022.10.5-19
 - 2023.1.7-20
-- 2023.7.3-21
+- 2023.7.3-21 WARNING: only aarch64 and x64 archs are used to validate working integrations in the list below. Integrations depending on av-libraries (ha-av) will not work on other archs. Also additional integrations will not work on PPC (qoriq) based models.
 
 | 🏁	| Name	| HA Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
