@@ -55,7 +55,7 @@ eMule | TCP | 4662
 eMule | UDP | 4672
 DSM | TCP | 5000-5001
 Video Station | TCP | 5002, 5004, 9025-9040, 65001
-WebDAV, CalDAV | TCP | 5005-5006
+WebDAV, CalDAV | TCP | 5005-5006, 38008, 38443
 Bonjour | TCP | 5353
 High Availability (HA) | TCP/UDP | 5405, 5406
 Active Backup for Business | TCP | 5510, 5985, 5986
