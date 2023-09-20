@@ -114,7 +114,7 @@ ActiveBackup Prometheus Exporter | 9763
 Tvheadend | 9981 (http), 9982 (https)
 Memcached | 11211
 RabbitMQ | 15672 (http webgui)
-Ps3netsrv | 38008
+Ps3netsrv | 14167 (38008 until 1.47.37-7 - used by Synology Calendar CalDAV port http)
 Kopia | 51515
 UrBackup | 55414
 uMurmur (µMurmur) | tcp/64738 (server), udp/64738 (voip)
