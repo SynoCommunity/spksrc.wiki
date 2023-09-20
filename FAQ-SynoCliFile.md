@@ -42,7 +42,7 @@ regex pattern. [public domain/Unlicense]
 
 - [bat](https://github.com/sharkdp/bat) <br/> A cat(1) clone with wings. [MIT or Apache 2.0]
 
-- [exa](https://the.exa.website/) <br/> A modern replacement for `ls`. [MIT]
+- [eza](https://eza.rocks/) (replacement for [exa](https://the.exa.website/))<br/> A modern replacement for `ls`. [MIT]
 
 - [jupp](http://www.mirbsd.org/jupp.htm) <br/>text editor jupp comes with the editor flavours known from joe, specifically, jmacs, joe, jpico, jstar, and rjoe. [GPLv1]
 
