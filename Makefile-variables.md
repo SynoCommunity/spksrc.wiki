@@ -14,10 +14,19 @@ Variable name|Explanation|Example
 
 ## Available Variables in `src/service-setup.sh`
 
-Variable name|Explanation|Example
------------------------|-----------|----
-`SYNOPKG_PKGDEST`|Default application path. Variable provided by Synology DSM environment natively.|`/var/packages/<app>/target`
-`SYNOPKG_SPKVAR`|Default application var directory|DSM6:<br>`/var/packages/<app>/target/var`<br>DSM7:<br>`/var/packages/<app>/var`
+Most of the variables are provided by Synology DSM environment natively.
+
+**REMARKS:**<br/>
+No all variables are available in all installation steps (i.e. `SYNOPKG_PKGDEST` is not available in `service_preinst`).
+
+Variable name | Explanation | Value(s)
+----------------------- |----------- |---- 
+`SYNOPKG_PKGNAME` | Package name. <br/>All package names in SynoCommunity have lower case letters only and Packages of Synology start with uppercase letter. | `<pkg_name>`<br/> (i.e. `python311`, `synocli-file`, ...)
+`SYNOPKG_PKGDEST_VOL` | The volume of the package installation. | `/volume1`, `/volume2`, ...
+`SYNOPKG_PKGDEST` | Package installation path. | `/var/packages/<pkg_name>/target`<br/>The real name is `${SYNOPKG_PKGDEST_VOL}/@appstore/${SYNOPKG_PKGNAME}`
+`SYNOPKG_PKGVAR` | Package var directory.<br/>Synology provides this variable for DSM >= 7, but our generic installer adds this for other DSM versions for compatibility. You always can use `/var/packages/<pkg_name>/var` to access this folder (i.e. in config files). | `/var/packages/<pkg_name>/var`<br>real name on DSM7:<br>`${SYNOPKG_PKGDEST_VOL}/@appdata/${SYNOPKG_PKGNAME}`
+
+
 
 ## Available Variables in cross/ Makefiles
 
