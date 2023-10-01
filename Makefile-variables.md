@@ -109,7 +109,7 @@ Variable name|Explanation|Example
 `SERVICE_CERT_RELOAD`|Package-relative path to a script for reloading the service after certificate changes|`SERVICE_CERT_RELOAD = tools/ca_reloader.sh`
 `SERVICE_CERT`|Configure DSM certificate management for this service name from the firewall config file (*.sc). If several services are defined, only one can be picked here.|`SERVICE_CERT = syncthing_webui`
 `SERVICE_COMMAND`|Service complete command line to fork with [generic service support](Service-Support)|`SERVICE_COMMAND = $${SYNOPKG_PKGDEST}/bin/myservice --port $${SERVICE_PORT}`
-`SERVICE_EXE` _(deprecated)_ |Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)<br>Deprecated as not supported with DSM 7.|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
+`SERVICE_EXE` _(not supported)_ |Process executable absolute path for BusyBox `start-stop-daemon` with [generic service support](Service-Support)<br>Deprecated as not supported with DSM 7.|`SERVICE_EXE = $${SYNOPKG_PKGDEST}/bin/myservice`
 `SERVICE_OPTIONS`|Process options for BusyBox `start-stop-daemon` with [generic service support](Service-Support)|`SERVICE_OPTIONS = --configuration $${SYNOPKG_PKGDEST}/var/myservice.conf --port $${SERVICE_PORT}`
 `SERVICE_PORT_ALL_USERS`|Grant access to DSM shortcut for all users. Default is `true`|`SERVICE_PORT_ALL_USERS = true`
 `SERVICE_PORT_PROTOCOL`|Protocol for DSM shortcut. Default is `http`|`SERVICE_PORT_PROTOCOL=https`
@@ -118,8 +118,9 @@ Variable name|Explanation|Example
 `SERVICE_PORT`|TCP port of [generic service support](Service-Support) for firewall and DSM UI shortcut. For new packages please choose a free port and update the list [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports)|`SERVICE_PORT = 8080`
 `SERVICE_SETUP`|Shell script functions and variables for package [specific installation or service startup/stop process](Service-Support). Is not DSM `start-stop-status` script. When ever possible prefere `SERVICE_SETUP` over `SSS_SCRIPT` and `INSTALLER_SCRIPT`.|`SERVICE_SETUP = src/service-setup.sh`
 `SERVICE_USER`|Runtime user account for [generic service support](Service-Support). `auto` is recommended|`SERVICE_USER=auto`
-`SERVICE_WIZARD_GROUP`|Variable name from wizard which holds group name which controls service permissions to files on Shared Folder|`SERVICE_WIZARD_GROUP = wizard_group`
-`SERVICE_WIZARD_SHARE`|Variable name from wizard which holds service storage on Shared Folder|`SERVICE_WIZARD_SHARE = wizard_share`
+`SERVICE_WIZARD_GROUP` (not supported)|Variable name from wizard which holds group name which controls service permissions to files on Shared Folder (not supported anymore) |`SERVICE_WIZARD_GROUP = wizard_group`
+`SERVICE_WIZARD_SHARE` (deprecated) |Variable name from wizard which holds service storage on Shared Folder (deprecated, use SERVICE_WIZARD_SHARENAME) |`SERVICE_WIZARD_SHARE = wizard_share`
+`SERVICE_WIZARD_SHARENAME` |Variable name from wizard which holds service storage on Shared Folder |`SERVICE_WIZARD_SHARENAME = wizard_sharename`
 `SPK_COMMANDS`|List of `folder/command` to create soft links in `/usr/local/{folder}` for command line tools.<br>Requires use of generic installer. |`SPK_COMMANDS = bin/lua bin/luac`
 `SPK_DEPENDS`|Packages that must be installed before installation of this package is allowed|`SPK_DEPENDS = "python3>=3.7.7-15:gnupg>=2.1.6"`
 `SPK_ICON`|Icon to be used in DSM. Must be of quadratic shape. Use at least 256x256 pixel. |`SPK_ICON = src/deluge.png`
