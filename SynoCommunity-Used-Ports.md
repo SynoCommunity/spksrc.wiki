@@ -39,6 +39,7 @@ DarkStat| 667
 dante-sockd | tcp/1080 (default, different port can be defined in install wizard)
 Node-RED | tcp/1880
 Mosquitto | tcp/1883
+go2rtc | tcp/1984 (API, HTTP)
 Museek-plus (obsolete) | 2240, 2242
 Monit | 2812
 ntopng | 3000
@@ -100,6 +101,8 @@ Radarr | tcp/8310
 [Syncthing](https://docs.syncthing.net/users/firewall.html) | tcp/8384 (http gui), tcp/22000, udp/21027
 Gitea | 8418
 restic-rest-server | 8500
+go2rtc | tcp/8554 (RTSP)
+go2rtc | 8555 (WebRTC)
 Readarr | 8787
 Demoservice | 8888
 SickRage | 8899
@@ -113,8 +116,9 @@ Prowlarr |9696
 ActiveBackup Prometheus Exporter | 9763
 Tvheadend | 9981 (http), 9982 (https)
 Memcached | 11211
-RabbitMQ | 15672 (http webgui)
 Ps3netsrv | 14167 (38008 until 1.47.37-7 - used by Synology Calendar CalDAV port http)
+RabbitMQ | 15672 (http webgui)
+go2rtc | udp/18443 (SRTP)
 Kopia | 51515
 UrBackup | 55414
 uMurmur (µMurmur) | tcp/64738 (server), udp/64738 (voip)
