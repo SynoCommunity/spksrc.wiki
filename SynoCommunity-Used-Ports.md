@@ -48,6 +48,7 @@ FirebirdSQL | 3050
 OwnTone (forked-daapd) | 3689
 subversion | 3691
 Salt Master | 4505, 4506
+navidrome | 4533
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
 Nzbhydra | 5075
