@@ -17,7 +17,7 @@ Variable name|Explanation|Example
 Most of the variables are provided by Synology DSM environment natively.
 
 **REMARKS:**<br/>
-No all variables are available in all installation steps (i.e. `SYNOPKG_PKGDEST` is not available in `service_preinst`).
+Not all variables are available in all installation steps (i.e. `SYNOPKG_PKGDEST` is not available in `service_preinst`).
 
 Variable name | Explanation | Value(s)
 ----------------------- |----------- |---- 
