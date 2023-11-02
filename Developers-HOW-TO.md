@@ -64,10 +64,10 @@ Creating an SPK usually starts with cross-compiling the underlying package and i
 * Try to cross-compile and fix issues as they come (missing dependencies, configure arguments, patches):
 
   * ``cd spksrc/cross/newpackage/``;
-  * ``make arch-x64``;
+  * ``make arch-x64-7.1``;
   * Use ``make clean`` to clean up the whole working directory after a failed attempt.
   * Compile for any arm arch to validate cross compilation.
-  * ``make arch-armv7``;
+  * ``make arch-armv7-7.1``;
 
 Once you have been able to successfully cross-compile the package:
 * Create a PLIST file with the same syntax as
