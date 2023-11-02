@@ -11,7 +11,7 @@ Let's start with building the Transmission package from start to finish:
     cd spksrc/
     make setup
     cd spk/transmission
-    make arch-88f6281
+    make arch-88f6281-6.2.3
 
 There are [alternatives](https://github.com/SynoCommunity/spksrc/wiki/Alternative-Build-Commands) to this command to run a build.
 
