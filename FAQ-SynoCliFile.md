@@ -44,13 +44,15 @@ regex pattern. [public domain/Unlicense]
 
 - [eza](https://eza.rocks/) (replacement for [exa](https://the.exa.website/))<br/> A modern replacement for `ls`. [MIT]
 
-- [jupp](http://www.mirbsd.org/jupp.htm) <br/>text editor jupp comes with the editor flavours known from joe, specifically, jmacs, joe, jpico, jstar, and rjoe. [GPLv1]
+- [lsd](https://github.com/lsd-rs/lsd/) (LSDeluxe)<br/> The next gen `ls` command. [Apache 2.0]
 
-- [nnn](https://github.com/jarun/nnn) <br/>nnn (n³) is a full-featured terminal file manager. [2-clause BSD]
+- [jupp](http://www.mirbsd.org/jupp.htm) <br/> Text editor jupp comes with the editor flavours known from joe, specifically, jmacs, joe, jpico, jstar, and rjoe. [GPLv1]
 
-- [iconv](https://linux.die.net/man/1/iconv) <br/>Convert encoding of given files from one encoding to another. [GPL]
+- [nnn](https://github.com/jarun/nnn) <br/> nnn (n³) is a full-featured terminal file manager. [2-clause BSD]
 
-- [dos2unix](https://waterlan.home.xs4all.nl/dos2unix.html) <br/>Convert text files with DOS or Mac line breaks to Unix line breaks and vice versa. [FreeBSD style]
+- [iconv](https://linux.die.net/man/1/iconv) <br/> Convert encoding of given files from one encoding to another. [GPL]
+
+- [dos2unix](https://waterlan.home.xs4all.nl/dos2unix.html) <br/> Convert text files with DOS or Mac line breaks to Unix line breaks and vice versa. [FreeBSD style]
 ---
 
 As **requirement**, [enable SSH service](FAQ-ssh) to gain access to your
