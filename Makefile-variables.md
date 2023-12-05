@@ -35,6 +35,7 @@ Variable name|Explanation|Example
 `%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=umurmur_configure` `POST_PATCH_TARGET=python_post_patch`
 `ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
+`CARGO_BUILD_ARGS`|When building a Rust binary, you can add additional installation options. Specify each option in a separate statement.  This must not include the `--path` option (see `RUST_SRC_DIR`)|`CARGO_BUILD_ARGS = --no-default-features`<br/>`CARGO_BUILD_ARGS += --locked`
 `CMAKE_DISABLE_EXE_LINKER_FLAGS`| Normally part of the CMAKE toolchain file are being set both `CMAKE_EXE_LINKER_FLAGS` and `CMAKE_SHARED_LINKER_FLAGS`.  Although in some rare cases `CMAKE_EXE_LINKER_FLAGS` ends-up mixing-up linking where libraries aren't being found.|`CMAKE_DISABLE_EXE_LINKER_FLAGS = 1`
 `CMAKE_USE_NASM`|Disabled by default (e.g. `0`).  If set to `1` it enable building `native/nasm` and add it the the `PATH` environment variable|`CMAKE_USE_NASM = 1`
 `CMAKE_USE_NINJA`|Disabled by default (e.g. `0`).  If set to `1` it enable using Ninja for building|`CMAKE_USE_NINJA = 1`
@@ -54,6 +55,7 @@ Variable name|Explanation|Example
 `REQUIRED_MAX_DSM`|The build process will exit when a higher than DSM toolchain version is used. Used for DSM archs only. |`REQUIRED_MAX_DSM = 6.999` to disable build for DSM >= 7
 `REQUIRED_MIN_DSM`|The build process will exit when a lower than required DSM toolchain is used. Used for DSM archs only. |`REQUIRED_MIN_DSM = 5.2`
 `REQUIRED_MIN_SRM`|The build process will exit when a lower than required SRM toolchain is used. Used for SRM archs only. |`REQUIRED_MIN_SRM = 1.2`
+`RUST_SRC_DIR`|Configures a custom `--path` parameter for building a Rust binary. Optional, default is `RUST_SRC_DIR = $(WORK_DIR)/$(PKG_DIR)`|`RUST_SRC_DIR = $(WORK_DIR)/$(PKG_DIR)/custom`
 `UNSUPPORTED_ARCHS_TCVERSION`|exclude those arches/DSM-version from being built|`UNSUPPORTED_ARCHS_TCVERSION = armv7-1.2`
 `UNSUPPORTED_ARCHS`|exclude those arches from being built|`UNSUPPORTED_ARCHS = cedarview`
 `USE_NATIVE_CMAKE_LEGACY`|Disabled by default (e.g. `0`).  If set to `1` it enable using a legacy version of `cmake` matching Debian 10 "Buster" using `native/cmake-legacy`.  In turns for this legacy CMake version to be accessible in the default `PATH` from within `cross/*` it requires `ENV += PATH=$(CMAKE_PATH):$$PATH` for it to be detected properly.|`USE_NATIVE_CMAKE_LEGACY = 1`<br>`include ../../mk/spksrc.cross-cmake.mk`<br>`ENV += PATH=$(CMAKE_PATH):$$PATH`
