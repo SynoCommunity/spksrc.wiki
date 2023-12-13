@@ -243,6 +243,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### VisualStation Models
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| VS600HD	| Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
 | VS960HD	| HiSilicon Hi3536	| hi3536	| 	| 	|
 | VS360HD	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
 ---
