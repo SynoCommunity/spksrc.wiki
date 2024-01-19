@@ -46,5 +46,9 @@ For fingerprinting and resource updates the `Perl` package is required. [MIT]
 
 - `dig`, `mdig`, `delv` and `arpaname` from [ISC](https://www.isc.org/) <br/> BIND (Berkeley Internet Name Domain) is a complete, highly portable implementation of the DNS (Domain Name System) protocol. [MPL 2.0]
 
+- [rsync](https://rsync.samba.org/) <br/> Rsync is a fast and extraordinarily versatile file copying tool. It can copy locally, to/from another host over any remote shell, or to/from a remote rsync daemon. It offers a large number of options that control every aspect of its behavior and permit very flexible specification of the set of files to be copied. It is famous for its delta-transfer algorithm, which reduces the amount of data sent over the network by sending only the differences between the source files and the existing files in the destination. Rsync is widely used for backups and mirroring and as an improved copy command for everyday use. [GPLv3]
+
+- [xxHash](https://xxhash.com/) <br/> xxHash is an extremely fast non-cryptographic hash algorithm, working at RAM speed limit. It is proposed in four flavors (XXH32, XXH64, XXH3_64bits and XXH3_128bits). The latest variant, XXH3, offers improved performance across the board, especially on small data. [2-Clause BSD]
+
 
 As requirement, [enable SSH service](FAQ-ssh) to gain access to your system.
