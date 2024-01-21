@@ -338,6 +338,8 @@ service_prestart ()
 
 ## Service running thanks to BusyBox `start-stop-daemon`
 
+**REMARKS: Since DSM 7 this is outdated and not supported anymore.**
+
 It is possible to replace generic `start-stop-status` support by usage of
 BusyBox `start-stop-daemon` (for instance provided by Python package).
 
