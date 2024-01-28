@@ -33,7 +33,7 @@ Variable name | Explanation | Value(s)
 Variable name|Explanation|Example
 -----------------------|-----------|----
 `%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=umurmur_configure` `POST_PATCH_TARGET=python_post_patch`
-`ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
+`ADDITIONAL_%FLAGS`|add some extra flags besides the one set by spksrc values (c, cpp, cxx, ld, rust)|`ADDITIONAL_CFLAGS`<br>`ADDITIONAL_CPPFLAGS`<br>`ADDITIONAL_CXXFLAGS`<br>`ADDITIONAL_LDFLAGS`<br>`ADDITIONAL_RUSTFLAGS`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
 `CARGO_BUILD_ARGS`|When building a Rust binary, you can add additional installation options. Specify each option in a separate statement.  This must not include the `--path` option (see `RUST_SRC_DIR`)|`CARGO_BUILD_ARGS = --no-default-features`<br/>`CARGO_BUILD_ARGS += --locked`
 `CMAKE_DISABLE_EXE_LINKER_FLAGS`| Normally part of the CMAKE toolchain file are being set both `CMAKE_EXE_LINKER_FLAGS` and `CMAKE_SHARED_LINKER_FLAGS`.  Although in some rare cases `CMAKE_EXE_LINKER_FLAGS` ends-up mixing-up linking where libraries aren't being found.|`CMAKE_DISABLE_EXE_LINKER_FLAGS = 1`
