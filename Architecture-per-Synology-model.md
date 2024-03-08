@@ -37,6 +37,12 @@ An overview of which exact CPU is used per model can be found on the [Synology W
     * DS1618+
 
 ### geminilake (x64)
+* **x24 Series**
+    * DS224+
+* **x23 Series**
+    * DS423+
+* **x22 Series**
+    * DVA1622
 * **x20 Series**
     * DS220+
     * DS420+
@@ -47,11 +53,11 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 ### broadwellnk (x64)
 * **FS Series**
     * FS1018
+* **x19 Series**
+    * RS1619xs+
 * **x18 Series**
     * DS3018xs
     * FS1018
-* **x19 Series**
-    * RS1619xs+
 
 ### apollolake (x64)
 * **x20 Series**
