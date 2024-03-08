@@ -18,6 +18,14 @@ An overview of which exact CPU is used per model can be found on the [Synology W
 * **x19 Series**
     * DS119j
 
+### r1000 (x86_64)
+* **x23 Series**
+    * DS923+
+    * DS723+
+* **x22 Series**
+    * DS1522+
+    * RS422+
+
 ### v1000 (x86_64)
 * **FS Series**
     * FS2500
