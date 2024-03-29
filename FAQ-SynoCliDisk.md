@@ -40,5 +40,5 @@ The `synocli-disk` package provides some disk related tools to advanced Linux us
 
 - [tdu](https://github.com/josephpaul0/tdu) <br/> Top Disk Usage. You want to know what is using all your disk space? This command-line tool estimates the disk space occupied by all files in a given path. It displays a sorted list of the biggest items. The estimation method is similar to the 'du -skx' command from GNU Coreutils package. [GPLv2]
 
-- [s3backer](https://github.com/archiecobbs/s3backer/wiki/ManPage) <br/> s3backer is a FUSE/NBD single file backing store via Amazon S3. [GPLv2]
+- [s3backer](https://github.com/archiecobbs/s3backer/wiki/ManPage) <br/> s3backer is a FUSE/NBD single file backing store via Amazon S3. You can find a demo on how to use s3backer on [s3backer wiki](https://github.com/archiecobbs/s3backer/wiki/Running-the-Demo). [GPLv2]
 
