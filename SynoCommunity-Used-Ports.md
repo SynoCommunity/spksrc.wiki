@@ -60,7 +60,7 @@ mpd | 6600 (daemon) 6680 (http stream)
 BitlBee | 6667 (irc)
 Bazarr | 6767
 Nzbget | 6789
-Aria2 | 6800 (RPC)
+Aria2 | 6800 (RPC), 6881-6999 (UDP)
 Icecast | 8000
 Matrix Synapse | 8008
 PlexPy Custom | 8010
