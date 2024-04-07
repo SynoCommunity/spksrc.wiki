@@ -12,4 +12,6 @@ We also provide a package for [ariang](https://ariang.mayswind.net/) package. Th
 With aria2 and ariang installed on DSM, ariang could connect to aria2 only with the `WebSocket` protocol. 
 The connection with `http` protocol was not possible, neither with `GET` nor `POST` Methods.
 
-Please create an issue in [spksrc](https://github.com/SynoCommunity/spksrc/issues) if you have further information or a solution regarding the issue.
+This can be caused by aria2 configuration or ariang implementation.
+
+_Please create an issue in [spksrc](https://github.com/SynoCommunity/spksrc/issues) if you have further information, or a solution, regarding the http rpc connection._
