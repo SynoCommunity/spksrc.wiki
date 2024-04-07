@@ -5,7 +5,7 @@
 If you need the `aria2c` command line tool only, you can use the [synocli-net](https://synocommunity.com/package/synocli-net) package.
 To host an aria2 server on DSM, you can install the [aria2 package](https://synocommunity.com/package/aria2).
 
-We also provide a package for [ariang](https://ariang.mayswind.net/) package. This is a modern web frontend making aria2 easier to use. It can be used with any aria2 service, that is reachable from the DSM System it is installen on. 
+We also provide a package for [ariang](https://ariang.mayswind.net/). This is a modern web frontend making aria2 easier to use. It can be used with any aria2 service, that is reachable from the DSM System it is installed on.
 
 
 ## Known issues
