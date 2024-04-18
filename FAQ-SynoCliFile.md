@@ -36,6 +36,8 @@ regex pattern. [public domain/Unlicense]
 
 - [lzip/plizp](http://lzip.nongnu.org/plzip.html) <br/> Lzip is a lossless data compressor with a user interface similar to the one of gzip or bzip2. Lzip uses a simplified form of the 'Lempel-Ziv-Markov chain-Algorithm' (LZMA) stream format, chosen to maximize safety and interoperability. <br/> Plzip is a massively parallel (multi-threaded) implementation of lzip, fully compatible with lzip 1.4 or newer. [GPLv2]
 
+- [pixz](https://github.com/vasi/pixz) <br/> Pixz (pronounced pixie) is a parallel, indexing version of `xz`. [[2-Clause BSD](https://github.com/vasi/pixz?tab=BSD-2-Clause-1-ov-file#readme)]
+
 - [fd (fd-file)](https://github.com/sharkdp/fd) <br/> fd is a program to find entries in your filesystem. It is a simple, fast and user-friendly alternative to find. While it does not aim to support all of find's powerful functionality, it provides sensible (opinionated) defaults for a majority of use cases. [Apache 2/MIT]
 
 - [mg - Micro (GNU) emacs-like text editor](https://man.troglobit.com/man1/mg.1.html) <br/> `mg` is intended to be a small, fast, and portable editor for people who can't (or don't want to) run emacs for one reason or another, or are not familiar with the vi(1) editor. It is compatible with emacs because there shouldn't be any reason to learn more editor types than emacs or vi.  [public domain]
