@@ -1,6 +1,7 @@
 - [[Home]]
 - [Packages](Package-Documentation-Index)
   - [[Adminer]]
+  - [Aria2](Aria2)
   - [Beets](FAQ-beets)
   - [[cloudflared]]
   - [[Comskip]]
