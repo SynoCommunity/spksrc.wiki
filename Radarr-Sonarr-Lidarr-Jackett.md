@@ -4,7 +4,8 @@ The newer .NET packages provide many benefits, but unfortunately not all archite
 Please follow the following instructions to find the latest working version for your package/NAS combination.
 If you are unsure what architecture your NAS is running, you can look it up here: https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model
 
-*Other Options:*
+**Other Options:**
+
 The Servarr Team also creates and maintains Synology Packages:
 https://wiki.servarr.com/en/synology-packages
 
