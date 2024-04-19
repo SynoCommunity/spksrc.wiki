@@ -1,5 +1,5 @@
 * [Adminer](Adminer)
-* [Aria2](Aria)
+* [Aria2](Aria2)
 * [Beets](FAQ-beets)
 * [Comskip](Comskip)
 * [Debian Chroot](Debian-Chroot)
