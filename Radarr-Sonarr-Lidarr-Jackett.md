@@ -9,7 +9,7 @@ If you are unsure what architecture your NAS is running, you can look it up here
 The Servarr Team also creates and maintains Synology Packages:
 https://wiki.servarr.com/en/synology-packages
 
-If your NAS supports docker you can use the docker images instead, but note that it can be more complicated to setup: [Guide on how to run *arr using docker](https://wiki.servarr.com/docker-guide) & [TRaSH Guide](https://trash-guides.info/Hardlinks/How-to-setup-for/Synology/)
+If your NAS supports docker you can use the docker images instead, but note that it can be more complicated to setup: [Guide on how to run *arr using docker](https://wiki.servarr.com/docker-guide) & [TRaSH Guide for Synology](https://trash-guides.info/Hardlinks/How-to-setup-for/Synology/)
 
 ## Unable to Update Radarr
 
