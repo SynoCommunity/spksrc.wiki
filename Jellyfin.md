@@ -56,4 +56,5 @@ Please check that you have given `sc-jellyfin` the correct permissions. If you a
 
 This CPU architecture is not supported at the moment. See [#4790](https://github.com/SynoCommunity/spksrc/issues/4790) and [4793](https://github.com/SynoCommunity/spksrc/pull/4793)
 
+[unofficial: Jellyfin working on evansport arch CPUs NASes like DS214Play (x86)](https://github.com/SynoCommunity/spksrc/issues/5941)
 
