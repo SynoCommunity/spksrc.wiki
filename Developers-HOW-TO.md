@@ -11,7 +11,7 @@ Let's start with building the Transmission package from start to finish:
     cd spksrc/
     make setup
     cd spk/transmission
-    make arch-88f6281-6.2.3
+    make arch-aarch64-7.0
 
 There are [alternatives](https://github.com/SynoCommunity/spksrc/wiki/Alternative-Build-Commands) to this command to run a build.
 
@@ -20,7 +20,7 @@ There are [alternatives](https://github.com/SynoCommunity/spksrc/wiki/Alternativ
 * You cloned the repository;
 * Created a settings file with ``make setup``;
 * Went into the directory of the SPK for transmission;
-* Started building the SPK for the architecture 88f6281;
+* Started building the SPK for the architecture aarch64 on DSM 7.0;
 
   * To list all available architectures use ``ls toolchain`` from within the ``spksrc`` directory. Remove the prefix `syno-` to have the actual architecture.
   * An overview of which architecture is used per Synology model can be found on the wiki page [Architecture per Synology model](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model).
