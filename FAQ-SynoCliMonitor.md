@@ -1,7 +1,8 @@
 # SynoCommunity CLI Monitor package specific FAQ
 
 The `synocli-monitor` package provides some monitoring related tools to advanced Linux users:
-- [busybox](https://busybox.net/) <br/> This package includes some tools provided by busybox: ionice and the process utilities: lsof, iostat, pgrep, pmap, watch (and pstree on DSM 5). [GPL]
+- [busybox](https://busybox.net/) <br/> This package includes some tools provided by busybox: ionice and the process utilities: iostat, pgrep, pmap, watch (and pstree on DSM 5). [GPL]
+- [lsof]() <br/> lsof is a command listing open files. [[License](https://github.com/lsof-org/lsof/blob/master/COPYING)]
 - [nmon](http://nmon.sourceforge.net/) <br/> nmon (Nigel's performance Monitor) is a performance monitoring tool for Linux. <br/>
   njmon is similar but saves data to JSON format for a new generation of online time-series databases and web-browser graphing. [GPLv3]
 - [iperf2](https://sourceforge.net/projects/iperf2/) <br/> A tool for measuring TCP and UDP network performance, based on iperf 2.0.5. [BSD]
