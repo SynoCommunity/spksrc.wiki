@@ -1,6 +1,7 @@
 * [Adminer](Adminer)
 * [Aria2](Aria2)
 * [Beets](FAQ-beets)
+* [Cloudflare Tunnel](cloudflared)
 * [Comskip](Comskip)
 * [Debian Chroot](Debian-Chroot)
 * [Deluge](FAQ-Deluge)
