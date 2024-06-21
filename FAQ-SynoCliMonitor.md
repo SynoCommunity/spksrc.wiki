@@ -2,9 +2,11 @@
 
 The `synocli-monitor` package provides some monitoring related tools to advanced Linux users:
 - [busybox](https://busybox.net/) <br/> 
-  This package includes some tools provided by busybox: ionice and the process utilities: iostat, pgrep, pmap, watch (and pstree on DSM 5). [GPL]
+  This package includes some process utilities provided by busybox: iostat, pgrep, pmap, watch (and pstree on DSM 5). [GPL]
 
-- [lsof]() <br/> lsof is a command listing open files. [[License](https://github.com/lsof-org/lsof/blob/master/COPYING)]
+- [ionice](https://github.com/karelzak/util-linux) <br/> ionice - set or get process I/O scheduling class and priority. ionice it part of util-linux, a random collection of Linux utilities. [GPLv2]
+
+- [lsof](https://lsof.readthedocs.io/) <br/> lsof is a command listing open files. [[License](https://github.com/lsof-org/lsof/blob/master/COPYING)]
 
 - [nmon](http://nmon.sourceforge.net/) <br/> nmon (Nigel's performance Monitor) is a performance monitoring tool for Linux. <br/>
   njmon is similar but saves data to JSON format for a new generation of online time-series databases and web-browser graphing. [GPLv3]
