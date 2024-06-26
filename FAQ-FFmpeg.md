@@ -21,7 +21,7 @@ Ref: https://dev.to/drsensor/list-of-helpful-ffmpeg-command-for-checking-capabil
 
 How to list all filter options:
 ```
-$ ffmpeg -hide_banner -filters
+$ ffmpeg6 -hide_banner -filters
 Filters:
   T.. = Timeline support
   .S. = Slice threading
@@ -37,7 +37,7 @@ Filters:
 
 How to list hardware acceleration:
 ```
-$ ffmpeg -hide_banner -hwaccels
+$ ffmpeg6 -hide_banner -hwaccels
 Hardware acceleration methods:
 vaapi
 qsv
@@ -48,7 +48,7 @@ On Intel type processor, validate hardware acceleration:
 * Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
 * As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group.
 ```
-$ sudo su -s /bin/bash sc-ffmpeg -c '/var/packages/ffmpeg/target/bin/vainfo'
+$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/ffmpeg6/target/bin/vainfo'
 Trying display: drm
 libva info: VA-API version 1.16.0
 libva info: Trying to open /var/packages/ffmpeg/target/lib/iHD_drv_video.so
@@ -96,15 +96,15 @@ error: failed to initialize display
 
 How to list encoders|decoders|codecs
 ```
-$ ffmpeg -hide_banner -encoders
-$ ffmpeg -hide_banner -decoders
-$ ffmpeg -hide_banner -codecs
+$ ffmpeg6 -hide_banner -encoders
+$ ffmpeg6 -hide_banner -decoders
+$ ffmpeg6 -hide_banner -codecs
 ```
 
 How to list details of a specific encoder|decoder|codec
 ```
-$ ffmpeg -hide_banner -h encoder=<encoder>
-$ ffmpeg -hide_banner -h decoder=<decoder>
+$ ffmpeg6 -hide_banner -h encoder=<encoder>
+$ ffmpeg6 -hide_banner -h decoder=<decoder>
 ```
 Example for HEVC:
 ```
@@ -121,8 +121,10 @@ HEVC decoder AVOptions:
 ### x265 specific
 For a specific feature like [10bits support in HEVC](https://askubuntu.com/questions/922563/set-bit-depth-in-ffmpeg-encoding-for-hevc):
 ```
-$ /usr/local/ffmpeg/bin/x265 -V -D10
-
+$ /var/packages/ffmpeg6/target/bin/x265 -V -D10
+x265 [info]: HEVC encoder version 3.6+1-aa7f602f7
+x265 [info]: build info [Linux][GCC 8.5.0][64 bit] 10bit
+x265 [info]: using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2
 ```
 
 Please search for your requirements online, you should find command to run to
