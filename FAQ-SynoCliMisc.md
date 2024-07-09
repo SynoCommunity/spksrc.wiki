@@ -6,6 +6,8 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [bc](https://www.gnu.org/software/bc/manual/bc.html) - GNU bc is an arbitrary precision numeric processing language. [GPLv3]
 
+- [expect](https://www.nist.gov/services-resources/software/expect)<br/>Expect is a tool for automating interactive applications such as telnet, ftp, passwd, fsck, rlogin, tip, etc. Expect is also useful for testing these same applications. [Public&nbsp;Domain]
+
 - [uhubctl](https://github.com/mvp/uhubctl) - USB hub per-port power control. [GPLv2]
 
 ## From [moreutils](https://joeyh.name/code/moreutils/)
@@ -40,6 +42,8 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [column](https://linux.die.net/man/1/column) - columnate lists. [GPLv2]
 
+- [hardlink](https://linux.die.net/man/1/hardlink) - Consolidate duplicate files via hardlinks. [GPLv2]
+
 - [hexdump](https://linux.die.net/man/1/hexdump) - ascii, decimal, hexadecimal, octal dump. [GPLv2]
 
 - [lsblk](https://linux.die.net/man/8/lsblk) - list block devices. [GPLv2]
@@ -57,6 +61,9 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 - [whereis](https://linux.die.net/man/1/whereis) - locate the binary, source, and manual page files for a command. [GPLv2]
 
 - [zramctl](https://man7.org/linux/man-pages/man8/zramctl.8.html) - set up and control zram devices. [GPLv2]
+
+
+
 ---
 
 As **requirement**, [enable SSH service](FAQ-ssh) to gain access to your
