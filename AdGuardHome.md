@@ -6,7 +6,7 @@ This is necessary to run AdGuardHome on port 25 (the default DNS port) otherwise
 
 ### Option 1 - Running as Root
 
-The following command (as root) needs to be run after installation and after any SynCommunity package updates
+The following command (as root) needs to be run after installation and after any SynoCommunity package updates
 
 ```sh
 sed -i 's/package/root/g' /var/packages/adguardhome/conf/privilege
