@@ -4,7 +4,15 @@
 
 This is necessary to run AdGuardHome on port 25 (the default DNS port) otherwise AdGuardHome won't run. Choose one of the blow options
 
-### Option 1 - Running Without Superuser
+### Option 1 - Running as Root
+
+The following command (as root) only needs to be run after SynCommunity package updates
+
+```sh
+sed -i 's/package/root/g' /var/packages/adguardhome/conf/privilege
+```
+
+### Option 2 - Running Without Superuser
 
 Learn more: https://adguard-dns.io/kb/adguard-home/getting-started/#running-without-superuser
 
@@ -21,11 +29,3 @@ The schedule/command needs to be run every time after an AdGuardHome update.
 If you are too late with running the command the update should roll back or stop, you should be able to stop & start the package again to try the update again after running the command.
 
 ![image](https://github.com/user-attachments/assets/2ee6a4a6-8b0b-4f56-a851-67affc589b12)
-
-### Option 2 - Running as Root
-
-The following command (as root) only needs to be run after a SynCommunity package update
-
-```sh
-sed -i 's/package/root/g' /var/packages/adguardhome/conf/privilege
-```
