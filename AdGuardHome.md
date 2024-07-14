@@ -18,7 +18,7 @@ setcap 'CAP_NET_BIND_SERVICE=+eip CAP_NET_RAW=+eip' /var/packages/adguardhome/ta
 
 The schedule/command needs to be run every time after an AdGuardHome update.
 
-If you are too late with running the command the update should roll back, you should be able to stop & start the package again to try the update again.
+If you are too late with running the command the update should roll back or stop, you should be able to stop & start the package again to try the update again after running the command.
 
 ![image](https://github.com/user-attachments/assets/2ee6a4a6-8b0b-4f56-a851-67affc589b12)
 
