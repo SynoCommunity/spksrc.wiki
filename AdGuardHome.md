@@ -2,11 +2,11 @@
 
 ## Set Permissions
 
-This is necessary to run AdGuardHome on port 25 (the default DNS port)
-
-Learn more: https://adguard-dns.io/kb/adguard-home/getting-started/#running-without-superuser
+This is necessary to run AdGuardHome on port 25 (the default DNS port) otherwise AdGuardHome won't run. Choose one of the blow options
 
 ### Option 1 - Running Without Superuser
+
+Learn more: https://adguard-dns.io/kb/adguard-home/getting-started/#running-without-superuser
 
 ```sh
 setcap 'CAP_NET_BIND_SERVICE=+eip CAP_NET_RAW=+eip' /var/packages/adguardhome/target/bin/adguardhome
@@ -16,7 +16,9 @@ setcap 'CAP_NET_BIND_SERVICE=+eip CAP_NET_RAW=+eip' /var/packages/adguardhome/ta
 
 ![image](https://github.com/user-attachments/assets/99633045-31c2-4c9f-a648-807a647ca4c3)
 
-The schedule/command needs to be run everytime after a adguard update
+The schedule/command needs to be run every time after an AdGuardHome update.
+
+If you are too late with running the command the update should roll back, you should be able to stop & start the package again to try the update again.
 
 ![image](https://github.com/user-attachments/assets/2ee6a4a6-8b0b-4f56-a851-67affc589b12)
 
