@@ -2,8 +2,9 @@
 
 ## Set Permissions
 
-https://adguard-dns.io/kb/adguard-home/getting-started/#running-without-superuser
-This is neccessay to run AdGuardHome on port 25 (the default DNS port)
+This is necessary to run AdGuardHome on port 25 (the default DNS port)
+
+Learn more: https://adguard-dns.io/kb/adguard-home/getting-started/#running-without-superuser
 
 ### Option 1
 
