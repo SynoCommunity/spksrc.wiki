@@ -1,7 +1,7 @@
 # AdGuardHome Installation Instructions
 
 1. Install package but uncheck the box to run the package automatically after installation
-2. Run one of the commands below in [Set Permissions](Set Permissions)
+2. Run one of the commands below in Set Permissions
 3. Start the package
 4. Click Open to open the Web Browser to the AdGuardHome welcome page
 
