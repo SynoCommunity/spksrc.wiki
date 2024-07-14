@@ -3,7 +3,7 @@
 1. Install package but uncheck the box to run the package automatically after installation
 2. Run one of the commands below in Set Permissions
 3. Start the package
-4. Click Open to open the Web Browser to the AdGuardHome welcome page
+4. Click Open to open the Web Browser to the AdGuardHome welcome page e.g. http://192.168.0.2:6053/
 
 ## Set Permissions
 
