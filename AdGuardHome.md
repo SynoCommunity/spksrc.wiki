@@ -1,5 +1,10 @@
 # AdGuardHome
 
+1. Install package but uncheck the box to run the package automatically after installation
+2. Run one of the commands below in [Set Permissions]
+3. Start the package
+4. Click Open to open the Web Browser to the AdGuardHome welcome page
+
 ## Set Permissions
 
 This is necessary to run AdGuardHome on port 25 (the default DNS port) otherwise AdGuardHome won't run. Choose one of the blow options
@@ -16,16 +21,17 @@ sed -i 's/package/root/g' /var/packages/adguardhome/conf/privilege
 
 Learn more: https://adguard-dns.io/kb/adguard-home/getting-started/#running-without-superuser
 
+The following command (as root) needs to be run after installation and after every AdGuardHome update or SynoCommunity package update.
+
 ```sh
 setcap 'CAP_NET_BIND_SERVICE=+eip CAP_NET_RAW=+eip' /var/packages/adguardhome/target/bin/adguardhome
 ```
-The schedule/command needs to be run every time after an AdGuardHome update.
 
 If you are too late with running the command the update should roll back or stop, you should be able to stop & start the package again to try the update again after running the command.
 
 ![image](https://github.com/user-attachments/assets/2ee6a4a6-8b0b-4f56-a851-67affc589b12)
 
-### How to use the Task Scheduler
+### How to use the Task Scheduler as root
 
 ![image](https://github.com/user-attachments/assets/5618c6d4-328a-455a-91b7-8000a602b6f5)
 
