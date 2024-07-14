@@ -22,7 +22,7 @@ The schedule/command needs to be run everytime after a adguard update
 
 ### Option 2 - Running as Root
 
-The following command (as root) only needs to be run after a SynCummunity package update
+The following command (as root) only needs to be run after a SynCommunity package update
 
 ```sh
 sed -i 's/package/root/g' /var/packages/adguardhome/conf/privilege
