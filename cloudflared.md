@@ -10,7 +10,11 @@ This assumes that you have SynoCommunity repo set up and working
 
 ![image1](https://github.com/SynoCommunity/spksrc/assets/55098497/f9f9f62d-3369-4d10-b1fd-5a87eb4006e6)
 
-6. Continue [Cloudflare Tunnel Setup Guide](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/tunnel-guide/remote/) from step 1.6
+6. If you want you can change some advanced options, but the defaults should be good for the majority of users
+
+![image](https://github.com/user-attachments/assets/6399f6b3-860f-40d5-bc15-4a6b648cb2b5)
+
+7. Continue [Cloudflare Tunnel Setup Guide](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/tunnel-guide/remote/) from step 1.6
 # Help
 ## Service is not starting
 * Check your Cloudflare token, it should be a long string of alphanumerical characters with no newlines or spaces
