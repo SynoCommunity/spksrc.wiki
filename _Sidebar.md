@@ -10,7 +10,7 @@
   - [[Duplicity]]
   - [dnscrypt-proxy](FAQ-dnscrypt-proxy)
   - [FFmpeg](FAQ-FFmpeg)
-  - [FFsync](Firefox-Sync-Server-1.5)
+  - [FFsync](Mozilla-Sync-Server)
   - [Flexget](Flexget)
   - [Gstreamer](Gstreamer)
   - [Google Authenticator](Google-Authenticator-PAM)
