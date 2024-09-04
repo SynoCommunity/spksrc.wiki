@@ -8,7 +8,7 @@ During installation, the wizard will ask you to enter the MySQL root password an
 In the next step, a public URL will be asked. This will usually take the form of a domain name, e.g `sync.example.com`. 
 A DNS record should exist to resolve the provided name to the IP of your Synology.
 
-After installation, the service will be available as: * `http://sync.example.com:8132/token/1.0/sync/1.5`.
+After installation, the service will be available as: * `http://sync.example.com:8132/1.0/sync/1.5`.
 
 For testing purposes, entering that URL in a browser should show the following text:
 
@@ -18,7 +18,7 @@ For testing purposes, entering that URL in a browser should show the following t
 ### Desktop clients
 1. To configure Firefox to talk to your new Sync server, go to “about:config”. Search for “services.sync.tokenServerURI” and change its value to the URL mentioned above:
 
- `services.sync.tokenServerURI: http://sync.example.com/token/1.0/sync/1.5`
+ `services.sync.tokenServerURI: http://sync.example.com:8132/1.0/sync/1.5`
 
  * For Firefox 42 and later the preference is called `identity.sync.tokenserver.uri`. The old preference name is still supported but will be reset when the user signs out from Sync.
 
@@ -54,7 +54,7 @@ We start with the following assumptions:
 The service should now be available internally.
 
 #### Firefox Browser changes
-Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/token/1.0/sync/1.5`
+Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/1.0/sync/1.5`
 
 #### Router/Firewall changes
 If you have the internal firewall of your Synology enabled, allow port 8133. You should also allow port 8133 on your router/firewall setup to provide access externally.
