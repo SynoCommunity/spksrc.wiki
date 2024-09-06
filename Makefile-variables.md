@@ -87,7 +87,7 @@ Variable name|Explanation|Example
 `CHECKPORT`|Check if there is any conflict between the `ADMIN_PORT` and the ports which are listening on DSM. Optional, default is `yes`|`CHECKPORT = yes`
 `CONF_DIR`|Location of the conf/ directory to include in package|`CONF_DIR = src/conf`
 `DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
-`DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Double quotes must be escaped by backslash. |`DESCRIPTION = "It's a \"great\" package"`, `DESCRIPTION_FRE = "C'est un \"super\" package (in French)"`
+`DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Quotes, double quotes and round brackets must be escaped by backslash. |`DESCRIPTION = It\'s a \"great\" package`, `DESCRIPTION_FRE = C\'est un \"super\" package \(in french\)`
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
 `DSM_UI_CONFIG`|Package specific app/config file for DSM UI integration. Must be provided when url does not match `/` or port does not match `SERVICE_PORT`.|`DSM_UI_CONFIG = src/app/config`
 `DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`. Must be defined to provide a shortcut (icon) in DSM|`DSM_UI_DIR = app`
