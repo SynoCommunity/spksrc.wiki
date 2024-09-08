@@ -65,7 +65,7 @@ And it contains a minio-client version that works in the guide below.
    To continue, you need another shell
 
 4. You can now login into new minio with http://{diskstation-ip}:9003 with the credentials defined in the script above
-   There are no bucktes nor users configured yet.
+   There are no buckets nor users configured yet.
 
 5. Configure the minio-client to access minio_old and minio_new
 
