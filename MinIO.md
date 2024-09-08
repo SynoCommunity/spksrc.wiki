@@ -29,8 +29,12 @@ The following migration works only with minio package release `2022.10.24-16` an
 ### Prerequisites
 - You have a running minio installation on your diskstation that was originally installed with minio version `2022.05.19-14` or older.
 - Assuming the existing minio share is named "minio_old" and you migrate to a share named "minio_new"
-- Create a new shared folder named "minio_new" in the `Control Panel` and configure Read/Write Access for the system internal user `sc-minio`
-![grafik](https://github.com/user-attachments/assets/bda7199f-6724-4736-9478-43dd3ab85038)
+- Create a new shared folder named "minio_new" in the `Control Panel` like this:
+![grafik](https://github.com/user-attachments/assets/f13701fe-0b1b-43ec-99df-368ec9ce2727)
+
+   and configure Read/Write Access for the system internal user `sc-minio`
+![grafik](https://github.com/user-attachments/assets/bb6a8193-5c4a-4420-9db4-924148ee7cdb)
+
 - you need ssh access to the diskstation
 - This guide works only with MinIO Package Version 2022.10.24-16 and 2022.09.07-15
   (we recommend version 2022.10.24-16 that provides additional information in the upgrade wizard)
