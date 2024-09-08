@@ -110,7 +110,7 @@ And it contains a minio-client version that works in the guide below.
      Path      : dns
    ```
 
-   use the command line (use you own credentials, and disable bash history to avoid recorded credentials)
+   use the command line (use your own credentials, and disable bash history to avoid recorded credentials)
    ```bash
    set +o history
    HOME=/var/packages/minio/var minio-client alias set minio_old http://localhost:9000 "root user" "root password"
