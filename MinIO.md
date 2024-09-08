@@ -65,7 +65,7 @@ And it contains a minio-client version that works in the guide below.
    To continue, you need another shell
 
 4. You can now login into new minio with http://{diskstation-ip}:9003 with the credentials defined in the script above
-   There are no buckes nor users configured yet.
+   There are no bucktes nor users configured yet.
 
 5. Configure the minio-client to access minio_old and minio_new
 
@@ -194,3 +194,30 @@ And it contains a minio-client version that works in the guide below.
       ```
 
    4. Migrate bucket contents with mirror command
+
+      run the following command for each bucket (the original doc adds the parameter --watch to mirror while watching for changes, but with this parameter, the command never terminates and you need a separate shell for each bucket)
+      ```
+      HOME=/var/packages/minio/var minio-client mirror --preserve  minio_old/bucket-name minio_new/bucket-name
+      ```
+
+      The mirror command can take a huge amount of time, especially with a lot of small files.
+
+7. Complete the migration
+
+   Ensure that all buckets are migrated and no client changed any bucket after the mirror commands completed.
+
+   1. stop the minio package (the server running with the old data) in DSM Package Center.
+
+   2. stop the new server:<br/>
+      stop the running script of step 3 of this guide with Ctrl-C
+
+   3. Modify the settings of the minio package to use the new share with the migrated data
+      
+      edit the the file `/var/packages/minio/etc/installer-variables`
+
+      replace the name of the share "minio_old" with "minio_new" in the lines with `SHARE_PATH` and `SHARE_NAME`<br/>
+      if you use this guide with minio version `2022.05.19-14` you have to adjust the variable `WIZARD_DATA_DIRECTORY`
+
+   4. Start minio in Package Center.
+
+   5. Check wheter minio and the web console are running and all data is available.
