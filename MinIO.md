@@ -43,16 +43,16 @@ And it contains a minio-client version that works in the guide below.
 ### Step by Step Guide
 1. Update your MinIO installation with package Version 2022.10.24-16
 
-2. Use the existing minio share (minio_old) in the wizard page "MinIO configuration"
-   and optionally alter the minio root user and password.
+   1. Use the existing minio share (minio_old) in the wizard page "MinIO configuration"
+      and optionally alter the minio root user and password.
 
-3. On the next page "MinIO - Migration Notes" you will see the text: "This MinIO installation uses the FS data format. ..."
+   2. On the next page "MinIO - Migration Notes" you will see the text: "This MinIO installation uses the FS data format. ..."
 
-4. Continue the update and you will get a running minio installation
+   3. Continue the update and you will get a running minio installation
 
-5. You can login into minio with http://{diskstation-ip}:9001 with the minio root credentials and navigate to the buckes, the users etc.
+2. You can login into minio with http://{diskstation-ip}:9001 with the minio root credentials and navigate to the buckes, the users etc.
 
-6. SSH into your diskstation and create and run the script minio_new.sh with the following content:
+3. SSH into your diskstation and create and run the script minio_new.sh with the following content:
    ```bash
    #!/bin/bash
    export MINIO_ROOT_USER="minio root user name"
@@ -64,10 +64,10 @@ And it contains a minio-client version that works in the guide below.
    run this script in foreground and you will see the output of minio server.<br/>
    To continue, you need another shell
 
-7. You can now login into new minio with http://{diskstation-ip}:9003 with the credentials defined in the script above
+4. You can now login into new minio with http://{diskstation-ip}:9003 with the credentials defined in the script above
    There are no buckes nor users configured yet.
 
-8. Configure the minio-client to access minio_old and minio_new
+5. Configure the minio-client to access minio_old and minio_new
 
    _For all the following minio-client calls you can omit the definition of HOME and use the current users home folder instead._
 
@@ -136,5 +136,61 @@ And it contains a minio-client version that works in the guide below.
    The cluster is ready
    ```
 
-9. You are now ready for the migration
+6. You are now ready for the migration
 
+   1. Migrate configurations<br/>
+      Original Remarks by MinIO (https://min.io/docs/minio/linux/operations/install-deploy-manage/migrate-fs-gateway.html)<br/>
+      The following Filesystem mode steps presume the existing MinIO Client supports the needed export commands. <br/>
+      If it does not, recreate users, policies, lifecycle rules, and buckets manually on the new deployment using the new MinIO Client.<br/>
+
+      ```
+      HOME=/var/packages/minio/var minio-client admin config export minio_old > minio_config.txt
+
+      HOME=/var/packages/minio/var minio-client admin config import minio_new < minio_config.txt
+      Setting new key has been successful.
+      Please restart your server with `mc admin service restart minio_new`.
+      ```
+
+      Remarks by MinIO:<br/>
+      If import reports an error for a configuration key, comment it out with # at the beginning 
+      of the relevant line and try again. When you are finished migrating the deployment, verify 
+      the current syntax for the target MinIO Server version and set any needed keys manually 
+      using mc admin config set.
+
+      Restart Minio<br/>
+      ```
+      HOME=/var/packages/minio/var minio-client admin service restart minio_new
+      Restart command successfully sent to `minio_new`. Type Ctrl-C to quit or wait to follow the status of the restart process.
+      ....
+      Restarted `minio_new` successfully in 2 seconds
+      ```
+
+   2. Migrate Bucket Metadata
+
+      export metadata:
+      ```
+      HOME=/var/packages/minio/var minio-client admin cluster bucket export minio_old
+      minio-client: Bucket metadata successfully downloaded as cluster-metadata.zip
+      ```
+      import metadata:
+      ```
+      HOME=/var/packages/minio/var minio-client admin cluster bucket import minio_new cluster-metadata.zip
+
+      x/x buckets were imported successfully.
+      ```
+
+   3. Migrate IAM data
+
+      export:
+      ```
+      HOME=/var/packages/minio/var minio-client admin cluster iam export minio_old
+      minio-client: IAM info successfully downloaded as minio_old-iam-info.zip
+      ```
+
+      import:
+      ```
+      HOME=/var/packages/minio/var minio-client admin cluster iam import minio_new minio_old-iam-info.zip
+      minio-client: IAM info imported to minio_new from minio_old-iam-info.zip
+      ```
+
+   4. Migrate bucket contents with mirror command
