@@ -155,7 +155,7 @@ sudo -u $oc_usr $oc_php $oc_occ system:cron
 
 **Note**: After the upgrade, you may need to reconfigure HSTS and background jobs. Please refer to the steps "Add HSTS to the Apache configuration" and "Set up background jobs" to reapply these settings. Additionally, the HTTPS redirect may also need to be applied.
 
-25. Add HTTPS redirect to the Apache configuration.
+25. Add HTTPS redirect to the Apache configuration (if needed).
 ```
 sudo tee -a $oc_home/.htaccess > /dev/null <<EOF
 RewriteEngine On
