@@ -10,6 +10,7 @@ oc_usr=http
 oc_php=/usr/local/bin/php74
 oc_occ=/var/services/web/owncloud/occ
 oc_sql=/usr/local/mariadb10/bin/mysql
+oc_home=/var/services/web/owncloud
 ```
 
 4. Save your MySQL password (replacing the [...] with your value)
@@ -29,14 +30,14 @@ sudo -u $oc_usr $oc_php $oc_occ maintenance:mode --on
 
 7. Remove previous Apache redirect
 ```
-sudo -u $oc_usr sed -i.bak '/^RewriteEngine On$/d; /^RewriteCond %{HTTPS} off$/d; /^RewriteRule ^(.*)$ https:\/\/%{HTTP_HOST}%{REQUEST_URI} \[L,R=301\]$/d' /var/services/web/owncloud/.htaccess
+sudo -u $oc_usr sed -i.bak '/^RewriteEngine On$/d; /^RewriteCond %{HTTPS} off$/d; /^RewriteRule ^(.*)$ https:\/\/%{HTTP_HOST}%{REQUEST_URI} \[L,R=301\]$/d' $oc_home./htaccess
 ```
 
 8. Add HSTS to Apache config
 ```
-sudo -u $oc_usr sh -c 'echo "<IfModule mod_headers.c>" >> /var/services/web/owncloud/.htaccess && \
-echo "Header always set Strict-Transport-Security \"max-age=15552000; includeSubDomains\"" >> /var/services/web/owncloud/.htaccess && \
-echo "</IfModule>" >> /var/services/web/owncloud/.htaccess'
+sudo -u $oc_usr sh -c 'echo "<IfModule mod_headers.c>" >> $oc_home/.htaccess && \
+echo "Header always set Strict-Transport-Security \"max-age=15552000; includeSubDomains\"" >> $oc_home/.htaccess && \
+echo "</IfModule>" >> $oc_home/.htaccess'
 ```
 
 9. Create new MySQL database
