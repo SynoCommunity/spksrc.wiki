@@ -156,3 +156,5 @@ sudo -u $oc_usr $oc_php $oc_occ maintenance:mode --off
 ```
 sudo -u $oc_usr $oc_php $oc_occ system:cron
 ```
+
+**Note**: At this point, you should be ready to upgrade to ownCloud version 10.15.0. After the upgrade, you may need to reconfigure HSTS and background jobs. Please refer to the steps "Add HSTS to the Apache configuration" and "Set up background jobs" to reapply these settings.
