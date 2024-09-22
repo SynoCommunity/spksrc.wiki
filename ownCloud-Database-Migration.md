@@ -20,7 +20,7 @@ oc_rpwd=[your MySQL root password]
 
 5. Set a random password for the database user
 ```
-oc_upwd=$(tr -dc A-Za-z0-9 </dev/urandom | head -c 30; echo)
+oc_upwd=$(LC_ALL=C tr -dc '[:graph:]' </dev/urandom | head -c 30; echo)
 ```
 
 6. Enable maintenance mode
