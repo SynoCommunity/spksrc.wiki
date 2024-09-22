@@ -94,6 +94,7 @@ Variable name|Explanation|Example
 `DSM_UI_DIR`|DSM UI directory location, relative to `/var/packages/$PACKAGE/target/`. Must be defined to provide a shortcut (icon) in DSM|`DSM_UI_DIR = app`
 `FWPORTS`|Location of custom service configure file. Allows user to create firewall rules for this package. See [SynoCommunity Ports](SynoCommunity-Used-Ports)|`FWPORTS = src/${SPK_NAME}.sc`
 `GCC_DEBUG_INFO`|When set to `1` will change the optimization flags in order to include `debug_info` library symbols which in turns help for lower-level gdb debugging|`GCC_DEBUG_INFO := 1`
+`GCC_NO_DEBUG_INFO`|When set to `1` will change the optimization flags in order to void generating any `debug_info` binary and library symbols which in turns allows significant space savings and accelerate the build process|`GCC_NO_DEBUG_INFO = 1`
 `HOMEPAGE`|Software homepage|`HOMEPAGE = http://www.transmissionbt.com`
 `INSTALL_PREFIX`| **Obsolete**. Default is `INSTALL_PREFIX = /var/packages/$(SPK_NAME)/target` and must not be changed.|
 `INSTALL_REPLACE_PACKAGES`|After your package is installed or upgraded, these to-be-replaced packages will be removed. The format consists of a package name and optional version.|`INSTALL_REPLACE_PACKAGES = "nzbdrone>=20210329-19"`
