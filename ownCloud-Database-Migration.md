@@ -35,9 +35,12 @@ sudo -u $oc_usr sed -i.bak '/^RewriteEngine On$/d; /^RewriteCond %{HTTPS} off$/d
 
 8. Add HSTS to Apache config
 ```
-sudo -u $oc_usr sh -c 'echo "<IfModule mod_headers.c>" >> $oc_home/.htaccess && \
-echo "Header always set Strict-Transport-Security \"max-age=15552000; includeSubDomains\"" >> $oc_home/.htaccess && \
-echo "</IfModule>" >> $oc_home/.htaccess'
+sudo tee -a $oc_home/.htaccess > /dev/null <<EOF
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=15552000; includeSubDomains"
+</IfModule>
+EOF
+sudo chown $oc_usr $oc_home/.htaccess
 ```
 
 9. Create new MySQL database
