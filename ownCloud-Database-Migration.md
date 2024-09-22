@@ -30,7 +30,7 @@ sudo -u $oc_usr $oc_php $oc_occ maintenance:mode --on
 
 7. Remove previous Apache redirect
 ```
-sudo -u $oc_usr sed -i.bak '/^RewriteEngine On$/d; /^RewriteCond %{HTTPS} off$/d; /^RewriteRule ^(.*)$ https:\/\/%{HTTP_HOST}%{REQUEST_URI} \[L,R=301\]$/d' $oc_home./htaccess
+sudo -u $oc_usr sed -i.bak '/^RewriteEngine On$/d; /^RewriteCond %{HTTPS} off$/d; /^RewriteRule ^(.*)$ https:\/\/%{HTTP_HOST}%{REQUEST_URI} \[L,R=301\]$/d' $oc_home/.htaccess
 ```
 
 8. Add HSTS to Apache config
