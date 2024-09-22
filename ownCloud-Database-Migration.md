@@ -7,10 +7,10 @@ Starting with version 10.15.0, the ownCloud package will transition from SQLite 
 3. Setup some shortcuts as follows:
 ```
 oc_usr=http
+oc_home=/var/services/web/owncloud
 oc_php=/usr/local/bin/php74
 oc_occ=/var/services/web/owncloud/occ
 oc_sql=/usr/local/mariadb10/bin/mysql
-oc_home=/var/services/web/owncloud
 ```
 
 4. Save your MySQL password (replacing the [...] with your value)
