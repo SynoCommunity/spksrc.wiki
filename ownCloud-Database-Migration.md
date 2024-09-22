@@ -153,7 +153,7 @@ sudo -u $oc_usr $oc_php $oc_occ system:cron
 
 **Note**: After upgrading to ownCloud version 10.15.0, you may encounter login issues with messages such as "You took too long to login, please try again." To resolve this, clear your browser's cache for cookies and site data.
 
-**Note**: After the upgrade, you may need to reconfigure HSTS and background jobs. Please refer to the steps "Add HSTS to the Apache configuration" and "Set up background jobs" to reapply these settings. Additionally, the HTTPS redirect may also need to be applied.
+**Note**: After the upgrade, you may need to reconfigure HSTS and background jobs. Please refer to the steps "Add HSTS to the Apache configuration" and "Set up background jobs" to reapply these settings. Additionally, the HTTPS redirect may also need to be reapplied.
 
 25. Add HTTPS redirect to the Apache configuration (if needed).
 ```
