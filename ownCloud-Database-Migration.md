@@ -114,10 +114,7 @@ sudo -u $oc_usr $oc_php $oc_occ config:system:set dbhost --value="localhost:/run
 > ```
 > 20. Restart Apache (if it fails, you may need to start it manually).
 > ```
-> if jq -e 'to_entries | map(select((.key | startswith("'"com-synocommunity-packages-"'")) and .key != "'"com-synocommunity-packages-owncloud"'")) | length == 0' "/usr/syno/etc/packages/WebStation/PHPSettings.json" >/dev/null; then \
-> sudo /usr/syno/sbin/synoservice --restart pkgctl-Apache2.4 \
-> else echo "Failed to restart Apache" ;\
-> fi
+> if jq -e 'to_entries | map(select((.key | startswith("com-synocommunity-packages-")) and .key != "com-synocommunity-packages-owncloud")) | length == 0' "/usr/syno/etc/packages/WebStation/PHPSettings.json" >/dev/null; then sudo /usr/syno/sbin/synoservice --restart pkgctl-Apache2.4; else echo "Failed to restart Apache"; fi
 > ```
 
 **For DSM 7:**
