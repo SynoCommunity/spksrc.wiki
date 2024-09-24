@@ -42,20 +42,47 @@ Hardware acceleration methods:
 vaapi
 qsv
 drm
+opencl
+```
+
+How to validate ffmpeg OpenCL acceleration (only available on DSM >=7 with more recent Intel processors):
+```
+$ ffmpeg6 -hide_banner -filters | grep opencl
+ ... avgblur_opencl    V->V       Apply average blur filter
+ ... boxblur_opencl    V->V       Apply boxblur filter to input video
+ ... colorkey_opencl   V->V       Turns a certain color into transparency. Operates on RGB colors.
+ ... convolution_opencl V->V       Apply convolution mask to input video
+ ... deshake_opencl    V->V       Feature-point based video stabilization filter
+ ... dilation_opencl   V->V       Apply dilation effect
+ ... erosion_opencl    V->V       Apply erosion effect
+ ... nlmeans_opencl    V->V       Non-local means denoiser through OpenCL
+ ... overlay_opencl    VV->V      Overlay one video on top of another
+ ... pad_opencl        V->V       Pad the input video.
+ ... prewitt_opencl    V->V       Apply prewitt operator
+ ... program_opencl    N->V       Filter video using an OpenCL program
+ ... remap_opencl      VVV->V     Remap pixels using OpenCL.
+ ... roberts_opencl    V->V       Apply roberts operator
+ ... scale_opencl      V->V       Scale the input video size through OpenCL.
+ ... sobel_opencl      V->V       Apply sobel operator
+ ... tonemap_opencl    V->V       Perform HDR to SDR conversion with tonemapping.
+ ... transpose_opencl  V->V       Transpose input video
+ ... unsharp_opencl    V->V       Apply unsharp mask to input video
+ ... xfade_opencl      VV->V      Cross fade one video with another video.
+ ... openclsrc         |->V       Generate video using an OpenCL program
 ```
 
 On Intel type processor, validate hardware acceleration:
 * Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
 * As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group.
 ```
-$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/ffmpeg6/target/bin/vainfo'
+$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/synocli-videodriver/target/bin/vainfo'
 Trying display: drm
-libva info: VA-API version 1.16.0
-libva info: Trying to open /var/packages/ffmpeg/target/lib/iHD_drv_video.so
-libva info: Found init function __vaDriverInit_1_16
+libva info: VA-API version 1.22.0
+libva info: Trying to open /var/packages/synocli-videodriver/target/lib/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_22
 libva info: va_openDriver() returns 0
-vainfo: VA-API version: 1.16 (libva 2.16.0)
-vainfo: Driver version: Intel iHD driver for Intel(R) Gen Graphics - 22.5.4 (25c8ffa0)
+vainfo: VA-API version: 1.22 (libva 2.22.0)
+vainfo: Driver version: Intel iHD driver for Intel(R) Gen Graphics - 24.2.5 (a20bb2e)
 vainfo: Supported profile and entrypoints
       VAProfileNone                   :	VAEntrypointVideoProc
       VAProfileNone                   :	VAEntrypointStats
@@ -92,6 +119,17 @@ If access restricted or non-existant such as on virtual DSM:
 $ vainfo 
 Trying display: drm
 error: failed to initialize display
+```
+
+How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
+```
+$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/synocli-videodriver/target/bin/clinfo
+Number of platforms                               1
+  Platform Name                                   Intel(R) OpenCL Graphics
+  Platform Vendor                                 Intel(R) Corporation
+  Platform Version                                OpenCL 3.0 
+  Platform Profile                                FULL_PROFILE
+...
 ```
 
 How to list encoders|decoders|codecs
