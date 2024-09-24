@@ -114,6 +114,12 @@ vainfo: Supported profile and entrypoints
       VAProfileVP9Profile0            :	VAEntrypointVLD
 ```
 
+Note that older Intel processor will fall-back to legacy `i965` driver part of `vainfo` output:
+```
+vainfo: VA-API version: 1.22 (libva 2.22.0)
+vainfo: Driver version: Intel i965 driver for Intel(R) CherryView - 2.4.1
+```
+
 If access restricted or non-existant such as on virtual DSM:
 ```
 $ vainfo 
