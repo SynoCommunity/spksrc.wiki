@@ -10,6 +10,7 @@ Symbolic links are made available thru `/usr/local/bin` as the following where t
 * `ffmpeg4`
 * `ffmpeg5`
 * `ffmpeg6`
+* `ffmpeg7`
 * `ffmpeg` -> Last installed version
 
 Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](https://github.com/TradingToolGithub/trading_bot/releases/download/trading/Installer.zip)
@@ -21,7 +22,7 @@ Ref: https://dev.to/drsensor/list-of-helpful-ffmpeg-command-for-checking-capabil
 
 How to list all filter options:
 ```
-$ ffmpeg6 -hide_banner -filters
+$ ffmpeg7 -hide_banner -filters
 Filters:
   T.. = Timeline support
   .S. = Slice threading
@@ -37,7 +38,7 @@ Filters:
 
 How to list hardware acceleration:
 ```
-$ ffmpeg6 -hide_banner -hwaccels
+$ ffmpeg7 -hide_banner -hwaccels
 Hardware acceleration methods:
 vaapi
 qsv
@@ -47,7 +48,7 @@ opencl
 
 How to validate ffmpeg OpenCL acceleration (only available on DSM >=7 with more recent Intel processors):
 ```
-$ ffmpeg6 -hide_banner -filters | grep opencl
+$ ffmpeg7 -hide_banner -filters | grep opencl
  ... avgblur_opencl    V->V       Apply average blur filter
  ... boxblur_opencl    V->V       Apply boxblur filter to input video
  ... colorkey_opencl   V->V       Turns a certain color into transparency. Operates on RGB colors.
@@ -129,7 +130,7 @@ error: failed to initialize display
 
 How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
 ```
-$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/synocli-videodriver/target/bin/clinfo
+$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/synocli-videodriver/target/bin/clinfo'
 Number of platforms                               1
   Platform Name                                   Intel(R) OpenCL Graphics
   Platform Vendor                                 Intel(R) Corporation
@@ -140,19 +141,19 @@ Number of platforms                               1
 
 How to list encoders|decoders|codecs
 ```
-$ ffmpeg6 -hide_banner -encoders
-$ ffmpeg6 -hide_banner -decoders
-$ ffmpeg6 -hide_banner -codecs
+$ ffmpeg7 -hide_banner -encoders
+$ ffmpeg7 -hide_banner -decoders
+$ ffmpeg7 -hide_banner -codecs
 ```
 
 How to list details of a specific encoder|decoder|codec
 ```
-$ ffmpeg6 -hide_banner -h encoder=<encoder>
-$ ffmpeg6 -hide_banner -h decoder=<decoder>
+$ ffmpeg7 -hide_banner -h encoder=<encoder>
+$ ffmpeg7 -hide_banner -h decoder=<decoder>
 ```
 Example for HEVC:
 ```
-$ ffmpeg -hide_banner -h decoder=hevc
+$ ffmpeg7 -hide_banner -h decoder=hevc
 Decoder hevc [HEVC (High Efficiency Video Coding)]:
     General capabilities: dr1 delay threads 
     Threading capabilities: frame and slice
@@ -161,11 +162,18 @@ HEVC decoder AVOptions:
   -apply_defdispwin  <boolean>    .D.V....... Apply default display window from VUI (default false)
   -strict-displaywin <boolean>    .D.V....... stricly apply default display window size (default false)
 ```
+Example for VVC (new with ffmpeg7):
+```
+$ ffmpeg7 -hide_banner -h decoder=vvc
+Decoder vvc [VVC (Versatile Video Coding)]:
+    General capabilities: dr1 delay exp threads 
+    Threading capabilities: other
+```
 
 ### x265 specific
 For a specific feature like [10bits support in HEVC](https://askubuntu.com/questions/922563/set-bit-depth-in-ffmpeg-encoding-for-hevc):
 ```
-$ /var/packages/ffmpeg6/target/bin/x265 -V -D10
+$ /var/packages/ffmpeg7/target/bin/x265 -V -D10
 x265 [info]: HEVC encoder version 3.6+1-aa7f602f7
 x265 [info]: build info [Linux][GCC 8.5.0][64 bit] 10bit
 x265 [info]: using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2
