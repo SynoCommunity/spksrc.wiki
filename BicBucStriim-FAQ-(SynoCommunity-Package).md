@@ -1,5 +1,3 @@
-# BicBucStriim FAQ (SynoCommunity Package)
-
 ## Default Login Credentials
 
 * **Username**: admin
