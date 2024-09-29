@@ -1,4 +1,4 @@
-# BicBucStriim (BBS) FAQ for SynoCommunity
+# BicBucStriim FAQ (SynoCommunity Package)
 
 ## Default Login Credentials
 
