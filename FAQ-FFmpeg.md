@@ -76,7 +76,7 @@ On Intel type processor, validate hardware acceleration:
 * Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
 * As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group.
 ```
-$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/synocli-videodriver/target/bin/vainfo'
+$ sudo su -s /bin/bash sc-ffmpeg7 -c '/var/packages/synocli-videodriver/target/bin/vainfo'
 Trying display: drm
 libva info: VA-API version 1.22.0
 libva info: Trying to open /var/packages/synocli-videodriver/target/lib/iHD_drv_video.so
@@ -130,7 +130,7 @@ error: failed to initialize display
 
 How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
 ```
-$ sudo su -s /bin/bash sc-ffmpeg6 -c '/var/packages/synocli-videodriver/target/bin/clinfo'
+$ sudo su -s /bin/bash sc-ffmpeg7 -c '/var/packages/synocli-videodriver/target/bin/clinfo'
 Number of platforms                               1
   Platform Name                                   Intel(R) OpenCL Graphics
   Platform Vendor                                 Intel(R) Corporation
