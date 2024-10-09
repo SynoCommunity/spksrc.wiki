@@ -3,7 +3,7 @@ Starting with version 10.15.0, the ownCloud package will transition from SQLite 
 ## Instructions for ownCloud version 10.14.0
 
 1. Install `redis` from the SynoCommunity repository.
-2. Enable SSH (if needed) and connect to your DiskStation.
+2. Enable [SSH](https://github.com/SynoCommunity/spksrc/wiki/FAQ-ssh) (if needed) and connect to your DiskStation.
 3. Set up the following shortcuts:
 ```
 oc_php=/usr/local/bin/php74
