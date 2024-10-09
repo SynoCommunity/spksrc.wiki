@@ -112,9 +112,9 @@ Notice that because of use of non-privileged service account for most DSM 6 pack
 
 Sometimes, when trying to install a package from the Package Center, the process appears to stall without any errors or progress. If this happens, follow these steps to troubleshoot:
 
-1. Check Package Compatibility: First, verify if your [architecture](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model) is supported. Visit the [package overview](https://synocommunity.com/packages) and check the package details for compatibility with your system.
+1. **Check Package Compatibility**: First, verify if your [architecture](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model) is supported. Visit the [package overview](https://synocommunity.com/packages) and check the package details for compatibility with your system.
 
-2. Try a Manual Installation: Download the package manually from the SynoCommunity page. When installing manually, errors may become visible that aren't shown during automated installation.
+2. **Try a Manual Installation**: Download the package manually from the SynoCommunity page. When installing manually, errors may become visible that aren't shown during automated installation.
 
 For example, in the case below, a conflict with another package (Emby Server) is causing the installation to fail:
 
