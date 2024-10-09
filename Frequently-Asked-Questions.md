@@ -118,7 +118,7 @@ Sometimes, when trying to install a package from the Package Center, the process
 
 For example, in the case below, a conflict with another package (Emby Server) is causing the installation to fail:
 
-![ezgif-7-029e13ba08](https://github.com/user-attachments/assets/8a825b09-da41-4cdd-a1a7-4489b36fc08d)
+![ezgif-1-a304ef0f0a](https://github.com/user-attachments/assets/b4cff845-7098-48aa-b591-338000a78d67)
 
 **Solution**: Uninstall the conflicting package (in this case, Emby Server) before proceeding. This issue is known to Synology, and they are working on a fix.
 
