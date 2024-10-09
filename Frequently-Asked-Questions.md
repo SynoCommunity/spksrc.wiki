@@ -108,6 +108,19 @@ export SYNOPKG_PKGNAME SYNOPKG_PKGDEST SYNOPKG_DSM_VERSION_MAJOR
 ```
 Notice that because of use of non-privileged service account for most DSM 6 packages, `start` and `stop` cannot be used to same way with `start-stop-status` package script.
 
+### Packages from the Package Center download but don't install. Help!
+
+Sometimes when a package is installed the installation doesn't seem to do anything and generates no error messages. See this example below:
+
+![ezgif-5-471bcfb558](https://github.com/user-attachments/assets/8e08d79e-f74f-43ff-bd74-e30081a3dd20)
+
+To investigate this further it is recommended to install the package manually. Look up the package on [the package overview](https://synocommunity.com/packages), and check if your architecture is mentioned in the package details.
+
+Once downloaded a manual installation will usually reveal the true nature of the error as shown below:
+
+![ezgif-7-029e13ba08](https://github.com/user-attachments/assets/7c751b06-5c51-4deb-b234-848d002d755b)
+
+This is a known bug with Synology DSM and Synology engineers are aware of the issue.
 
 ### Where are the firewall rule files (`*.sc`) located and what are there for (Advanced, requires ssh)?
 
