@@ -123,7 +123,7 @@ sudo -u $oc_usr $oc_php $oc_occ config:system:set dbhost --value="localhost:/run
 > 16. Open Web Station from the DSM application menu.
 > 17. In the Script Language Settings section, select the ownCloud Profile.
 > 18. Click Edit to modify the configuration.
-> 19. Under Extensions, enable `pdo_mysql`.
+> 19. Under Extensions, enable `pdo_mysql` and `redis`.
 > 20. Click Save to apply the changes.
 
 
