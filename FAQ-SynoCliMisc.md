@@ -30,6 +30,9 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [sponge](https://linux.die.net/man/1/sponge) - soak up standard input and write to a file. [GPLv2]
 
+- [ts](https://manpages.debian.org/testing/moreutils/ts.1.en.html) - timestamp input. This is a script that depends on perl package. [GPLv2]
+
+
 ## From [util-linux](https://en.wikipedia.org/wiki/Util-linux)
 
 - [cal](https://linux.die.net/man/1/cal) - displays a calendar. [GPLv2]
