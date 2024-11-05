@@ -4,6 +4,7 @@
   - [Aria2](Aria2)
   - [Beets](FAQ-beets)
   - [BicBucStriim](FAQ-BicBucStriim)
+  - [Borgmatic](Borgmatic)
   - [[cloudflared]]
   - [[Comskip]]
   - [Debian Chroot](Debian-Chroot)
