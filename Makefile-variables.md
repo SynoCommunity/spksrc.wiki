@@ -11,6 +11,7 @@ Variable name|Explanation|Example
 `PUBLISH_URL`||
 `PUBLISH_URL`||
 `REPORT_URL`||
+`DISABLE_GITHUB_MAINTAINER` | The build tries to get the real github name and url for the maintainer of the package. With local builds, especially with small diyspk packages, you might reach the github api rate limit.<br>Define this variable to any nonemty value to disable the use of the api. | `DISABLE_GITHUB_MAINTAINER = 1` 
 
 ## Available Variables in `src/service-setup.sh`
 
