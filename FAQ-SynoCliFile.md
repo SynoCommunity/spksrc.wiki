@@ -9,7 +9,7 @@ The `synocli-file` package provides some file related tools to advanced Linux us
 
 - [fdupes](https://github.com/adrianlopezroche/fdupes) <br/> FDUPES is a program for identifying or deleting duplicate files residing within specified directories. [MIT]
 
-- [rhash](http://rhash.sourceforge.net/) <br/> RHash (Recursive Hasher) is a console utility for computing and verifying hash sums of files. It supports CRC32, CRC32C, MD4, MD5, SHA1, SHA256, SHA512, SHA3, AICH, ED2K, DC++ TTH, BitTorrent BTIH, Tiger, GOST R 34.11-94, RIPEMD-160, HAS-160, EDON-R, and Whirlpool. [MIT]
+- [rhash](http://rhash.sourceforge.net/) <br/> RHash (Recursive Hasher) is a console utility for computing and verifying hash sums of files. It [supports](https://sourceforge.net/p/rhash/wiki/HashFunctions/) CRC32, CRC32C, MD4, MD5, SHA1, SHA256, SHA512, SHA3, AICH, ED2K, DC++ TTH, BitTorrent BTIH, Tiger, GOST R 34.11-94, GOST-CRYPTOPRO, RIPEMD-160, HAS-160, EDON-R, and Whirlpool. [MIT]
 
 - [mc](https://midnight-commander.org/) <br/> GNU Midnight Commander is a visual file manager. It\'s a feature rich full-screen text mode application that allows you to copy, move and delete files and whole directory trees, search for files and run commands in the subshell. Internal viewer and editor are included. [GNU GPL]
 
