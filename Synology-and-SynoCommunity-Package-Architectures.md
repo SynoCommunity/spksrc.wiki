@@ -233,18 +233,18 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | RT1900ac	| Broadcom BCM58622	| northstarplus	| northstarplus	| armv7	| 1.2.5-8227	|
 ---
 ### Network Video Recorder Models
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
 | DVA1622	| Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
 | DVA3221	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
-| DVA3219	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|
-| NVR1218	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
-| NVR216	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
+| DVA3219	| Intel Atom C3538	| Denverton	| denverton	| x86_64	|  6.2.4-25556	|
+| NVR1218	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|  6.2.4-25556	|
+| NVR216	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|  6.2.4-25556	|
 ---
 ### VisualStation Models
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest VSM	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
 | VS600HD	| Intel Celeron J4125	| Geminilake	| geminilake	| x86_64	|
-| VS960HD	| HiSilicon Hi3536	| hi3536	| 	| 	|
-| VS360HD	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|
+| VS960HD	| HiSilicon Hi3536	| hi3536	| 	| 	|  3.0.3-3281	|
+| VS360HD	| HiSilicon Hi3535	| hi3535	| hi3535	| armv7l	|  5.0.3-6281	|
 ---
