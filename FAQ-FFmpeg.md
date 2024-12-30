@@ -178,32 +178,3 @@ x265 [info]: HEVC encoder version 3.6+1-aa7f602f7
 x265 [info]: build info [Linux][GCC 8.5.0][64 bit] 10bit
 x265 [info]: using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2
 ```
-
-Please search for your requirements online, you should find command to run to
-get your specific answer.
-
-## How to use SynoCommunity FFmpeg in Video Station
-
-Warning: untested and can course damage if you don't know what these commands do.
-
-https://gist.github.com/BenjaminPoncet/bbef9edc1d0800528813e75c1669e57e
-
-```sh
-sudo mv /var/packages/VideoStation/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg.old
-sudo ln -sf /var/packages/ffmpeg/target/bin/ffmpeg /var/packages/VideoStation/target/bin/ffmpeg
-sudo cp -p /var/packages/VideoStation/target/lib/libsynovte.so /var/packages/VideoStation/target/lib/libsynovte.so.old
-sudo sed -i 's/eac3/ZXXZ/' /var/packages/VideoStation/target/lib/libsynovte.so
-sudo sed -i 's/dts/ZXZ/' /var/packages/VideoStation/target/lib/libsynovte.so
-sudo sed -i 's/truehd/ZXZZXZ/' /var/packages/VideoStation/target/lib/libsynovte.so
-```
-
-Reverse the above changes:
-```sh
-sudo mv -f /var/packages/VideoStation/target/bin/ffmpeg.old /var/packages/VideoStation/target/bin/ffmpeg
-sudo mv -f /var/packages/VideoStation/target/lib/libsynovte.so.old /var/packages/VideoStation/target/lib/libsynovte.so
-```
-(Thanks [@GermanChap](https://github.com/GermanChap))
-
-Recent VideoStation version no longer natively loads SynoCommunity ffmpeg libraries. 
-There is a maintained automated patcher based on previous Gist: https://github.com/AlexPresso/VideoStation-FFMPEG-Patcher
-
