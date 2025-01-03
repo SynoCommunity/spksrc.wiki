@@ -3,7 +3,7 @@
 The `synocli-file` package provides some file related tools to advanced Linux users:
 - [less](https://www.gnu.org/software/less/) <br/> GNU less is a program similar to more, but which allows backward movement in the file as well as forward movement. Also, less does not have to read the entire input file before starting, so with large input files it starts up faster than text editors like vi. Less uses termcap (or terminfo on some systems), so it can run on a variety of terminals. [GPLv3]
 
-- [tree](http://mama.indstate.edu/users/ice/tree/) <br/> Tree is a recursive directory listing command that produces a depth indented listing of files, which is colorized ala dircolors if the LS_COLORS environment variable is set and output is to tty. Tree has been ported and reported to work under the following operating systems: Linux, FreeBSD, OS X, Solaris, HP/UX, Cygwin, HP Nonstop and OS/2. [GPLv2]
+- [tree](https://oldmanprogrammer.net/source.php?dir=projects/tree) <br/> Tree is a recursive directory listing command that produces a depth indented listing of files, which is colorized ala dircolors if the LS_COLORS environment variable is set and output is to tty. Tree has been ported and reported to work under the following operating systems: Linux, FreeBSD, OS X, Solaris, HP/UX, Cygwin, HP Nonstop and OS/2. [GPLv2]
 
 - [jdupes](https://github.com/jbruchon/jdupes) <br/> A powerful duplicate file finder and an enhanced fork of fdupes. [MIT]
 
