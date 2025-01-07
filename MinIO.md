@@ -221,3 +221,12 @@ And it contains a minio-client version that works in the guide below.
    4. Start minio in Package Center.
 
    5. Check wheter minio and the web console are running and all data is available.
+
+
+## Setting Custom Environment Variables
+
+MinIO package supports custom environment variables, such as `MINIO_DOMAIN`, per PR [#5122](https://github.com/SynoCommunity/spksrc/pull/5122).
+
+Connect to your Synology using SSH and edit this file using your editor: `/var/packages/minio/etc/installer-variables`.
+
+You can restart the MinIO with `sudo systemctl restart minio.slice` command and the configuration will be applied.
