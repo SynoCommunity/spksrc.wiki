@@ -74,7 +74,9 @@ $ ffmpeg7 -hide_banner -filters | grep opencl
 
 On Intel type processor, validate hardware acceleration:
 * Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
-* As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group.
+* As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group. 
+  - You can do this by SSH'ing into the Synology NAS and then using `sudo synogroup --member videodriver username` to add `username` to the `videodriver` group.
+  - Note that, after adding the user to the group, you have to log out and then back in to realize the change group permissions for the user.
 ```
 $ sudo su -s /bin/bash sc-ffmpeg7 -c '/var/packages/synocli-videodriver/target/bin/vainfo'
 Trying display: drm
@@ -178,3 +180,19 @@ x265 [info]: HEVC encoder version 3.6+1-aa7f602f7
 x265 [info]: build info [Linux][GCC 8.5.0][64 bit] 10bit
 x265 [info]: using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2
 ```
+
+### Example hardware-accelerated encode
+The following command-line assumes that your user has been added to the `videodriver` group (see above for details).
+```
+$ ffmpeg7 -hide_banner -hwaccel qsv -i input.mp4 -c:v hevc_qsv -preset faster -global_quality 25 -tag:v hvc1 -map_metadata 0 output.mp4
+```
+Explanation of relevant options:
+|Option|Notes|
+|--|--|
+|`-hwaccel qsv` | This is what requests hardware acceleration via the Intel QSV driver|
+|`-c:v hevc_qsv` | This selects the HEVC encoder that is QSV accelerated. You can look for other encoders that are accelerated (those ending in `_qsv`).|
+|`-global_quality 25`| The quality setting for HEVC (for others it might be called `-crf`|
+|`-tag:v hvc1`| This adds a tag to the output that makes the resulting MP4 file more compatible with MacOS (e.g. without it Quicktime pretends that it cannot read the file. This is specific to HEVC encoded files.|
+|`-map_metadata 0` | This is completely optional, but it copies the meta-data from the original file over to the transcoded file (things like camera info, GPS data (if present) etc.|
+
+Note: If you haven't added your user to the `videodriver` group, you can adapt the above `su` call. In general, you have to issue commands like this: `sudo su -s /bin/bash sc-ffmpeg7 -c 'COMMAND_TO_RUN'`. This essentially runs `COMMAND_TO_RUN` with `sc-ffmpeg7` permissions. Specifically, the full command from above would look like: `sudo su -s /bin/bash sc-ffmpeg7 -c 'ffmpeg7 -hide_banner -hwaccel qsv -i input.mp4 -c:v hevc_qsv -preset faster -global_quality 25 -tag:v hvc1 -map_metadata 0 output.mp4'`.
