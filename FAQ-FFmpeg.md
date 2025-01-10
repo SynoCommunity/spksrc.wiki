@@ -191,8 +191,8 @@ Explanation of relevant options:
 |--|--|
 |`-hwaccel qsv` | This is what requests hardware acceleration via the Intel QSV driver|
 |`-c:v hevc_qsv` | This selects the HEVC encoder that is QSV accelerated. You can look for other encoders that are accelerated (those ending in `_qsv`).|
-|`-global_quality 25`| The quality setting for HEVC (for others it might be called `-crf`|
-|`-tag:v hvc1`| This adds a tag to the output that makes the resulting MP4 file more compatible with MacOS (e.g. without it Quicktime pretends that it cannot read the file. This is specific to HEVC encoded files.|
-|`-map_metadata 0` | This is completely optional, but it copies the meta-data from the original file over to the transcoded file (things like camera info, GPS data (if present) etc.|
+|`-global_quality 25`| The quality setting for HEVC (for others it might be called `-crf`)|
+|`-tag:v hvc1`| This adds a tag to the output that makes the resulting MP4 file more compatible with MacOS (e.g. without it Quicktime pretends that it cannot read the file). This is specific to HEVC encoded files.|
+|`-map_metadata 0` | This is completely optional, but it copies the meta-data from the original file over to the transcoded file (things like camera info, GPS data (if present) etc.)|
 
 Note: If you haven't added your user to the `videodriver` group, you can adapt the above `su` call. In general, you have to issue commands like this: `sudo su -s /bin/bash sc-ffmpeg7 -c 'COMMAND_TO_RUN'`. This essentially runs `COMMAND_TO_RUN` with `sc-ffmpeg7` permissions. Specifically, the full command from above would look like: `sudo su -s /bin/bash sc-ffmpeg7 -c 'ffmpeg7 -hide_banner -hwaccel qsv -i input.mp4 -c:v hevc_qsv -preset faster -global_quality 25 -tag:v hvc1 -map_metadata 0 output.mp4'`.
