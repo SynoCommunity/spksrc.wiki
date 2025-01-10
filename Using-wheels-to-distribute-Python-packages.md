@@ -31,6 +31,42 @@ The general building steps are the following:
 
 As for the fourth type of package (e.g. with C-extensions, which depend on other cross-packages at build time or that needs patches to be applied), a `requirements-cross.txt` is being generated in background and added to the <u>consolidated</u> `requirements.txt` used at installation time.
 
+## Basic python package preparation
+When creating a new python package within the `spk/*` directory structure a few basic details must be followed for it to work correctly.  To simplify the build process we have developed a method to re-use core-python libraries from python packages.  This allows re-using pre-built code, reduce package size and compile time.  For it to work you must fist build the corresponding version of the core-python package (for instance `spk/python311`) followed by building your new python application package.  Makefile will require the following two entries for this to work which determine which version of python to link to:
+```
+PYTHON_PACKAGE = python311
+...
+include ../../mk/spksrc.python.mk
+```
+Be careful to also adjust your startup script (`spk/<your-python-package>/src/service-setup.sh`) so it uses the matching python version once installed on your NAS:
+```
+PYTHON_DIR="/var/packages/python311/target/bin"
+PATH="${SYNOPKG_PKGDEST}/env/bin:${SYNOPKG_PKGDEST}/bin:${PYTHON_DIR}:${PATH}"
+...
+```
+## Basic wheel building/debugging commands
+When build wheels one must often do a few trials and errors to get all the proper matching wheels versions to build properly.
+
+### `crossenv`
+Cross-compiling wheels requires setting-up a crossenv that gets installed as `spk/<your-python-package/work-<arch>-<version>/crossenv-default`.  Such `crossenv` gets automatically created at the end of the build process before initiating the python wheel building process. 
+ The following commands allow to (re)create or clean-up such `crossenv` manually on-demand:
+- `$ make crossenv-<arch>-<version>` allows you to create a default `crossenv`
+- `$ WHEEL="<wheel-name>-<version>" make crossenv-<arch>-<version>` allows you to create a `crossenv` specific to the wheel passed in parameter.  By default the crossenv building process looks into the matching core-python version for matching configuration that specifies what are the mandatory python dependency to be installed in said `crossenv`.
+- `$ make crossenvclean` will clean-up all crossenv directory from every work directory
+- `$ make crossenvcleanall` will do like above but also clean-up caching directories
+
+That functionality was added with https://github.com/SynoCommunity/spksrc/pull/6282
+
+### `wheelclean`
+Building wheels is normally just a matter of invoking a regular package build process such as `make arch-<arch>-<dsm-version>` (e.g. `make arch-x64-7.1`).  Although when proceeding with the initial creation or updates to your wheel list there's often a few wheels that fails to build properly the first time and requires a few trials & errors.  To help this process a set of `spk/python<version>-wheels` code is made available so howto can be replicated in your own package.
+
+There's also a few basi commands that allows you to cleanup your workspace before re-invoking the build process:
+- `$ make wheelclean` allows to clean-up the wheel directory structure without affecting the remaining of the dependencies that have already been built.  This avoids the need to fully clean-up your workspace every time testing options for a wheel to build properly.
+- `$ make wheelcleancache` similarly as above add the clean-up of the pip cache directories.  This ensures wheels gets rebuilt as otherwise by default `pip` will re-use previously cached succeded builds.
+- `$ make wheelcleanall` similarly as above this clean-up procedure will also clean-up the `distrib/pip` directory containing downloaded source file of all wheels.  Similarly, this allows you to fully reproduce the wheel download + building process.
+
+Note that combining both `make crossenvclean` + `make wheelcleancache` before re-invoking the build process allows you to fully reproduce the wheel building process without affecting any of the dependencies that have already been built, reducing debuging time.
+
 ## Pure-Python packages
 Rule of thumb is that most packages will only require (cross-)compiled wheels.  Although when building a `noarch` package or if a wheel doesn't compile properly in `crossenv` we then fallback to pure-python wheels.
 
