@@ -226,8 +226,8 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### Router Models
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest SRM	|
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
-| WRX560	| Qualcomm Hawkeye IPQ8071A	| hawkeye	| 	| armv7		| 	|
-| RT6600ax	| Qualcomm Cypress IPQ6018	| cypress	| 	| aarch64 (armv8)	| 	|
+| WRX560	| Qualcomm Hawkeye IPQ8071A	| hawkeye	| _tbd_	| armv7 (toolchain)<br/>(cpu is aarch64)		| 	|
+| RT6600ax	| Qualcomm Cypress IPQ6018	| cypress	| cypress	| aarch64 (armv8)	| 	|
 | MR2200ac	| Qualcomm IPQ4019	| dakota	| dakota	| armv7	| 	|
 | RT2600ac	| Qualcomm IPQ8065	| ipq806x	| ipq806x	| armv7	| 	|
 | RT1900ac	| Broadcom BCM58622	| northstarplus	| northstarplus	| armv7	| 1.2.5-8227	|
