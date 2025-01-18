@@ -77,20 +77,11 @@ There's also a few basi commands that allows you to cleanup your workspace befor
 Note that combining both `make crossenvclean` + `make wheelcleancache` before re-invoking the build process allows you to fully reproduce the wheel building process without affecting any of the dependencies that have already been built, reducing debuging time.
 
 ## Pure-Python packages
-Rule of thumb is that most packages will only require (cross-)compiled wheels.  Although when building a `noarch` package or if a wheel doesn't compile properly in `crossenv` we then fallback to pure-python wheels.
-
 By default spksrc framework doesn't build the pure-python wheels but instead download them using `pip` at installation time on your NAS device.  As such, the `requirements-pure.txt` file is used to provide the list of wheels to be downloaded at installation time.
 
 If needed, it is possible to force building theses pure-python wheels by setting `WHEELS_PURE_PYTHON_PACKAGING_ENABLE = 1` in spk Makefile.  With that being set pure-python wheels become managed exactly the same way as packages with C-extensions below with the exception of using a `requirements-pure.txt` file.
 
-When building pure-python wheels using the `requirements-pure.txt` file, spksrc will **clear** all the build flags and use the `native/python310` host Python interpreter.  The resulting wheels and `requirements-pure.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging.
-
-For `noarch` packages it needs the following:
-1. Add `BUILD_DEPENDS += native/python310` to the SPKs Makefile.  This ensures having a host native Python and that other requirements are met.
-2. Define the location of `pip` to point towards native Python such as:
-```
-PIP = $(WORK_DIR)/../../../native/python310/work-native/install/usr/local/bin/pip
-```
+When building pure-python wheels using the `requirements-pure.txt` file, spksrc will **clear** all the build flags and use the associated `native/python<version>` host Python interpreter.  The resulting wheels and `requirements-pure.txt` are stored in `$(WORK_DIR)/wheelhouse` for later processing and packaging.
 
 ## Packages with C-extensions
 It requires and does the following:
