@@ -68,7 +68,7 @@ Variable name|Explanation|Example
 -----------------------|-----------|----
 `%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`PRE_INSTALL_TARGET=mysql-connector-c_pre_install`
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
-`DEPENDS`|package depends on those tools|`DEPENDS = native/go-1.4`
+`DEPENDS`|package depends on those tools <br/>**IMPORTANT:** since dependency evaluation for github build is redesigned to use grep, dependencies must not use make variables.|`DEPENDS = native/go-1.4`
 `GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
 `NATIVE_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`NATIVE_LD_FLAGS=-L/some/path`
 `PKG_DIST_FILE`|Provide a custom Name for the downloaded source file. Needed when filename does not contain package name (i.e. version only) to avoid conflicts in distrib folder.|`PKG_DIST_NAME = v$(PKG_VERS).$(PKG_EXT)` <br/> `PKG_DIST_FILE = $(PKG_NAME)-$(PKG_VERS).$(PKG_EXT)`
@@ -84,11 +84,11 @@ Variable name|Explanation|Example
 `ADMIN_URL`|URL context for web based management interface. Optional|`ADMIN_URL = /`
 `ARCH`|Sets the arch to the specified value. Omitting a value sets `noarch`|`ARCH = `
 `BETA`|Marks a package as beta. Remove variable if not|`BETA=1`
-`BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.|`BUILD_DEPENDS = cross/python3`
+`BUILD_DEPENDS`|Dependencies declared here are used during the build process, but are not included in the final package.  <br/>**IMPORTANT:** since dependency evaluation for github build is redesigned to use grep, dependencies must not use make variables.|`BUILD_DEPENDS = cross/python311`
 `CHANGELOG`|Description of changes related to the SPK_REV.|`CHANGELOG = "Enable sc-download group"`, `CHANGELOG = "1. First entry<br/>2. Second entry"`
 `CHECKPORT`|Check if there is any conflict between the `ADMIN_PORT` and the ports which are listening on DSM. Optional, default is `yes`|`CHECKPORT = yes`
 `CONF_DIR`|Location of the conf/ directory to include in package|`CONF_DIR = src/conf`
-`DEPENDS`|Requirements to compile and/or run the software after packaging|`DEPENDS  = cross/libtorrent cross/$(SPK_NAME)`
+`DEPENDS`|Requirements to compile and/or run the software after packaging. <br/>**IMPORTANT:** since dependency evaluation for github build is redesigned to use grep, dependencies must not use make variables.|`DEPENDS  = cross/sqlite cross/sonarr`
 `DESCRIPTION`|Package description shown in Package Center. Multiple languages are supported. Quotes, double quotes and round brackets must be escaped by backslash. |`DESCRIPTION = It\'s a \"great\" package`, `DESCRIPTION_FRE = C\'est un \"super\" package \(in french\)`
 `DISPLAY_NAME`|The name displayed in Package Center|`DISPLAY_NAME = Transmission`
 `DSM_UI_CONFIG`|Package specific app/config file for DSM UI integration. Must be provided when url does not match `/` or port does not match `SERVICE_PORT`.|`DSM_UI_CONFIG = src/app/config`
