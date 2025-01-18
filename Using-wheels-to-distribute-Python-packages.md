@@ -18,9 +18,10 @@ This type of package generally requires a new spksrc cross package to be created
 By default spksrc <u>does not</u> include pure-python wheels but rather download them at installation time using `pip`. 
 
 Otherwise, spksrc uses 3x distinct requirement files to handle wheels to be added to the `WHEELS` variable in the SPKs Makefile:
+- `requirements-abi3.txt` is for api/abi limited packages
+- `requirements-cross.txt` is automatically generated from `spksrc/cross/<package>` using `spksrc.python-wheel.mk` target
 - `requirements-crossenv.txt` is used for cross-compiled packages using python `crossenv`
 - `requirements-pure.txt` is user for pure-python packages
-- `requirements-abi3.txt` is for api/abi limited packages
 
 Any other given name will be treated as Python `crossenv` (cross-)compiled type (although Python default normally is `requirements.txt`).  This default behavior of (cross-)compiling using Python `crossenv` can be changed by setting `WHEEL_DEFAULT_PREFIX=pure` as needed.  In order to create reproducible builds, all the required packages should be frozen to a specific version (e.g. `docutils==0.17.1`).
 
@@ -56,6 +57,9 @@ Cross-compiling wheels requires setting-up a crossenv that gets installed as `sp
 - `$ make crossenvcleanall` will do like above but also clean-up caching directories
 
 That functionality was added with https://github.com/SynoCommunity/spksrc/pull/6282
+
+### `download-wheels`
+It is possible to pre-download wheel sources by invoking `make download-wheels` which will populate the `spksrc/distrib/pip` directory.  It if enabled by default for github-action builds reducing download bandwidth.
 
 ### `wheelclean`
 Building wheels is normally just a matter of invoking a regular package build process such as `make arch-<arch>-<dsm-version>` (e.g. `make arch-x64-7.1`).  Although when proceeding with the initial creation or updates to your wheel list there's often a few wheels that fails to build properly the first time and requires a few trials & errors.  To help this process a set of `spk/python<version>-wheels` code is made available so howto can be replicated in your own package.
