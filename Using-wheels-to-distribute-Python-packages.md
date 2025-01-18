@@ -61,6 +61,11 @@ That functionality was added with https://github.com/SynoCommunity/spksrc/pull/6
 ### `download-wheels`
 It is possible to pre-download wheel sources by invoking `make download-wheels` which will populate the `spksrc/distrib/pip` directory.  It if enabled by default for github-action builds reducing download bandwidth.
 
+### `wheel`
+By default when invoking a package build any `WHEELS` definition in associate makefile will be processed.  By default `WHEELS` normally refer to pre-populated `src/requirements-*.txt` files.  Although it can also refer directly to a wheel such as `<wheel>==<version>`.  By default it is assumed that any wheel where its type is left unspecified will be cross-compiled using a crossenv (this behavior can be changed with `WHEELS_DEFAULT_REQUIREMENT` variable).  One can also add a `abi3:`, `crossenv:` or `pure:` prefix to define its type.
+
+Wheel building can also be called manually from the command line.  The generic method being `make wheel-<arch>-<tcversion>` will build all wheels for a given target architecture.  One can add additional wheels by using `make WHEELS="<wheel>==<version>" wheel-<arch>-<tcversion>`.  Note that your makefile's `WHEELS` declaration may block additional wheels being passed from the command line, thus ensure using `WHEELS += ...` so command line variables are in effect.  Also, for debugging purpose when trying to find workaround for a specific wheel, commenting out makefile's `WHEELS` declaration for using command line only avoids re-processing other wheels so focus can be on the one being debugged.
+
 ### `wheelclean`
 Building wheels is normally just a matter of invoking a regular package build process such as `make arch-<arch>-<dsm-version>` (e.g. `make arch-x64-7.1`).  Although when proceeding with the initial creation or updates to your wheel list there's often a few wheels that fails to build properly the first time and requires a few trials & errors.  To help this process a set of `spk/python<version>-wheels` code is made available so howto can be replicated in your own package.
 
