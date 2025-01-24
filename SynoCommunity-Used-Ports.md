@@ -118,6 +118,8 @@ Jackett | 9117
 Prowlarr |9696
 ActiveBackup Prometheus Exporter | 9763
 Tvheadend | 9981 (http), 9982 (https)
+Zabbix Agent | 10050
+Zabbix Server | 10051
 Memcached | 11211
 Ps3netsrv | 14167 (38008 until 1.47.37-7 - used by Synology Calendar CalDAV port http)
 RabbitMQ | 15672 (http webgui)
