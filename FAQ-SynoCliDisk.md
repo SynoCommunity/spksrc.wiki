@@ -1,6 +1,7 @@
 # SynoCommunity CLI Disk package specific FAQ
 
-The `synocli-disk` package provides some disk related tools to advanced Linux users:
+The `synocli-disk` package provides some disk related tools to advanced Linux users. <br/>
+Most of the tools must be run as privileged user (root) to work or to get access to related resources.
 
 - [e2fsprogs](http://e2fsprogs.sourceforge.net/) <br/> Ext2/3/4 filesystem userspace utilities. [GPL]
 
@@ -42,3 +43,7 @@ The `synocli-disk` package provides some disk related tools to advanced Linux us
 
 - [s3backer](https://github.com/archiecobbs/s3backer/wiki/ManPage) <br/> s3backer is a FUSE/NBD single file backing store via Amazon S3. You can find a demo on how to use s3backer on [s3backer wiki](https://github.com/archiecobbs/s3backer/wiki/Running-the-Demo). [GPLv2]
 
+- [smartmontools](https://www.smartmontools.org/) <br/> smartmontools contains two utility programs (`smartctl` and `smartd`) to control and monitor storage systems using the Self-Monitoring, Analysis and Reporting Technology System (SMART). <br/> 
+When you call `smartctl` you will get the older version of Synology DSM. To call smartctl of this package, you can call `smartctl7` (or `/usr/local/bin/smartctl` or `/var/packages/synocli-disk/target/sbin/smartctl`). <br/>
+To update the device database call `update-smart-drivedb`.
+[GPLv2]
