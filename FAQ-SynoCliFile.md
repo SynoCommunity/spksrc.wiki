@@ -23,8 +23,6 @@ The `synocli-file` package provides some file related tools to advanced Linux us
 
 - [fzf (fuzzy finder)](https://github.com/junegunn/fzf) <br/> A command-line fuzzy finder. It's an interactive Unix filter for command-line that can be used with any list; files, command history, processes, hostnames, bookmarks, git commits, etc. [MIT]
 
-- [ncdu](https://dev.yorhel.nl/ncdu) <br/> Ncdu is a disk usage analyzer with an ncurses interface. It is designed to find space hogs on a remote server where you don't have an entire graphical setup available, but it is a useful tool even on regular desktop systems. [MIT]
-
 - [detox](http://detox.sourceforge.net/) <br/> Detox is a utility designed to clean up filenames. It replaces difficult to work with characters, such as spaces, with standard equivalents. It will also clean up filenames with UTF-8 or Latin-1 (or CP-1252) characters in them. [BSD]
 
 - [rmlint](https://rmlint.readthedocs.io/en/latest/) <br/> rmlint finds space waste and other broken things on your filesystem and offers to remove it. [GPLv3]
