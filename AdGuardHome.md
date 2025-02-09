@@ -7,7 +7,7 @@
 
 ## Set Permissions
 
-This is necessary to run AdGuardHome on port 25 (the default DNS port) otherwise AdGuardHome won't run. Choose one of the blow options
+This is necessary to run AdGuardHome on port 53 (the default DNS port) otherwise AdGuardHome won't run. Choose one of the blow options
 
 ### Option 1 - Running as Root
 
