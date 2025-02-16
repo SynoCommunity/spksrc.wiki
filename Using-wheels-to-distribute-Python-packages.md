@@ -6,7 +6,7 @@ Read up on the format [here](http://wheel.readthedocs.io/en/latest/).
 Generally speaking, there are tree types of Python packages: 
 1. Pure-python packages. Wheels are platform independent and self-contained for the most part in terms of dependencies;
 2. Packages with (optional) C-extensions. These packages have to be compiled with GCC, and require a (cross-)compiled Python to be available along with setting up a Python `crossenv` being setup;
-3. Packages with enforced limited api/abi where you may need to limit API compatibility to Python 3.x (`cp3x`) and ABI to Python 3 (`abi3`).  Other than that theses are similar in every way to (cross-)compiled wheels using Python `crossenv`.
+3. Packages with enforced limited api/abi where you may need to limit API compatibility to Python 3.x (`cp3x`) and ABI to Python 3 (`abi3`).  Other than that, these are similar in every way to (cross-)compiled wheels using Python `crossenv`.
 
 For spksrc specifically, we also define a fourth type of package that meet any of the following two types:
 - Packages with C-extensions, which depend on other cross-packages at build time;
@@ -59,7 +59,7 @@ Cross-compiling wheels requires setting-up a crossenv that gets installed as `sp
 That functionality was added with https://github.com/SynoCommunity/spksrc/pull/6282
 
 ### `download-wheels`
-It is possible to pre-download wheel sources by invoking `make download-wheels` which will populate the `spksrc/distrib/pip` directory.  It if enabled by default for github-action builds reducing download bandwidth.
+It is possible to pre-download wheel sources by invoking `make download-wheels` which will populate the `spksrc/distrib/pip` directory.  It is enabled by default for github-action builds reducing download bandwidth.
 
 ### `wheel`
 By default when invoking a package build any `WHEELS` definition in associate makefile will be processed.  By default `WHEELS` normally refer to pre-populated `src/requirements-*.txt` files.  Although it can also refer directly to a wheel such as `<wheel>==<version>`.  By default it is assumed that any wheel where its type is left unspecified will be cross-compiled using a crossenv (this behavior can be changed with `WHEELS_DEFAULT_REQUIREMENT` variable).  One can also add a `abi3:`, `crossenv:` or `pure:` prefix to define its type.
@@ -67,9 +67,9 @@ By default when invoking a package build any `WHEELS` definition in associate ma
 Wheel building can also be called manually from the command line.  The generic method being `make wheel-<arch>-<tcversion>` will build all wheels for a given target architecture.  One can add additional wheels by using `make WHEELS="<wheel>==<version>" wheel-<arch>-<tcversion>`.  Note that your makefile's `WHEELS` declaration may block additional wheels being passed from the command line, thus ensure using `WHEELS += ...` so command line variables are in effect.  Also, for debugging purpose when trying to find workaround for a specific wheel, commenting out makefile's `WHEELS` declaration for using command line only avoids re-processing other wheels so focus can be on the one being debugged.
 
 ### `wheelclean`
-Building wheels is normally just a matter of invoking a regular package build process such as `make arch-<arch>-<dsm-version>` (e.g. `make arch-x64-7.1`).  Although when proceeding with the initial creation or updates to your wheel list there's often a few wheels that fails to build properly the first time and requires a few trials & errors.  To help this process a set of `spk/python<version>-wheels` code is made available so howto can be replicated in your own package.
+Building wheels is normally just a matter of invoking a regular package build process such as `make arch-<arch>-<dsm-version>` (e.g. `make arch-x64-7.1`).  Although when proceeding with the initial creation or updates to your wheel list there's often a few wheels that fails to build properly the first time and requires a few trials & errors.  To help this process a set of `spk/python<version>-wheels` code is made available so how to can be replicated in your own package.
 
-There's also a few basi commands that allows you to cleanup your workspace before re-invoking the build process:
+There's also a few basic commands that allows you to cleanup your workspace before re-invoking the build process:
 - `$ make wheelclean` allows to clean-up the wheel directory structure without affecting the remaining of the dependencies that have already been built.  This avoids the need to fully clean-up your workspace every time testing options for a wheel to build properly.
 - `$ make wheelcleancache` similarly as above add the clean-up of the pip cache directories.  This ensures wheels gets rebuilt as otherwise by default `pip` will re-use previously cached succeded builds.
 - `$ make wheelcleanall` similarly as above this clean-up procedure will also clean-up the `distrib/pip` directory containing downloaded source file of all wheels.  Similarly, this allows you to fully reproduce the wheel download + building process.
