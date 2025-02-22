@@ -132,3 +132,4 @@ services.sync.log.appender.file.logOnSuccess = true
 
 ## References  
 - [Mozilla Sync Server Documentation](https://mozilla-services.readthedocs.io/en/latest/howtos/run-sync-1.5.html)
+- [How to set up Firefox Sync in Firefox for Android](https://support.mozilla.org/en-US/kb/how-set-firefox-sync-firefox-android)
