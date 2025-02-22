@@ -1,80 +1,135 @@
-## Intro
-You can use Mozilla Sync Server to synchronize your bookmarks, passwords, settings, history, add-ons and tabs with Firefox on other computers.
-Mozilla Sync Server is compatible with Firefox 29 and later, and can also be used on mobile clients (Firefox 33 and up for Android) and forks (e.g. Iceweasel).
+## Introduction  
+Mozilla Sync Server enables synchronization of bookmarks, passwords, settings, history, add-ons, and tabs across Firefox browsers on multiple devices. It supports:  
+- **Desktop:** Firefox 42+  
+- **Mobile:** Firefox 44+ (Android) and Firefox 18+ (iOS)  
+- **Forks:** Compatible with alternatives like Iceweasel  
 
-## Synology package installation
-During installation, the wizard will ask you to enter the MySQL root password and a user password. These will be used to create a MySQL database on your Synology, which will store the synced data.
+## Installing the Synology Package  
+During installation, you’ll be prompted to enter the **MariaDB root password** to create a database for storing synced data.  
 
-In the next step, a public URL will be asked. This will usually take the form of a domain name, e.g `sync.example.com`. 
-A DNS record should exist to resolve the provided name to the IP of your Synology.
+Next, provide a **public URL**, which can be:  
+- **Internal network:** Use an IP address (e.g., `http://192.168.1.100:8132`).  
+- **External access:** Use a domain name (e.g., `http://example.com:8132`), ensuring a DNS record maps it to your Synology's IP.  
 
-After installation, the service will be available as: * `http://sync.example.com:8132/1.0/sync/1.5`.
+After installation, the service will be available at:  
+```
+http://example.com:8132/1.0/sync/1.5
+```  
+📌 **Note:** To use HTTPS, see the [SSL Configuration](#enabling-ssl-https).  
 
-For testing purposes, entering that URL in a browser should show the following text:
+### Testing Installation  
+Entering the Sync URL in a browser will return an **"Unauthorized"** error. To verify the server is running, visit:  
+```
+http://example.com:8132/__heartbeat__
+```
 
-`{"status": "error", "errors": [{"location": "body", "name": "", "description": "Unauthorized"}]}`
+## Configuring Firefox  
 
-## Configuring your Firefox Browser
-### Desktop clients
-1. To configure Firefox to talk to your new Sync server, go to “about:config”. Search for “services.sync.tokenServerURI” and change its value to the URL mentioned above:
+### Desktop Clients  
+1. Open Firefox and go to `about:config`.  
+2. Search for `identity.sync.tokenserver.uri` and update it to:  
+   ```
+   http://example.com:8132/1.0/sync/1.5
+   ```  
+   ⚠️ For Firefox versions **before 42**, use `services.sync.tokenServerURI` (still recognized but not recommended).  
+3. Open the menu in Firefox and click **Sign in to Sync**. Follow the prompts to create an account and select sync options.  
+4. Repeat step 2 on additional devices before signing in with the same account.  
 
- `services.sync.tokenServerURI: http://sync.example.com:8132/1.0/sync/1.5`
+### Android Clients  
+1. Before logging into your Mozilla account, enable the debug menu:  
+   - Go to **Settings > About Firefox** and tap the logo **five times**.  
+   - A **"Debug menu enabled"** notification will appear.  
+2. Open **Settings > Sync** and set:  
+   - **Custom Account Server**: `https://accounts.firefox.com`  
+   - **Custom Sync Server**: `http://example.com:8132/1.0/sync/1.5`  
+3. Sign in to Sync.  
 
- * For Firefox 42 and later the preference is called `identity.sync.tokenserver.uri`. The old preference name is still supported but will be reset when the user signs out from Sync.
+📌 **Important:** Once configured, changes to `identity.sync.tokenserver.uri` won’t take effect. To update it:  
+- **Disconnect** from Sync via **Settings > Sync > Disconnect…**  
+- **Update the URL** and sign in again.  
+- Verify the Sync URL under **Settings > Sync** in Firefox.  
 
-2. Open the menu in Firefox, and click `Sign in to Sync`. Follow the instructions to create a Firefox account, and select which items you want to sync.
-Additional clients can be configured by first changing `services.sync.tokenServerURI` to the same value, and signing in with the credentials of the existing account.
+### iOS Clients  
+1. Before logging in, enable debug settings:  
+   - Go to **Settings > About** and tap the version number **five times**.  
+2. In **Advanced Sync Settings**, configure:  
+   - **Custom FxA Content Server**: `https://accounts.firefox.com`  
+   - **Custom Sync Token Server**: `http://example.com` *(do not include `/1.0/sync/1.5`)*  
+3. Return to the Settings screen and log in.  
 
-### Android clients
-The following explains how to configure Firefox for Android [How to connect Firefox for Android to self-hosted Firefox Account and Firefox Sync servers](http://www.ncalexander.net/blog/2014/07/05/how-to-connect-firefox-for-android-to-self-hosted-services/).
+## Enabling SSL (HTTPS)  
+Mozilla Sync Server does not natively support SSL. Instead, use **Synology DSM's built-in reverse proxy**.  
 
-## SSL
-SSL is currently not directly supported by the package due to technical limitations. A reverse proxy, such as HAProxy (available as a package from SynoCommunity) can be used to secure data transfer.
+### Prerequisites  
+- **Sync server runs on** `http://example.com:8132`.  
+- **HTTPS will be accessible via** `https://example.com:8133`.  
+- **SSL settings should be configured during installation.**  
 
-### SSL configuration with HAProxy
+### DSM Reverse Proxy Setup  
+1. Navigate to:  
+   - **DSM 6:** `Control Panel > Application Portal > Reverse Proxy`  
+   - **DSM 7:** `Control Panel > Login Portal > Advanced > Reverse Proxy`  
+2. Create a new rule:  
+   - **Description**: Mozilla Sync Server  
+   - **Source**:  
+     - Protocol: **HTTPS**  
+     - Hostname: **example.com**  
+     - Port: **8133** *(or 443 if available)*  
+     - ✅ Enable HSTS  
+   - **Destination**:  
+     - Protocol: **HTTP**  
+     - Hostname: **localhost**  
+     - Port: **8132**  
+3. Save and apply the settings.  
 
-**Note:** for DSM 6.x you don't need haproxy, do:
-**Control Panel / Application Portal / Reverse Proxy** - it can handle a lot of stuff that haproxy would do - by configuring it similar to below config.
+### Firefox SSL Configuration  
+Update `identity.sync.tokenserver.uri` to:  
+```
+https://example.com:8133/1.0/sync/1.5
+```
+📌 **iOS users:** Use `https://example.com:8133`.  
 
-We start with the following assumptions: 
-- The Sync service is run on port 8132, as default. 
-- You want the service to be available internally and externally via the domain name `sync.example.com`.
-- You want the service to be available internally and externally over the same port. Because 443 is not available, in this example, port 8133 will be used.
+### Router & Firewall Configuration  
+- Allow port **8133** in your Synology's internal firewall.  
+- Open port **8133** on your router/firewall to allow external access.  
+- Set up an **internal DNS record** to resolve `example.com` to the local Synology IP for reliable internal access.  
 
-#### HAProxy changes
-- Add a new backend: name `ffsync`, server `sync localhost:8132 check`
-- Add a new frontend: name `sync`, default backend `ffsync` and copy the `binds` and `options` content from the https frontend. Change the port to `:8133`.
-(Note that this step is needed if you want to be able to access the sync service on the same port internally and externally with an otherwise default setup of HAProxy. Otherwise, you may use the `https` frontend, which runs on port 5443 internally.)
-- Add a new association: frontend `sync`, backend `ffsync`, condition `if { hdr_beg(HOST) -i sync. }`.
+## Troubleshooting  
 
-#### Firefox Sync changes
-- Edit `/usr/local/ffsync/var/ffsync.ini`, and change `public_url` to `public_url = https://sync.example.com:8133/`
-- Set `force_wsgi_environ = true` instead of `false`.
-- Restart the Firefox Sync package. 
-The service should now be available internally.
+### Checking Logs  
+Firefox logs sync errors at:  
+```
+about:sync-log
+```  
+To enable success logs, go to `about:config` and set:  
+```
+services.sync.log.appender.file.logOnSuccess = true
+```
 
-#### Firefox Browser changes
-Change `services.sync.tokenServerURI` to `https://sync.example.com:8133/1.0/sync/1.5`
+### Common Errors  
 
-#### Router/Firewall changes
-If you have the internal firewall of your Synology enabled, allow port 8133. You should also allow port 8133 on your router/firewall setup to provide access externally.
+#### ❌ Unauthorized Error  
+```json
+{"status": "error", "errors": [{"location": "body", "name": "", "description": "Unauthorized"}]}
+```  
+**Cause:** Directly accessing `http://example.com:8132/1.0/sync/1.5`.  
+✅ **Fix:** Use `http://example.com:8132/__heartbeat__` for server testing.  
 
-## Manual configuration and troubleshooting
-The configuration file can be found at `/usr/local/ffsync/var/ffsync.ini`. In the same location, a log file is stored, providing minimal logging (starting/stopping the package and errors).
+#### ❌ Mobile Clients Can’t Connect  
+- **Firefox mobile requires HTTPS.** Ensure SSL is properly set up.  
+- **iOS login issues:** If login fails with a blank screen, ensure **Custom FxA Content Server** is set to:  
+  ```
+  https://accounts.firefox.com
+  ```  
+- **TLS validation error:**  
+  ```
+  Validation error: URL does not use TLS protocol
+  ```
+  **Cause:** The public URL set during installation does not match the Sync server hostname.  
+  ✅ **Fix:** Reinstall or manually update the database:  
+  ```sql
+  UPDATE nodes SET node = 'https://example.com:8133' WHERE id = 1;
+  ```
 
-Your browser will store error logs. These are accessible via `about:sync-log`.
-To enable success logs, go to “about:config” and set the following preference to true:
-
-* services.sync.log.appender.file.logOnSuccess
-
-### (Common) errors
-When the server log shows the following error `The public_url setting doesn't match the application url.`, this is usually caused when the value for `tokenServerURI` on the client does not match the value for `public_url` in the configuration file. You might need to restart your client after changing the configured values.
-
-If about:sync-log error logs show:
-`Failed to fetch the cluster URL: ({details:(new TokenServerClientServerError("Authentication failed."[..])`
-check that `services.sync.clusterURL` is set to `http://sync.example.com:8132/storage/1.5/1/`
-
-#### Sources:
-* https://mozilla-services.readthedocs.io/en/latest/howtos/run-sync-1.5.html
-* http://www.ncalexander.net/blog/2014/07/05/how-to-connect-firefox-for-android-to-self-hosted-services/
-
+## References  
+- [Mozilla Sync Server Documentation](https://mozilla-services.readthedocs.io/en/latest/howtos/run-sync-1.5.html)
