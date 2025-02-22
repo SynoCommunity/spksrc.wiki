@@ -54,8 +54,7 @@ http://example.com:8132/__heartbeat__
 
 📌 **Important:** Once signed in, **Advanced Sync Settings** won’t be visible to make changes. To do this:  
 - Go to **Settings > Account** and tap **Disconnect Sync**  
-- Go to **Settings > About** and tap the version number **five times**.  
-- Go to **Settings > Account > Advanced Sync Settings**, update the custom URLs and Sign In again.  
+- Repeat the steps above for iOS Clients to update the custom URLs and Sign In again.  
 
 ## Enabling SSL (HTTPS)  
 Mozilla Sync Server does not natively support SSL. Instead, use **Synology DSM's built-in reverse proxy**.  
