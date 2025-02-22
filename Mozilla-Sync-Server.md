@@ -39,23 +39,23 @@ http://example.com:8132/__heartbeat__
 1. Before logging into your Mozilla account, enable the debug menu:  
    - Go to **Settings > About Firefox** and tap the logo **five times**.  
    - A **"Debug menu enabled"** notification will appear.  
-2. Open **Settings > Sync** and set:  
-   - **Custom Account Server**: `https://accounts.firefox.com`  
-   - **Custom Sync Server**: `http://example.com:8132/1.0/sync/1.5`  
-3. Sign in to Sync.  
-
-📌 **Important:** Once configured, changes to `identity.sync.tokenserver.uri` won’t take effect. To update it:  
-- **Disconnect** from Sync via **Settings > Sync > Disconnect…**  
-- **Update the URL** and sign in again.  
-- Verify the Sync URL under **Settings > Sync** in Firefox.  
+2. Open **Settings > Sync Debug** and set:  
+   - **Custom Sync server**: `http://example.com` *(do not include `/1.0/sync/1.5`)*  
+3. Tap `✕ Stop Firefox` that appears in the menu and then re-open app
+4. Go to **Synchronise and save data** to Sign in and Sync.  
 
 ### iOS Clients  
 1. Before logging in, enable debug settings:  
    - Go to **Settings > About** and tap the version number **five times**.  
-2. In **Advanced Sync Settings**, configure:  
+2. In **Account > Advanced Sync Settings**, configure:  
    - **Custom FxA Content Server**: `https://accounts.firefox.com`  
    - **Custom Sync Token Server**: `http://example.com` *(do not include `/1.0/sync/1.5`)*  
-3. Return to the Settings screen and log in.  
+3. Go to **Settings > Account > Synchronise and Save Data** and Sign In.  
+
+📌 **Important:** Once signed in, **Advanced Sync Settings** won’t be visible to make changes. To do this:  
+- Go to **Settings > Account** and tap **Disconnect Sync**  
+- Go to **Settings > About** and tap the version number **five times**.  
+- Go to **Settings > Account > Advanced Sync Settings**, update the custom URLs and Sign In again.  
 
 ## Enabling SSL (HTTPS)  
 Mozilla Sync Server does not natively support SSL. Instead, use **Synology DSM's built-in reverse proxy**.  
@@ -87,7 +87,7 @@ Update `identity.sync.tokenserver.uri` to:
 ```
 https://example.com:8133/1.0/sync/1.5
 ```
-📌 **iOS users:** Use `https://example.com:8133`.  
+📌 **Android and iOS users:** Use `https://example.com:8133`.  
 
 ### Router & Firewall Configuration  
 - Allow port **8133** in your Synology's internal firewall.  
