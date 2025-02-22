@@ -15,7 +15,7 @@ After installation, the service will be available at:
 ```
 http://example.com:8132/1.0/sync/1.5
 ```  
-📌 **Note:** To use HTTPS, see the [SSL Configuration](#enabling-ssl-https).  
+📌 **Note:** To use HTTPS (required for Firefox mobile clients), see the [SSL Configuration](#enabling-ssl-https).  
 
 ### Testing Installation  
 Entering the Sync URL in a browser will return an **"Unauthorized"** error. To verify the server is running, visit:  
