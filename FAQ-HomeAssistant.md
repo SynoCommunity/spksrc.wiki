@@ -87,7 +87,7 @@ State as of Home Assistant Package Versions
 - _2021.9.7-15_
 - _2022.10.5-19_
 - **2023.1.7-20**
-- **2023.7.3-22** WARNING: only aarch64 and x64 archs are used to validate working integrations in the list below. Integrations depending on av-libraries (ha-av) will not work on other archs. Also additional integrations will not work on PPC (qoriq) based models.
+- **2023.7.3-22** WARNING: only aarch64 and x64 archs are used to validate working integrations in the list below. Packages are provided for x64 (x86_64), evansport (i686) and aarch64 (arm64). armv7 and qoriq models are not supported anymore (deactivated per 2025/02/22).
 - 2025.1.4 is under development in [#6453](https://github.com/SynoCommunity/spksrc/pull/6453). It will require DSM >= 7.1 and support Models with x64 architecture. There is a chance that evansport (i686) and aarch64 (arm64) will be supported too. It might be that even 32-bit arm (armv7) will be supported.<br/>
 Currently x64 and evansport packages are available as github build artifacts.
 
