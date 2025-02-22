@@ -40,7 +40,7 @@ http://example.com:8132/__heartbeat__
    - Go to **Settings > About Firefox** and tap the logo **five times**.  
    - A **"Debug menu enabled"** notification will appear.  
 2. Open **Settings > Sync Debug** and set:  
-   - **Custom Sync server**: `http://example.com` *(do not include `/1.0/sync/1.5`)*  
+   - **Custom Sync server**: `http://example.com:8132` *(do not include `/1.0/sync/1.5`)*  
 3. Tap `✕ Stop Firefox` that appears in the menu and then re-open app
 4. Go to **Synchronise and save data** to Sign in and Sync.  
 
@@ -49,7 +49,7 @@ http://example.com:8132/__heartbeat__
    - Go to **Settings > About** and tap the version number **five times**.  
 2. In **Account > Advanced Sync Settings**, configure:  
    - **Custom FxA Content Server**: `https://accounts.firefox.com`  
-   - **Custom Sync Token Server**: `http://example.com` *(do not include `/1.0/sync/1.5`)*  
+   - **Custom Sync Token Server**: `http://example.com:8132` *(do not include `/1.0/sync/1.5`)*  
 3. Go to **Settings > Account > Synchronise and Save Data** and Sign In.  
 
 📌 **Important:** Once signed in, **Advanced Sync Settings** won’t be visible to make changes. To do this:  
