@@ -55,7 +55,7 @@ http://192.168.1.100:8132/__heartbeat__
    - Go to **Settings > About Firefox** and tap the **Firefox logo five times** until you see **"Debug menu enabled"**.  
 
 2. Open **Settings > Sync Debug**, then set:  
-   - **Custom Sync Server**: `https://example.com:8133` *(do not include `/1.0/sync/1.5`)*  
+   - **Custom Sync Server**: `https://example.com:8133/1.0/sync/1.5`  
 
 3. Tap **✕ Stop Firefox** in the menu, then **reopen the app**.  
 
@@ -69,7 +69,7 @@ To change Sync Debug settings later, re-enable the debug menu (**Settings > Abou
 
 2. In **Account > Advanced Sync Settings**, set:  
    - **Custom FxA Content Server**: `https://accounts.firefox.com`  
-   - **Custom Sync Token Server**: `https://example.com:8133` *(do not include `/1.0/sync/1.5`)*  
+   - **Custom Sync Token Server**: `https://example.com:8133/1.0/sync/1.5`  
 
 3. Go to **Settings > Account > Synchronize and Save Data**, then sign in.  
 
@@ -105,14 +105,10 @@ Before setting up SSL, ensure:
 
 3. Save and apply the changes.  
 
-### Sync Server URLs  
-- **Desktop clients** (`about:config` → `identity.sync.tokenserver.uri`):  
+### Sync Server URL  
+- After setting up the reverse proxy, **all** clients (desktop & mobile) must use the following URL:  
   ```
   https://example.com:8133/1.0/sync/1.5
-  ```
-- **Mobile clients** (Sync Debug settings for Android / Advanced Sync Settings for iOS):  
-  ```
-  https://example.com:8133/
   ```
 
 ### Router & Firewall Configuration  
