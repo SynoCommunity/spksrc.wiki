@@ -9,7 +9,7 @@ During installation, you’ll be prompted to enter the **MariaDB root password**
 
 Next, provide a **public URL**, which can be:  
 - **Internal network:** Use an IP address (e.g., `http://192.168.1.100:8132`).  
-- **External access:** Use a domain name (e.g., `https://example.com:8133`), ensuring a DNS record maps it to your Synology's IP.  
+- **External access:** Use a domain name (e.g., `https://example.com:8133`), ensuring a DNS record maps it to your Synology's public IP.  
 
 After installation, the service will be available at:  
 ```
