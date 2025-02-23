@@ -13,14 +13,14 @@ Next, provide a **public URL**, which can be:
 
 After installation, the service will be available at:  
 ```
-http://example.com:8132/1.0/sync/1.5
+http://192.168.1.100:8132/1.0/sync/1.5
 ```  
 📌 **Note:** To use HTTPS (required for Firefox mobile clients), see the [SSL Configuration](#enabling-ssl-https).  
 
 ### Testing Installation  
 Entering the Sync URL in a browser will return an **"Unauthorized"** error. To verify the server is running, visit:  
 ```
-http://example.com:8132/__heartbeat__
+http://192.168.1.100:8132/__heartbeat__
 ```
 
 ## Configuring Firefox  
@@ -29,7 +29,7 @@ http://example.com:8132/__heartbeat__
 1. Open Firefox and go to `about:config`.  
 2. Search for `identity.sync.tokenserver.uri` and update it to:  
    ```
-   http://example.com:8132/1.0/sync/1.5
+   http://192.168.1.100:8132/1.0/sync/1.5
    ```  
    ⚠️ For Firefox versions **before 42**, use `services.sync.tokenServerURI` (still recognized but not recommended).  
 3. Open the menu in Firefox and click **Sign in to Sync**. Follow the prompts to create an account and select sync options.  
