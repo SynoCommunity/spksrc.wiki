@@ -82,7 +82,7 @@ Mozilla Sync Server does not natively support SSL. Instead, use **Synology DSM's
 
 ### Prerequisites  
 Before setting up SSL, ensure:  
-- The **Sync server is running** at `http://192.168.1.100:8132`.  
+- You plan to use HTTPS (`https://example.com:8133`), as mobile clients require it.  
 - You have a **domain name** (e.g., `example.com`) resolving to your **Synology’s public IP**.  
 - A **valid SSL certificate** is installed on your Synology DSM.  
 
