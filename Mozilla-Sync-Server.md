@@ -9,7 +9,7 @@ During installation, you’ll be prompted to enter the **MariaDB root password**
 
 Next, provide a **public URL**, which can be:  
 - **Internal network:** Use an IP address (e.g., `http://192.168.1.100:8132`).  
-- **External access:** Use a domain name (e.g., `http://example.com:8132`), ensuring a DNS record maps it to your Synology's IP.  
+- **External access:** Use a domain name (e.g., `https://example.com:8133`), ensuring a DNS record maps it to your Synology's IP.  
 
 After installation, the service will be available at:  
 ```
@@ -60,7 +60,7 @@ http://192.168.1.100:8132/__heartbeat__
 Mozilla Sync Server does not natively support SSL. Instead, use **Synology DSM's built-in reverse proxy**.  
 
 ### Prerequisites  
-- **Sync server runs on** `http://example.com:8132`.  
+- **Sync server runs on** `http://192.168.1.100:8132`.  
 - **HTTPS will be accessible via** `https://example.com:8133`.  
 - **SSL settings should be configured during installation.**  
 
@@ -111,8 +111,8 @@ services.sync.log.appender.file.logOnSuccess = true
 ```json
 {"status": "error", "errors": [{"location": "body", "name": "", "description": "Unauthorized"}]}
 ```  
-**Cause:** Directly accessing `http://example.com:8132/1.0/sync/1.5`.  
-✅ **Fix:** Use `http://example.com:8132/__heartbeat__` for server testing.  
+**Cause:** Directly accessing `http://192.168.1.100:8132/1.0/sync/1.5`.  
+✅ **Fix:** Use `http://192.168.1.100:8132/__heartbeat__` for server testing.  
 
 #### ❌ Mobile Clients Can’t Connect  
 - **Firefox mobile requires HTTPS.** Ensure SSL is properly set up.  
