@@ -1,14 +1,31 @@
 # SynoCommunity package Home Assistant Core
 
-When enabling integrations, only pure-python module or cross-compiled modules
-delivered in package as wheels will work.
+> [!IMPORTANT]
+> ***Home Assistant Core*** is a python application and does not contain all Homeassistant features
+> - Addons are not supported
+> - The restart of home assistant within the web UI is not supported anymore. You have to use the DSM Package Center (or shell command) to restart HA
+> - Integrated updates are not supported (except for HACS components)
+> - When enabling integrations, please consider that dependent modules that are cross-compiled must either be installed with the package or available in the index (i.e. on pypi.com)
+> - The package installation (and update) takes a lot of time (see section below)
+
+### Package Installation and Update
+> [!WARNING]
+> This is a huge package and installation may take some time and display an error. <br>
+> In this case please press abort and do not retry installation. <br>
+> The package installer will display \"Installing...\" and finally \"Running\". <br>
+> For systems with low resources it may take up to 60 minutes until the web frontend is running and does not display \"Home Assistant is starting...\" anymore. <br>
+> _This is caused by installation of cross-compiled modules included in the package and by modules required for the core system that are downloaded and installed from the internet._
+
 
 
 
 ## Available Integrations
 
+When enabling integrations, only pure-python modules or cross-compiled modules installed with the package will work.
+
+
 Many integrations require additional native Python 3 modules that have to be
-available as compiled wheels for the respective DSM architecture.
+available as (cross-) compiled wheels for the respective DSM architecture.
 
 Here is an example of an error message visible in logs (accessible from webui or
 on the system at `/var/packages/homeassistant/var/homeassistant.log`) when
@@ -26,9 +43,8 @@ Please submit a
 you are
 interested in. We will do our best to get it available in next version update.
 
-This section will report "integrations" for which specific components are known
-to fail or work and their current status on DSM.
-
+This section "State of the Default Integrations" reports integrations that are known to work (or fail) and their availability.
+Some are supported only on DiskStation models with x86_64 CPU architecture.
 
 
 ## Manually edit the Configuration
@@ -89,7 +105,7 @@ State as of Home Assistant Package Versions
 - **2023.1.7-20**
 - **2023.7.3-22** WARNING: only aarch64 and x64 archs are used to validate working integrations in the list below. Packages are provided for x64 (x86_64), evansport (i686) and aarch64 (arm64). armv7 and qoriq models are not supported anymore (deactivated per 2025/02/22).
 - 2025.1.4 is under development in [#6453](https://github.com/SynoCommunity/spksrc/pull/6453). It will require DSM >= 7.1 and support Models with x64 architecture. There is a chance that evansport (i686) and aarch64 (arm64) will be supported too. It might be that even 32-bit arm (armv7) will be supported.<br/>
-Currently x64 and evansport packages are available as github build artifacts.
+
 
 | 🏁	| Name	| HA Version	| Remarks	|
 | :--	| :--------	| :--	| :-----------	|
