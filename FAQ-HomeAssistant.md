@@ -585,7 +585,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Nextcloud	| 2023.7.3	| 	|
 | ✔️	| NextDNS 	| 2022.10.5	| 	|
 | ✔️	| Nibe Heat Pump 	| 2022.10.5	| 	|
-| ❌️	| Nice G.O. 	| 2025.1.4	| Error: Config flow could not be loaded: {"message":"Invalid handler specified"}	|
+| ✔️	| Nice G.O. 	| 2025.1.4	| 	|
 | ✔️	| Nightscout	| 0.118.5	| 	|
 | ✔️	| Niko Home Control	| 2025.1.4	| 	|
 | ✔️	| NINA 	| 2022.10.5	| 	|
