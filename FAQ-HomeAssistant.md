@@ -886,7 +886,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Watergate	| 2025.1.4	| 	|
 | ✔️	| WattTime	| 2022.10.5	| 	|
 | ✔️	| Waze Travel Time	| 2021.5.4	| 	|
-| ❌️	| WeatherFlow ➜ WeatherFlow	| 2025.1.4	| hanging dialog	|
+| ❌️	| WeatherFlow ➜ WeatherFlow	| 2025.1.4	| Config flow could not be loaded: Unknown error	|
 | ✔️	| WeatherFlow ➜ WeatherflowCloud	| 2025.1.4	| 	|
 | ✔️	| Webmin	| 2025.1.4	| 	|
 | ✔️	| Weheat	| 2025.1.4	| 	|
