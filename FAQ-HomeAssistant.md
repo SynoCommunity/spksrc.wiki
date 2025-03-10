@@ -847,7 +847,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Twilio ➜ Twilio	| 0.114.2	| Webhook	|
 | ✔️	| Twinkly	| 2021.1.5	| 	|
 | ✔️	| Twitch	| 2025.1.4	| 	|
-| ⚙	| U-tec ➜ Ultralog ➜ Add Z-Wave device	| 2022.10.5	| Requires Z-Wave integration	|
+| ⚙	| U-tec ➜ Ultraloq ➜ Add Z-Wave device	| 2022.10.5	| Requires Z-Wave integration	|
 | ✔️	| Ubiquiti ➜ UniFi Network	| 2022.10.5	| 	|
 | ✔️	| Ubiquiti ➜ UniFi Protect	| 2022.10.5	| 	|
 | 	| Ubiquiti UniFi	| 0.114.2, <= 2021.9.7	| 	|
