@@ -114,13 +114,13 @@ State as of Home Assistant Package Versions
 | ✔️	| 3 Day Blinds	| 2022.10.5	| provided by Motion Blinds	|
 | ✔️	| Abode	| 0.114.2	| 	|
 | ✔️	| AccuWeather	| 0.114.2	| 	|
-| ✔️	| Acomax	| 2025.1.4	| 	|
+| ✔️	| Acomax	| 2025.1.4	| provided by Motion Blinds	|
 | ✔️	| Adax	| 2021.8.8	| 	|
 | ✔️	| AdGuard Home	| 0.114.2	| 	|
 | ✔️	| Advantage Air	| 0.118.5	| 	|
 | ✔️	| AEMET OpenData	| 2021.4.6	| 	|
 | ✔️	| AEP Ohio	| 2025.1.4	| provided by Opower	|
-| ✔️	| AEP Texas	| 2025.1.4	| provided by Opower	| 	|
+| ✔️	| AEP Texas	| 2025.1.4	| provided by Opower	|
 | ✔️	| Aftership	| 2025.1.4	| 	|
 | ✔️	| Agent DVR	| 0.114.2	| 	|
 | ✔️	| Air-Q	| 0.114.2	| 2023.1.7	|
@@ -138,7 +138,7 @@ State as of Home Assistant Package Versions
 | ✔️	| AlarmDecoder	| 0.118.5	| 	|
 | 	| Almond	| 0.114.2, <= 2023.1.7	| 	|
 |   	| Amazon ➜ Amazon Alexa	| 2023.7.3	| <= 2023.7.3	|
-| ✔️	| Amazon ➜ Amazon Fire TV	| 2023.7.3	| 	|
+| ✔️	| Amazon ➜ Amazon Fire TV	| 2023.7.3	| provided by Android Debug Bridge	|
 | 	| Ambee	| <= 2021.7.4	| 	|
 | ✔️	| Amber Electirc	| 2022.10.5	| 	|
 |   	| Ambiclimate	| 0.114.2	| needs manual configuration, <= 2023.7.3	|
@@ -169,7 +169,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Aranet	| 2023.1.7	| 	|
 | ✔️	| Arcam FMJ Receivers	| 0.114.2	| 	|
 | ✔️	| Arizona Public Service (APS)	| 2025.1.4	| provided by Opower	|
-| ✔️	| ArtSound	| 2025.1.4	| 	|
+| ✔️	| ArtSound	| 2025.1.4	| provided by LinkPlay	|
 | ✔️	| Arve	| 2025.1.4	| 	|
 | ✔️	| Aseko Pool Live	| 2022.10.5	| 	|
 | ✔️	| ASUSWRT	| 2021.4.6	| 	|
@@ -228,13 +228,13 @@ State as of Home Assistant Package Versions
 | ✔️	| Coinbase	| 2021.7.4	| 	|
 | ✔️	| ColorExtractor	| 2025.1.4	| 	|
 | ✔️	| Comelit SimpleHome	| 2025.1.4	| 	|
-| ✔️	| Commonwealth Edison (ComEd)	| 2025.1.4	| 	|
+| ✔️	| Commonwealth Edison (ComEd)	| 2025.1.4	| provided by Opower	|
 | ✔️	| Consolidated Edison (ConEd)	| 2025.1.4	| 	|
 | ✔️	| Control4	| 0.114.2	| 	|
 | ✔️	| Cookidoo	| 2025.1.4	| 	|
 | ✔️	| CoolMasterNet	| 0.114.2	| 	|
 | 	| Coronavirus (COVID-19)	| 0.114.2, <= 2023.1.7	| 	|
-| ✔️	| Cribl	| 2025.1.4	| 	|
+| ✔️	| Cribl	| 2025.1.4	| provided by Splunk	|
 | ✔️	| CPU Speed	| 2022.10.5	| 	|
 | ✔️	| CrownStore	| 2022.10.5	| 	|
 | ✔️	| D-Link Wi-Fi Smart Plugs	| 2023.7.3	| 	|
@@ -242,7 +242,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Daikin AC	| 0.114.2	| 	|
 | ✔️	| Deako	| 2025.1.4	| 	|
 | ✔️	| deCONZ	| 0.114.2	| 	|
-| ✔️	| Delamarva Power	| 2025.1.4	| 	|
+| ✔️	| Delamarva Power	| 2025.1.4	| provided by Opower	|
 | ✔️	| Deluge	| 2022.10.5	| 	|
 | ✔️	| Denon ➜ Denon AVR Network Receivers	| 0.114.2	| 	|
 | ✔️	| Denon ➜ Denon HEOS	| 0.114.2	| 	|
@@ -271,8 +271,8 @@ State as of Home Assistant Package Versions
 | ✔️	| Duke Energy	| 2025.1.4	| 	|
 | ✔️	| Dune HD	| 0.114.2	| 	|
 | ✔️	| Duotecno	| 2025.1.4	| 	|
-| ✔️	| Duquesne Light	| 2025.1.4	| 	|
-| ✔️	| Eastron	| 2025.1.4	| 	|
+| ✔️	| Duquesne Light	| 2025.1.4	| provided by Opower	|
+| ✔️	| Eastron	| 2025.1.4	| provided by HomeWizard Energy	|
 | ✔️	| easyEnergy	| 2023.7.3	| 	|
 | ✔️	| ecobee	| 0.114.2	| 	|
 | ✔️	| Ecoforest	| 2025.1.4	| 	|
@@ -298,7 +298,7 @@ State as of Home Assistant Package Versions
 | ✔️	| EnergyFlip	| 2025.1.4	| 	|
 | ✔️	| EnergyZero	| 2023.7.3	| 	|
 | ✔️	| Enigma2 (OpenWebif)	| 2025.1.4	| 	|
-| ✔️	| Enmax Energy	| 2025.1.4	| 	|
+| ✔️	| Enmax Energy	| 2025.1.4	| provided by Opower	|
 | ✔️	| EnOcean	| 0.114.2	| needs dongle	|
 | ✔️	| Enphase Envoy	| 2021.5.4	| 	|
 | ✔️	| Environment Agency Flood Gauges	| 0.118.5	| 	|
@@ -311,7 +311,7 @@ State as of Home Assistant Package Versions
 | ✔️	| ESERA 1-Wire	| 2023.7.3	| provided by 1-Wire	|
 | ✔️	| ESPHome	| 0.114.2	| 	|
 | ✔️	| Eufy ➜ EufyLife	| 2023.7.3	| 	|
-| ✔️	| Evergy	| 2025.1.4	| 	|
+| ✔️	| Evergy	| 2025.1.4	| provided by Opower	|
 | ✔️	| Evil Genius Labs	| 2022.10.5	| 	|
 | ✔️	| EZVIZ	| 2021.5.4	| 	|
 | ✔️	| FAA Delays	| 2021.4.6	| 	|
@@ -346,7 +346,7 @@ State as of Home Assistant Package Versions
 | ✔️	| FYTA	| 2025.1.4	| 	|
 | ✔️	| Garages Amsterdam	| 2021.7.4	| 	|
 | ✔️	| Gardena Bluetooth	| 2025.1.4	| 	|
-| ✔️	| Gaviota	| 2022.10.5	| 	|
+| ✔️	| Gaviota	| 2022.10.5	| provided by Motionblinds	|
 |  	| Garmin Connect	| 0.114.2, <= 2021.7.4	| 	|
 | ✔️	| Generic Camera	| 2022.10.5	| 	|
 | ✔️	| Genius Hub	| 2025.1.4	| 	|
@@ -388,7 +388,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Growatt Server	| 2021.7.4	| 	|
 | ✔️	| Habitica	| 2021.4.6	| 	|
 | ✔️	| HACS	| 2022.10.5	| needs a github account	|
-| ✔️	| Harvey	| 2025.1.4	| 	|
+| ✔️	| Harvey	| 2025.1.4	| provided by AquaCell	|
 | ✔️	| Havana Shade	| 2023.7.3	| provided by Motions Blinds	|
 | ✔️	| Hayward Omnilogic	| 0.118.5	| 	|
 | ✔️	| Heiwa	| 2023.7.3	| provided by Gree Climate	|
@@ -425,7 +425,7 @@ State as of Home Assistant Package Versions
 | ✔️	| IMAP	| 2023.7.3	| 	|
 | ✔️	| IMGW-PIB	| 2025.1.4	| 	|
 | ✔️	| Improv via BLE	| 2025.1.4	| 	|
-| ✔️	| Indiana Michigan Power	| 2025.1.4	| 	|
+| ✔️	| Indiana Michigan Power	| 2025.1.4	| provided by Opower	|
 | ✔️	| inexogy	| 2025.1.4	| 	|
 | ✔️	| INKBIRD	| 2022.10.5	| 	|
 | ⚙	| Inovelli ➜ Add Z-Wave device	| 2023.7.3	| Requires Z-Wave integration	|
@@ -460,7 +460,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Kaleidescape	| 2022.10.5	| 	|
 | ✔️	| Keenetic NDMS2 Router	| 2021.4.6	| 	|
 | ✔️	| Kegtron	| 2022.10.5	| 	|
-| ✔️	| Kentucky Power	| 2025.1.4	| 	|
+| ✔️	| Kentucky Power	| 2025.1.4	| provided by Opower	|
 | ✔️	| Keymitt MicroBot Push	| 2022.10.5	| 	|
 | ✔️	| KMtronic	| 2021.4.6	| 	|
 | ✔️	| KNX	| 2022.10.5	| 	|
@@ -468,7 +468,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Konnected.io	| 0.114.2	| 	|
 | ✔️	| Kostal Plenticore Solar Inverter	| 2021.5.4	| 	|
 | ✔️	| Kraken	| 2021.7.4	| 	|
-| ✔️	| Krispol	| 2025.1.4	| 	|
+| ✔️	| Krispol	| 2025.1.4	| provided by Motionblinds	|
 | ✔️	| Kuler Sky	| 2021.1.5	| 	|
 | ✔️	| La Marzocco	| 2025.1.4	| 	|
 | ✔️	| LaCrosse View	| 2022.10.5	| 	|
@@ -482,7 +482,7 @@ State as of Home Assistant Package Versions
 | ✔️	| LeaOne	| 2025.1.4	| 	|
 | ✔️	| LED BLE	| 2022.10.5	| 	|
 | ✔️	| Legrand	| 2022.10.5	| provided by Netatmo	|
-| ✔️	| Legrand Home+ Control	| 2021.8.8	| 	|
+| ✔️	| Legrand Home+ Control	| 2021.8.8	| provided by Netatmo	|
 | ✔️	| Lektrico Charging Station	| 2025.1.4	| 	|
 | ⚙	| Leviton ➜ Add Z-Wave device	| 2022.10.5	| Requires Z-Wave integration	|
 | ✔️	| LG ➜ LG Netcast	| 2025.1.4	| 	|
@@ -514,7 +514,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Lutron ➜ Lutron Caséta	| 2021.4.6	| 	|
 | ✔️	| Lutron ➜ Lutron Homeworks	| 2025.1.4	| 	|
 | ✔️	| Luxaflex	| 2022.10.5	| provided by Hunter Douglas PowerView	|
-| ✔️	| Madeco	| 2025.1.4	| 	|
+| ✔️	| Madeco	| 2025.1.4	| provided by Motionblinds	|
 | ✔️	| madVR Envy	| 2025.1.4	| 	|
 | ✔️	| Magic Home	| 2022.10.5	| 	|
 | ✔️	| Mailgun	| 0.114.2	| Webhook	|
@@ -529,7 +529,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Media Exractor	| 2025.1.4	| 	|
 | ✔️	| MELCloud	| 0.114.2	| 	|
 | ✔️	| Melnor ➜ Melnor Bluetooth 	| 2022.10.5	| 	|
-| ✔️	| Mercury NZ Limited	| 2025.1.4	| 	|
+| ✔️	| Mercury NZ Limited	| 2025.1.4	| provided by Opower	|
 | ✔️	| Met Éireann	| 2021.5.4	| 	|
 | ✔️	| Met Office	| 0.114.2	| 	|
 | ✔️	| Météo-France	| 0.114.2	| 	|
@@ -543,7 +543,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Mikrotik	| 0.114.2	| 	|
 | ✔️	| Mill	| 0.114.2	| 	|
 | ✔️	| Minecraft Server	| 0.114.2	| 	|
-| ✔️	| MINI Connected	| 2025.1.4	| 	|
+| ✔️	| MINI Connected	| 2025.1.4	| provided by BMW Connected Drive	|
 | ✔️	| Minut Point	| 2025.1.4	| 	|
 | ✔️	| MJPEG IP Camera 	| 2022.10.5	| 	|
 | ✔️	| Moat 	| 2022.10.5	| 	|
@@ -621,7 +621,7 @@ State as of Home Assistant Package Versions
 | 	| OpenZWave (beta)	| 0.114.2, <= 2021.9.7	| 	|
 | ✔️	| Opower	| 2025.1.4	| 	|
 | ✔️	| Oral-B	| 2023.7.3	| 	|
-| ✔️	| Orange and Rockland Utilities (ORU) Opower	| 2025.1.4	| 	|
+| ✔️	| Orange and Rockland Utilities (ORU) Opower	| 2025.1.4	| provided by Opower	|
 | ✔️	| OSO Energy	| 2025.1.4	| 	|
 | ✔️	| OurGroceries	| 2025.1.4	| 	|
 | ✔️	| Overkiz 	| 2022.10.5	| 	|
@@ -634,7 +634,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Panasonic ➜ Panasonic Viera	| 0.114.2	| 	|
 | ✔️	| PCS Lighting	| 2023.7.3	| provided by Universal Powerline Bus (UPB)	|
 | ✔️	| Peblar	| 2025.1.4	| 	|
-| ✔️	| PECO Energy Company (PECO)	| 2025.1.4	| 	|
+| ✔️	| PECO Energy Company (PECO)	| 2025.1.4	| provided by Opower	|
 | ✔️	| PECO Outage Counter	| 2022.10.5	| 	|
 | ✔️	| PEGELONLINE	| 2025.1.4	| 	|
 | ✔️	| Pentair ScreenLogic	| 2021.4.6	| 	|
@@ -644,7 +644,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Phone Modem	| 2022.10.5	| 	|
 | ✔️	| Pi-hole	| 0.114.2	| 	|
 | ✔️	| Picnic	| 2021.5.4	| 	|
-| ✔️	| Pinecil	| 2025.1.4	| 	|
+| ✔️	| Pinecil	| 2025.1.4	| provided by IronOS	|
 | ✔️	| Ping (ICMP)	| 2025.1.4	| 	|
 | ✔️	| Piper	| 2023.7.3	| provided by Wyoming Protocol	|
 | ✔️	| Plaato	| 0.114.2	| 	|
@@ -652,8 +652,8 @@ State as of Home Assistant Package Versions
 | ✔️	| Plugwise	| 0.114.2	| 	|
 | ✔️	| Plum Lightpad	| 0.114.2	| 	|
 | ✔️	| PoolSense	| 0.114.2	| 	|
-| ✔️	| Portland General Electric (PGE)	| 2025.1.4	| 	|
-| ✔️	| Potomac Electric Power Company (Pepco)	| 2025.1.4	| 	|
+| ✔️	| Portland General Electric (PGE)	| 2025.1.4	| provided by Opower	|
+| ✔️	| Potomac Electric Power Company (Pepco)	| 2025.1.4	| provided by Opower	|
 | ✔️	| Powerfox	| 2025.1.4	| 	|
 | ✔️	| Private BLE Device	| 2025.1.4	| 	|
 | ✔️	| Profiler	| 0.118.5	| 	|
@@ -661,8 +661,8 @@ State as of Home Assistant Package Versions
 | ✔️	| Prosegur Alarm	| 2021.8.8	| 	|
 | ✔️	| Proximity	| 2025.1.4	| 	|
 | ✔️	| PrusaLink	| 2022.10.5	| 	|
-| ✔️	| Public Service Company of Oklahoma (PSO)	| 2025.1.4	| 	|
-| ✔️	| Puget Sound Energy (PSE)	| 2025.1.4	| 	|
+| ✔️	| Public Service Company of Oklahoma (PSO)	| 2025.1.4	| provided by Opower	|
+| ✔️	| Puget Sound Energy (PSE)	| 2025.1.4	| provided by Opower	|
 | ✔️	| Pure Energy	| 2022.10.5	| 	|
 | ✔️	| PurpleAir	| 2023.7.3	| 	|
 | ✔️	| Pushbullet	| 2023.7.3	| 	|
@@ -715,9 +715,9 @@ State as of Home Assistant Package Versions
 | ✔️	| Ruuvi ➜ Ruuvi Gateway	| 2023.7.3	| 	|
 | ✔️	| Ruuvi ➜ RuuviTag BLE	| 2023.7.3	| 	|
 | ✔️	| SABnzbd	| 2022.10.5	| 	|
-| ✔️	| Sacramento Municipal Utility District (SMUD)	| 2025.1.4	| 	|
+| ✔️	| Sacramento Municipal Utility District (SMUD)	| 2025.1.4	| provided by Opower	|
 | ✔️	| Salda Smarty	| 2025.1.4	| 	|
-| ✔️	| SamSam	| 2025.1.4	| 	|
+| ✔️	| SamSam	| 2025.1.4	| provided by EnergyZero	|
 | ✔️	| Samsung ➜ Samsung Smart TV	| 0.114.2	| 	|
 | ✔️	| Samsung ➜ Samsung SyncThru Printer	| 0.114.2	| 	|
 | ✔️	| Sanix	| 2025.1.4	| 	|
@@ -725,7 +725,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Scrape	| 2023.7.3	| 	|
 | ✔️	| ScreenAway	| 2023.7.3	| provided by Motion Blinds	|
 | ✔️	| Season	| 2022.10.5	| 	|
-| ✔️	| Seattle City Light (SCL)	| 2025.1.4	| 	|
+| ✔️	| Seattle City Light (SCL)	| 2025.1.4	| provided by Opower	|
 | ✔️	| Sense	| 0.114.2	| 	|
 | ✔️	| SenseME	| 2022.10.5, <= 2023.1.7	| 	|
 | ✔️	| Sensibo	| 2022.10.5	| 	|
@@ -779,7 +779,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Sony ➜ Sony PlayStation 4	| 0.114.2	| 	|
 | ✔️	| Sony ➜ Sony Songpal	| 0.114.2	| 	|
 | ✔️	| Soundavo WS66i 6-Zone Amplifier	| 2022.10.5	| 	|
-| ✔️	| Southwestern Electric Power Company (SWEPCO)	| 2025.1.4	| 	|
+| ✔️	| Southwestern Electric Power Company (SWEPCO)	| 2025.1.4	| provided by Opower	|
 | ✔️	| Spain electricity hourly pricing (PVPC)	| 0.114.2	| 	|
 | ✔️	| Speedtest.net	| 0.114.2	| 	|
 | ✔️	| Spotify	| 0.114.2	| 	|
@@ -923,5 +923,5 @@ State as of Home Assistant Package Versions
 | ✔️	| Zerversolar	| 2023.7.3	| 	|
 | ✔️	| Zigbee Home Automation	| 0.118.5	| 	|
 | ✔️	| Zodiac	| 2025.1.4	| 	|
-| ✔️	| ZonderGas	| 2025.1.4	| 	|
+| ✔️	| ZonderGas	| 2025.1.4	| provided by EnergyZero	|
 | ⚙	| Zooz ➜ Add Z-Wave device	| 2022.10.5	| Requires Z-Wave integration	|
