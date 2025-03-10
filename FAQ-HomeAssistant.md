@@ -178,7 +178,6 @@ State as of Home Assistant Package Versions
 | ✔️	| Atlantic Cozytouch	| 2022.10.5	| provided by Overkiz	|
 | ✔️	| August Bluetooth	| 2022.10.5	| provided by Yale Access Bluetooth	|
 | ✔️	| August Home ➜ August	| 2022.10.5	| 	|
-| ✔️	| August Home ➜ Yale Access Bluetooth	| 2022.10.5	| 	|
 | ✔️	| Aurora ABB PowerOne Solar PV	| 2022.10.5	| needs a valid RS485 device	|
 | ✔️	| Aussie Broadband	| 2022.10.5	| 	|
 | 	| Avri	| <= 0.118.5	| 	|
@@ -905,7 +904,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Xiaomi ➜ Xiaomi BLE	| 2022.10.5	| 	|
 | ✔️	| Xiaomi ➜ Xiaomi Gateway (Aqara)	| 0.118.5-11	| 	|
 | ✔️	| Xiaomi ➜ Xiaomi Miio	| 0.118.5-11	| 	|
-| ✔️	| Yale ➜ August	| 2022.10.5	| 	|
+| ✔️	| Yale ➜ Yale	| 2025.1.4	| 	|
 | ✔️	| Yale ➜ Yale Access Bluetooth	| 2022.10.5	| 	|
 | ✔️	| Yale ➜ Yale Smart Living	| 2021.8.8	| 	|
 | ✔️	| Yamaha ➜ MusicCast	| 2021.7.4	| 	|
