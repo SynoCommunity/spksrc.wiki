@@ -706,6 +706,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Roku	| 0.114.2	| 	|
 | ❌️	| Rollease Acmeda Automate	| 0.114.2	| Error: Config flow could not be loaded: 500 Internal Server Error Server got itself in trouble	|
 | ✔️	| RoonLabs music player	| 0.118.5	| 	|
+| ✔️	| Roth ➜ Roth Touchline SL	| 2025.1.4	| 	|
 | ✔️	| ROVA	| 2025.1.4	| 	|
 | ✔️	| RTSPtoWebRTC	| 2025.1.4	| 	|
 | ✔️	| RTSPtoWebRTC	| 2022.10.5	| 	|
@@ -746,7 +747,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Simply Automated	| 2023.7.3	| provided by Universal Powerline Bus (UPB)	|
 | ✔️	| SIMU LiveIn2	| 2023.7.3	| provided by Overkiz	|
 | ✔️	| SiteSage Emonitor	| 2021.5.4	| 	|
-| ✔️	| Sky	| 2025.1.4	| 	|
+| ✔️	| Sky ➜ Sky Remote Control	| 2025.1.4	| 	|
 | ✔️	| SkyBell	| 2022.10.5	| 	|
 | ✔️	| Slack	| 2022.10.5	| 	|
 | ✔️	| SleepIQ	| 2022.10.5	| 	|
@@ -796,7 +797,8 @@ State as of Home Assistant Package Versions
 | ✔️	| Sure Petcare	| 2022.10.5	| 	|
 | ✔️	| Swiss public transport	| 2025.1.4	| 	|
 | ✔️	| SwitchBee	| 2022.10.5	| 	|
-| ✔️	| SwitchBot	| 2022.10.5	| 	|
+| ✔️	| SwitchBot ➜ SwitchBot Bluetooth	| 2025.1.4	| 	|
+| ✔️	| SwitchBot ➜ SwitchBot Cloud	| 2025.11.4	| 	|
 | ✔️	| Switcher	| 2021.8.8	| 	|
 | ✔️	| Syncthing	| 2021.7.4	| 	|
 | ✔️	| Synology ➜ Synology DSM	| 0.114.2	| 	|
@@ -834,7 +836,8 @@ State as of Home Assistant Package Versions
 |   	| TP-Link ➜ TP-Link	| 0.114.2	| <= 2023.7.3	|
 | ✔️	| TP-Link ➜ TP-Link Omada	| 2023.7.3	| 	|
 | ✔️	| TP-Link ➜ TP-Link Smart Home	| 2025.1.4	| 	|
-| ✔️	| Traccar	| 0.114.2	| Webhook	|
+| ✔️	| Traccar ➜ Traccar Client	| 0.114.2	| Webhook	|
+| ✔️	| Traccar ➜ Traccar Server	| 2025.1.4	| 	|
 | ✔️	| Tractive	| 2021.9.7	| 	|
 | ✔️	| Trafikverket ➜ Trafikverket Camera	| 2025.1.4	| 	|
 | ✔️	| Trafikverket ➜ Trafikverket Ferry	| 2022.10.5	| 	|
