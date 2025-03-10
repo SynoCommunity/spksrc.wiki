@@ -915,7 +915,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Yeelight ➜ Yeelight	| 0.118.5	| 	|
 | ✔️	| YoLink	| 2022.10.5	| 	|
 | ✔️	| YouLess	| 2021.8.8	| 	|
-| ✔️	| Z-Wave	| 0.114.2	| deprecated as of 2021.4.6 => still available in 2023.7.3 |
+| ✔️	| Z-Wave	| 0.114.2	| deprecated as of 2021.4.6 => still available in 2025.1.4 |
 | ✔️	| Z.Wave.Me	| 2022.10.5	| 	|
 | 	| Z-Wave JS	| 2021.4.6, <= 2021.9.7	| 	|
 |   	| Zentralanstalt für Meteorologie und Geodynamik (ZAMG)	| 2023.7.3	| <= 2023.7.3	|
