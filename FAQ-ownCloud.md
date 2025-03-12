@@ -14,7 +14,7 @@ For security reasons, it is recommended to change these credentials immediately 
 The `occ` command (ownCloud console) is a powerful command-line tool that allows you to perform various administrative tasks. Follow these steps to use `occ` on your Synology NAS.
 
 ### 1. Enable SSH (if needed)
-Ensure SSH is enabled on your DiskStation. If you haven't done this yet, refer to the [SynoCommunity SSH Guide](https://github.com/SynoCommunity/spksrc/wiki/FAQ-ssh) for instructions.
+Ensure SSH is enabled on your DiskStation. If you haven't done this yet, refer to the [SSH Guide](https://github.com/SynoCommunity/spksrc/wiki/FAQ-ssh) for instructions.
 
 ### 2. Define Shortcuts
 To simplify command execution, define the following shortcuts:
