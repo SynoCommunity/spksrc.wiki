@@ -25,6 +25,7 @@
   - [Mosh](FAQ-mosh)
   - [Mosquitto](FAQ-Mosquitto)
   - [[Node-Exporter]]
+  - [ownCloud](FAQ-ownCloud)
   - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
   - [[SaltStack]]
   - [SickBeard Custom](FAQ-SickBeard-custom)
