@@ -2,47 +2,68 @@
 
 ## Default Login Credentials
 
-* **Username**: admin
-* **Password**: admin
+If you have just installed the ownCloud package from SynoCommunity, you can log in with the default credentials:
 
-## Using the occ Command
+- **Username**: `admin`
+- **Password**: `admin`
 
-ownCloud’s `occ` command (ownCloud console) is ownCloud’s command-line interface. You can perform many common server operations with `occ`. To get started, use the following steps:
+For security reasons, it is recommended to change these credentials immediately after logging in.
 
-1. Enable [SSH](https://github.com/SynoCommunity/spksrc/wiki/FAQ-ssh) (if needed) and connect to your DiskStation.
-2. Set up the following shortcuts:
+## Using the `occ` Command
+
+The `occ` command (ownCloud console) is a powerful command-line tool that allows you to perform various administrative tasks. Follow these steps to use `occ` on your Synology NAS.
+
+### 1. Enable SSH (if needed)
+Ensure SSH is enabled on your DiskStation. If you haven't done this yet, refer to the [SynoCommunity SSH Guide](https://github.com/SynoCommunity/spksrc/wiki/FAQ-ssh) for instructions.
+
+### 2. Define Shortcuts
+To simplify command execution, define the following shortcuts:
+
 ```
 oc_php=/usr/local/bin/php74
 ```
-**For DSM 6:**
-> ```
-> oc_occ=/var/services/web/owncloud/occ
-> oc_usr=http
-> ```
-**For DSM 7:**
-> ```
-> oc_occ=/var/services/web_packages/owncloud/occ
-> oc_usr=sc-owncloud
-> ```
+#### **For DSM 6:**
+```
+oc_occ=/var/services/web/owncloud/occ
+oc_usr=http
+```
+#### **For DSM 7:**
+```
+oc_occ=/var/services/web_packages/owncloud/occ
+oc_usr=sc-owncloud
+```
 
-Once those shortcuts are set up, you can execute an `occ` command like this:
+### 3. Run `occ` Commands
+Once the shortcuts are set, you can execute an `occ` command as follows:
+
 ```
 sudo -u $oc_usr $oc_php $oc_occ --version
 ```
 
-## My files are not in sync
+Replace `--version` with any other `occ` command you need to run.
 
-If you are updating your ownCloud files outside of the web interface (e.g. [Accessing ownCloud Files Using WebDAV](https://doc.owncloud.com/server/10.15/classic_ui/files/access_webdav.html)) the **Files** view may not reflect your latest changes. To fix this, you can [Define how often filesystem changes are detected](https://doc.owncloud.com/server/10.15/admin_manual/configuration/server/config_sample_php_parameters.html#define-how-often-filesystem-changes-are-detected) using the following commands:
+## My Files Are Not in Sync
 
-1. Enable maintenance mode.
+If your files are not updating correctly in the **Files** view after modifying them outside of the web interface (e.g., via [WebDAV](https://doc.owncloud.com/server/10.15/classic_ui/files/access_webdav.html)), ownCloud may not be detecting changes automatically.
+
+To resolve this, adjust the filesystem check settings by following these steps:
+
+### 1. Set Up `occ`
+Ensure you have completed the steps in the [Using the `occ` Command](#using-the-occ-command) section above.
+
+### 2. Enable Maintenance Mode
 ```
 sudo -u $oc_usr $oc_php $oc_occ maintenance:mode --on
 ```
-2. Enable filesystem check.
+
+### 3. Adjust Filesystem Change Detection
 ```
 sudo -u $oc_usr $oc_php $oc_occ config:system:set --type=integer filesystem_check_changes --value 1
 ```
-3. Disable maintenance mode.
+
+### 4. Disable Maintenance Mode
 ```
 sudo -u $oc_usr $oc_php $oc_occ maintenance:mode --off
 ```
+
+This ensures that ownCloud will detect filesystem changes more frequently, keeping the **Files** view up to date.
