@@ -66,4 +66,4 @@ sudo -u $oc_usr $oc_php $oc_occ config:system:set --type=integer filesystem_chec
 sudo -u $oc_usr $oc_php $oc_occ maintenance:mode --off
 ```
 
-This ensures that ownCloud will detect filesystem changes more frequently, keeping the **Files** view up to date.
+This ensures that ownCloud will detect filesystem changes, keeping the **Files** view up to date.
