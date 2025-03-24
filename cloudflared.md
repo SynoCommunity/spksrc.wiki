@@ -29,6 +29,13 @@ There have been several reports of service working correctly for some time and t
 ![task scheduler task schedule tab](https://github.com/SynoCommunity/spksrc/assets/55098497/ff227ca7-05a9-45b4-a718-dd9cccd91a19)
 ![task scheduler task settings tab](https://github.com/SynoCommunity/spksrc/assets/55098497/841d9503-6d04-4d50-969f-26cb5f9a2b95)
 
+## Update or retrieve settings
+To change settings you can either:
+- Uninstall the package with the option "Erase all of the package data files." and reinstall it. 
+
+OR
+- Using the command line access the file located at `/volume1/@appdata/cloudflared/config.yml`, where "volume1" is your system volume
+
 ## Client is showing up as outdated in the dashboard/When is update
 TL;DR: It doesn't matter, everything will keep working as intended, most likely the newer version isn't faster/safer/etc. than the one you currently have. [Cloudflare supports the previous year of `cloudflared` releases](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/#deprecated-releases).
 
