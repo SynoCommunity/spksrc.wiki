@@ -54,6 +54,7 @@ Couchpotatoserver Custom | 5053
 Nzbhydra | 5075
 Ejabberd | tcp/5280 (http webgui)
 Kavita | 5500
+Python Matter Server | 5580
 plexivity | 6060
 redis | 6379
 mpd | 6600 (daemon) 6680 (http stream)
