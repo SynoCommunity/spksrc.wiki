@@ -51,3 +51,7 @@ To update the device database call `update-smart-drivedb`.
 - [mergerfs](https://trapexit.github.io/mergerfs/) <br/> mergerfs is a [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) based [union filesystem](https://en.wikipedia.org/wiki/Union_mount) geared towards simplifying storage and management of files across numerous commodity storage devices. It is similar to mhddfs, unionfs, and aufs. <br/> 
 mergerfs must be run as `root`.
 [ISC]
+
+- [disktype](https://disktype.sourceforge.net/) <br/> Detects the content format of a disk or disk image by checking for signatures of file systems, partition tables, and boot codes. [MIT]
+
+- [gpart](https://github.com/baruch/gpart) <br/> Gpart is a small tool which tries to guess what partitions are on a PC type, MBR-partitioned hard disk in case the primary partition table was damaged. [GPLv2]
