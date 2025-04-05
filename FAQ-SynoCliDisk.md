@@ -47,3 +47,7 @@ Most of the tools must be run as privileged user (root) to work or to get access
 When you call `smartctl` you will get the older version of Synology DSM. To call smartctl of this package, you can call `smartctl7` (or `/usr/local/bin/smartctl` or `/var/packages/synocli-disk/target/sbin/smartctl`). <br/>
 To update the device database call `update-smart-drivedb`.
 [GPLv2]
+
+- [mergerfs](https://trapexit.github.io/mergerfs/) <br/> mergerfs is a [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) based [union filesystem](https://en.wikipedia.org/wiki/Union_mount) geared towards simplifying storage and management of files across numerous commodity storage devices. It is similar to mhddfs, unionfs, and aufs. <br/> 
+mergerfs must be run as `root`.
+[ISC]
