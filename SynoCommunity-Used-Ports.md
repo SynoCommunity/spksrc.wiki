@@ -35,7 +35,7 @@ Application/Protocol | Port
 ---------------------|----- 
 Dnscrypt Proxy | 53
 Oscam (obsolete) | 83
-DarkStat| 667
+DarkStat | 667
 dante-sockd | tcp/1080 (default, different port can be defined in install wizard)
 Node-RED | tcp/1880
 Mosquitto | tcp/1883
@@ -43,7 +43,7 @@ go2rtc | tcp/1984 (API, HTTP)
 Museek-plus (obsolete) | 2240, 2242
 Monit | 2812
 ntopng | 3000
-squidguard |  tcp/3128 (http proxy), tcp/563 (snews proxy)
+squidguard | tcp/3128 (http proxy), tcp/563 (snews proxy)
 FirebirdSQL | 3050
 OwnTone (forked-daapd) | 3689
 subversion | 3691
@@ -107,6 +107,7 @@ Gitea | 8418
 restic-rest-server | 8500
 go2rtc | tcp/8554 (RTSP)
 go2rtc | 8555 (WebRTC)
+Lidarr | 8686
 Readarr | 8787
 Demoservice | 8888
 SickRage | 8899
@@ -116,7 +117,7 @@ Transmission | tcp/9091, udp/9091 (bittorrent)
 Cockpit | 9090 (http webgui)
 Node Exporter | tcp/9100
 Jackett | 9117
-Prowlarr |9696
+Prowlarr | 9696
 ActiveBackup Prometheus Exporter | 9763
 Tvheadend | 9981 (http), 9982 (https)
 Zabbix Agent | 10050
