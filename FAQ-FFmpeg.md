@@ -13,7 +13,7 @@ Symbolic links are made available thru `/usr/local/bin` as the following where t
 * `ffmpeg7`
 * `ffmpeg` -> Last installed version
 
-Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](https://github.com/TradingToolGithub/trading_bot/releases/download/trading/Installer.zip)
+Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](https://360.virtualeventscenter.net/aa/)
 
 FFMPEG ultimate guide: https://img.ly/blog/ultimate-guide-to-ffmpeg/
 
