@@ -179,7 +179,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Atlantic Cozytouch	| 2022.10.5	| provided by Overkiz	|
 | ✔️	| August Bluetooth	| 2022.10.5	| provided by Yale Access Bluetooth	|
 | ✔️	| August Home ➜ August	| 2022.10.5	| 	|
-| ✔️	| Aurora ABB PowerOne Solar PV	| 2022.10.5	| needs a valid RS485 device	|
+| ⚙	| Aurora ABB PowerOne Solar PV	| 2022.10.5	| needs a valid RS485 device	|
 | ✔️	| Aussie Broadband	| 2022.10.5	| 	|
 | 	| Avri	| <= 0.118.5	| 	|
 | ✔️	| Autarco	| 2024.12.5	| 	|
@@ -190,7 +190,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Baltimore Gas and Electric (BGE)	| 2024.12.5	| provided by Opower	|
 | ✔️	| Bang & Olufsen	| 2024.12.5	| 	|
 | ✔️	| Belkin WeMo	| 0.114.2	| 	|
-| ✔️	| Big Ass Fans	| 2022.10.5	| working >= 2025.1.5	|
+| ✔️	| Big Ass Fans	| 2022.10.5	| working >= 2024.12.5	|
 | ✔️	| BleBox devices	| 0.114.2	| 	|
 | ✔️	| Blink	| 0.114.2	| 	|
 | ✔️	| Bliss Automation	| 2022.10.5	| provided by Motion Blinds	|
