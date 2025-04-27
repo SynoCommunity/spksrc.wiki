@@ -104,8 +104,8 @@ State as of Home Assistant Package Versions
 - _2022.10.5-19_
 - **2023.1.7-20**
 - **2023.7.3-22** WARNING: only aarch64 and x64 archs are used to validate working integrations in the list below. Packages are provided for x64 (x86_64), evansport (i686) and aarch64 (arm64). armv7 and qoriq models are not supported anymore (deactivated per 2025/02/22).
-- 2024.12.5 is under development in [#6453](https://github.com/SynoCommunity/spksrc/pull/6453). It will require DSM >= 7.1 and support Models with x64 architecture. There is a chance that evansport (i686) and aarch64 (arm64) will be supported too. It might be that even 32-bit arm (armv7) will be supported.<br/>
-  originally planned to provide 2025.1.4, but this version has a breaking issue (it supports encrypted backups only and those are not decryptable except by restore).
+- 2024.12.5 requires DSM >= 7.1 and supports Models with x64, aarch64 and i686 (evansport) architectures. <br/>
+  _originally planned to provide version 2025.1.4, but this version has a breaking issue (it supports encrypted backups only and those are not decryptable except by restore)_.
 
 
 | 🏁	| Name	| HA Version	| Remarks	|
@@ -791,7 +791,7 @@ State as of Home Assistant Package Versions
 | ✔️	| Swiss public transport	| 2024.12.5	| 	|
 | ✔️	| SwitchBee	| 2022.10.5	| 	|
 | ✔️	| SwitchBot ➜ SwitchBot Bluetooth	| 2024.12.5	| 	|
-| ✔️	| SwitchBot ➜ SwitchBot Cloud	| 2025.11.4	| 	|
+| ✔️	| SwitchBot ➜ SwitchBot Cloud	| 2024.12.5	| 	|
 | ✔️	| Switcher	| 2021.8.8	| 	|
 | ✔️	| Syncthing	| 2021.7.4	| 	|
 | ✔️	| Synology ➜ Synology DSM	| 0.114.2	| 	|
