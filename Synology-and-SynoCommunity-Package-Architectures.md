@@ -42,6 +42,13 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | SA3400 | Intel Xeon D-1541	| Broadwellnk	| broadwellnk	| x86_64	|
 | SA3200D | Intel Xeon D-1521 x 2	| Broadwellntbap	| broadwellntbap	| x86_64	|
 ---
+### x25 Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| DS1825+	| AMD Ryzen V1500B	| V1000nk	| v1000nk	| x86_64	|
+| DS1525+	| AMD Ryzen V1500B	| V1000nk	| v1000nk	| x86_64	|
+| DS925+	| AMD Ryzen V1500B	| V1000nk	| v1000nk	| x86_64	|
+---
 ### x24 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
