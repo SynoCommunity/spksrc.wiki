@@ -82,6 +82,7 @@ Kiwix | 8092
 Mylar3 | 8093
 ntfy | 8094
 Jellyfin | 8096 (http webgui)
+Beszel Hub | 8098
 Deluge | 8112 (http webgui), 6881-6891 (incoming)
 Home Assistant (hass.io as well as [HA Core](https://github.com/SynoCommunity/spksrc/wiki/FAQ-HomeAssistant)) | 8123
 Firefox Sync Server 1.1 (obsolete) | 8130
@@ -126,6 +127,7 @@ Memcached | 11211
 Ps3netsrv | 14167 (38008 until 1.47.37-7 - used by Synology Calendar CalDAV port http)
 RabbitMQ | 15672 (http webgui)
 go2rtc | udp/18443 (SRTP)
+Beszel Agent | 45876
 Kopia | 51515
 UrBackup | 55414
 uMurmur (µMurmur) | tcp/64738 (server), udp/64738 (voip)
