@@ -4,6 +4,10 @@
 
 This package is used to **send commands** and configurations to the Salt minion that is running on managed systems.
 
+### Salt GUI
+
+To log in to the included GUI, use the credentials of a local Synology user who belongs to the administrators group.
+
 ### Caveats
 
 Salt master is running as non-root: https://docs.saltproject.io/en/latest/ref/configuration/nonroot.html
