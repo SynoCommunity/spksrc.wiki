@@ -45,9 +45,12 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x25 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RS2825RP+	| AMD Ryzen V1780B	| V1000nk	| v1000nk	| x86_64	|
 | DS1825+	| AMD Ryzen V1500B	| V1000nk	| v1000nk	| x86_64	|
 | DS1525+	| AMD Ryzen V1500B	| V1000nk	| v1000nk	| x86_64	|
 | DS925+	| AMD Ryzen V1500B	| V1000nk	| v1000nk	| x86_64	|
+| DS725+	| AMD Ryzen R1600	| R1000nk	| r1000nk	| x86_64	|
+| DS425+	| Intel Celeron J4125	| Geminilakenk	| geminilakenk	| x86_64	|
 ---
 ### x24 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
