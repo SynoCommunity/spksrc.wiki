@@ -53,6 +53,8 @@ Synology publishes the files on Sourceforge: https://sourceforge.net/projects/ds
 At this point, anyone can build packages for that model.
 * The packages have to be built and published on the repository.
 
+For x25 models available packages are documented in [#6584](https://github.com/SynoCommunity/spksrc/issues/6584)
+
 ## Which DSM versions do you support?
 
 * spksrc can build packages for DSM4.0 and newer. However, due to the age of the toolchains, not all software can be compiled anymore.
