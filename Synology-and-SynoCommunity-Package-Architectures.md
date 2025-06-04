@@ -18,7 +18,6 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| purley	| x86_64	|
-| FS3610 | Intel Xeon D-1567	| Broadwellnkv2	| broadwellnkv2	| x86_64	|
 | FS3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	|
 | FS3410 | Intel Xeon D-1541	| Broadwellnkv2	| broadwellnkv2	| x86_64	|
 | FS3400 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
