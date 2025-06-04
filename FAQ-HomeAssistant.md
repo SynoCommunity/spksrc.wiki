@@ -1,5 +1,14 @@
 # SynoCommunity package Home Assistant Core
 
+> [!CAUTION]
+> ***Home Assistant Core*** will not be available as installation method from Home Assistant version 2025.12.
+> 
+> See [Deprecating Core and Supervised installation methods, and 32-bit systems](https://www.home-assistant.io/blog/2025/05/22/deprecating-core-and-supervised-installation-methods-and-32-bit-systems/)
+> So there will be no further package releases by SynoCommunity.
+> 
+> **If you want to use newer Homeassistant versions on Synology devices, you need to use docker for the deployment.**
+> 
+
 > [!IMPORTANT]
 > ***Home Assistant Core*** is a python application and does not contain all Homeassistant features
 > - Addons are not supported
