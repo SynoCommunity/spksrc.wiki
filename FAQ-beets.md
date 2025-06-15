@@ -16,7 +16,7 @@ This table outlines the support status of Beets plugins in the CLI-based DSM env
 | autobpm       | ❌ No      | Excluded from current release due to complexity                                   |
 | beatport      | ✅ Yes     |                                                                                   |
 | bpd           | ❌ No      | Requires persistent daemon (MPD server); unsuitable for CLI-only use              |
-| chroma        | ⚠️ Partial | May require additional testing based on #2927                                     |
+| chroma        | ⚠️ Partial | May require additional testing based on [#2927](https://github.com/SynoCommunity/spksrc/issues/2927)                                     |
 | discogs       | ⚠️ Partial | Loads; Requires user authentication code to access API                            |
 | docs          | ❌ No      | Fails to load (`beetsplug.docs` missing); likely deprecated                       |
 | embedart      | ✅ Yes     |                                                                                   |
