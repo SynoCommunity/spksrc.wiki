@@ -11,7 +11,7 @@ This table outlines the support status of Beets plugins in the CLI-based DSM env
 
 | Plugin        | Supported  | Notes                                                                             |
 |---------------|------------|-----------------------------------------------------------------------------------|
-| absubmit      | ❌ No      | Deprecated; plugin is deprecated; Requires external `essentia` extractor binary   |
+| absubmit      | ❌ No      | Deprecated plugin; Requires external `essentia` extractor binary                  |
 | aura          | ❌ No      | Requires Flask web server; not suitable for CLI-only use                          |
 | autobpm       | ❌ No      | Excluded from current release due to complexity                                   |
 | beatport      | ✅ Yes     |                                                                                   |
