@@ -7,4 +7,4 @@ configuration and database in users' HOME.
 
 ## Documentation
 
-Refers to https://beets.readthedocs.io/en/v1.4.9/
+Refers to https://beets.readthedocs.io/en/v2.3.1/
