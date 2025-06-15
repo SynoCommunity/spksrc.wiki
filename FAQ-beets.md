@@ -20,16 +20,16 @@ This table outlines the support status of Beets plugins in the CLI-based DSM env
 | discogs       | ⚠️ Partial | Loads; Requires user authentication code to access API                            |
 | docs          | ❌ No      | Fails to load (`beetsplug.docs` missing); likely deprecated                       |
 | embedart      | ✅ Yes     |                                                                                   |
-| embyupdate    | ✅ Yes     |                                                                                   |
+| embyupdate    | ⚠️ Partial | Loads; Requires Emby password or apikey                                           |
 | fetchart      | ⚠️ Partial | Loads; Art source disabled if no key is configured                                |
 | import        | ❌ No      | Fails to load (`beetsplug.import` missing); likely deprecated                     |
-| kodiupdate    | ✅ Yes     |                                                                                   |
+| kodiupdate    | ⚠️ Partial | Loads; Requires configuration of your Kodi host                                   |
 | lastgenre     | ✅ Yes     |                                                                                   |
 | lastimport    | ✅ Yes     |                                                                                   |
 | lyrics        | ⚠️ Partial | Loads; Google source disabled if no API key is configured                         |
 | metasync      | ✅ Yes     |                                                                                   |
 | mpdstats      | ❌ No      | Requires persistent runtime for stats collection; not suitable for CLI-only use   |
-| plexupdate    | ✅ Yes     |                                                                                   |
+| plexupdate    | ⚠️ Partial | Loads; Requires configuration of your Plex server                                 |
 | reflink       | ❌ No      | Fails to load (`beetsplug.reflink` missing); likely deprecated                    |
 | replaygain    | ✅ Yes     |                                                                                   |
 | scrub         | ✅ Yes     |                                                                                   |
