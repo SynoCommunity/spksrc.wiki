@@ -7,7 +7,7 @@ configuration and database in users' HOME.
 
 ## Plugin Support Overview
 
-This table outlines the support status of Beets plugins in the CLI-based DSM environment, based on Python dependencies, runtime behavior, and confirmed testing.
+This table outlines the support status of Beets plugins in the CLI-based DSM environment, based on Python dependencies, and runtime behaviour.
 
 | Plugin        | Supported  | Notes                                                                             |
 |---------------|------------|-----------------------------------------------------------------------------------|
