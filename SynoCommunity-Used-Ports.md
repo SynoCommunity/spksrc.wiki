@@ -52,6 +52,7 @@ navidrome | 4533
 Couchpotatoserver | 5050
 Couchpotatoserver Custom | 5053
 Nzbhydra | 5075
+OpenList | 5244
 Ejabberd | tcp/5280 (http webgui)
 Kavita | 5500
 Python Matter Server | 5580
