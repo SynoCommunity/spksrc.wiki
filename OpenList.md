@@ -2,6 +2,14 @@
 
 ## Installation Notes
 
+When filling in the `site_url`, it is not recommended to leave it blank, as it will affect certain functions.
+
+> * thumbnailing LocalStorage
+> * previewing site after setting web proxy
+> * displaying download address after setting web proxy
+> * reverse-proxying to site sub directories
+> * ...
+
 After the installation is complete, the configuration file is located at `/var/packages/openlist/var/config.json`.
 
 To adjust the configuration, please see [OpenList Configuration File](https://docs.oplist.org/config/configuration.html) for all available options.
