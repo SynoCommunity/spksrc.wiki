@@ -77,7 +77,7 @@ Once you have been able to successfully cross-compile the package:
 
 * Compile for all supported processor architectures:
   * ``make all-supported``;
-* Define incompatible archs with ``UNSUPPORTED_ARCHS`` (optinal) and document the reason for it.
+* Define incompatible archs with ``UNSUPPORTED_ARCHS`` (optional) and document the reason for it.
 
 The next step is to create the SPK itself:
 
