@@ -45,6 +45,8 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [column](https://linux.die.net/man/1/column) - columnate lists. [GPLv2]
 
+- [findmnt](https://linux.die.net/man/8/findmnt) - find a filesystem. [GPLv2]
+
 - [hardlink](https://linux.die.net/man/1/hardlink) - Consolidate duplicate files via hardlinks. [GPLv2]
 
 - [hexdump](https://linux.die.net/man/1/hexdump) - ascii, decimal, hexadecimal, octal dump. [GPLv2]
