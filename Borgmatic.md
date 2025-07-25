@@ -54,3 +54,5 @@ To see current config options after an update of borgmatic run borgmatic config 
 ## 2. btrfs snapshots
 To create btrfs snapshots you need the `findmnt` tool.
 You must install the `synocli-misc` package (SynoCli misc. Tools by SynoCommunity) to have `findmnt` available.
+
+You find some information in the request [Add findmnt for borgmatic](https://github.com/SynoCommunity/spksrc/issues/6657), but btrfs support on synology is limited:<br/>_Unfortunately, the btfs function in borgmatic is currently on subvolumes, so it is currently somewhat useless on the synology if you want to back up shared folders._
