@@ -121,6 +121,7 @@ Node Exporter | tcp/9100
 Jackett | 9117
 Prowlarr | 9696
 ActiveBackup Prometheus Exporter | 9763
+ddns-go | 9876 (http, web config)
 Tvheadend | 9981 (http), 9982 (https)
 Zabbix Agent | 10050
 Zabbix Server | 10051
