@@ -74,7 +74,6 @@ Download Station | TCP | 8001
 CardDAV Server | TCP | 8008, 8443
 Audio Station | TCP | 8801
 ~Logitech Media Server~ | TCP | 9002, 3483
-ddns-go | TCP | 9876
 Surveillance Station | TCP | 9900-9901, 19997-19998
 Synology Assistant | TCP/UDP | 9997-9999
 Data Replicator | TCP | 9997-9999
