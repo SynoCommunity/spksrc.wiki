@@ -32,7 +32,7 @@ Syslog | | TCP/UDP | 514
 LPR Print | | TCP | 515
 DHCPv6 | | UDP | 546,547
 AFP | | TCP | 548
-IPP Print | | TCP | 631
+IPP/CUPS Print | | TCP | 631
 LDAP/SSL | | TCP | 636
 RSync | | TCP | 873
 IMAPS | | TCP | 993
@@ -57,11 +57,16 @@ SVN | | TCP | 3690
 CIFS Scale-out Cluster | | TCP | 4279, 17909, 17913, 19998, 24007, 24008, 24009-24045, 38465-38501, 
 eMule | | TCP | 4662
 eMule | | UDP | 4672
+eMule | ✔️ | UDP | 4675
 DSM | | TCP | 5000-5001
 Video Station | | TCP | 5002, 5004, 9025-9040, 65001
 WebDAV, CalDAV | | TCP | 5005-5006, 38008, 38443
+Web Filter | ✔️ | TCP | 5010, 5011, 5012
+UPnP | ✔️ | TCP/UDP | 49152 (TCP), 5351 (UDP), 19000 (UDP), 55900-55910 (UDP)
 Bonjour | | TCP | 5353
 High Availability (HA) | | TCP/UDP | 5405, 5406
+Parent Control | ✔️ | TCP/UDP | 5440
+Web Filter (DNS) | ✔️ | TCP/UDP | 5451
 Active Backup for Business | | TCP | 5510, 5985, 5986
 CardDAV | | TCP | 5555
 SMI-S Provider | | TCP | 5988, 5989
@@ -77,13 +82,16 @@ C2 Identity Edge-Server | | TCP | 7712
 Download Station | | TCP | 8001
 CardDAV Server | | TCP | 8008, 8443
 Audio Station | | TCP | 8801
+Mesh | ✔️ | TCP/UDP | 7779, 7780, 7781, 7782 (RADIUS Proxy), 9723 (RPC), 7777, 8888 (HYD), 7786, 7787 (LBD)
 ~Logitech Media Server~ | | TCP | 9002, 3483
 Surveillance Station | | TCP | 9900-9901, 19997-19998
 Synology Assistant | | TCP/UDP | 9997-9999
 Data Replicator | | TCP | 9997-9999
+QuickConnect WOL | ✔️ | UDP | 11022
 BiTorrent | | TCP | 16881
 Radius | | TCP | 18120
 Visual Station | | UDP | 19999
+Wi-Fi | ✔️ | TCP | 41087
 DLNA | | TCP | 50001-50002
 SSDP | | UDP | 55900-55910
 ???? | | UDP | 4000
