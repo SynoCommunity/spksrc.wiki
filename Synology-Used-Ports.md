@@ -62,6 +62,7 @@ DSM | | TCP | 5000-5001
 Video Station | | TCP | 5002, 5004, 9025-9040, 65001
 WebDAV, CalDAV | | TCP | 5005-5006, 38008, 38443
 Web Filter | ✔️ | TCP | 5010, 5011, 5012
+Safe Access | ✔️ | TCP | 5022, 5023, 5032, 5033, 5042, 5043, 5052, 5053
 UPnP | ✔️ | TCP/UDP | 49152 (TCP), 5351 (UDP), 19000 (UDP), 55900-55910 (UDP)
 Bonjour | | TCP | 5353
 High Availability (HA) | | TCP/UDP | 5405, 5406
@@ -79,11 +80,14 @@ File Station | | TCP | 7001
 Migration Assistant | | TCP/DRBD | 7400-7499
 High Availability (HA) | | TCP/UDP | 7400-7499
 C2 Identity Edge-Server | | TCP | 7712
+Mesh | ✔️ | TCP/UDP | 7779, 7780, 7781, 7782 (RADIUS Proxy), 9723 (RPC), 7777, 8888 (HYD), 7786, 7787 (LBD)
+Download Station | ✔️ | TCP | 8000
 Download Station | | TCP | 8001
 CardDAV Server | | TCP | 8008, 8443
 Audio Station | | TCP | 8801
-Mesh | ✔️ | TCP/UDP | 7779, 7780, 7781, 7782 (RADIUS Proxy), 9723 (RPC), 7777, 8888 (HYD), 7786, 7787 (LBD)
+VPN Plus Server (WebVPN) | ✔️ | TCP | 8891, 8591 (when port 443 is used by SSL VPN)
 ~Logitech Media Server~ | | TCP | 9002, 3483
+VPN Plus Server (Remote Desktop) | ✔️ | TCP | 9488 (HTTPS), 9489 (HTTPS)
 Surveillance Station | | TCP | 9900-9901, 19997-19998
 Synology Assistant | | TCP/UDP | 9997-9999
 Data Replicator | | TCP | 9997-9999
