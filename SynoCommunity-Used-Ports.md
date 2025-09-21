@@ -50,7 +50,7 @@ subversion | 3691
 Salt Master | 4505, 4506
 navidrome | 4533
 Couchpotatoserver | 5050
-Couchpotatoserver Custom | 5053
+Couchpotatoserver Custom | 5053  **(reserved on SRM for `Safe Access`)**
 Nzbhydra | 5075
 OpenList | 5244
 Ejabberd | tcp/5280 (http webgui)
@@ -63,7 +63,7 @@ BitlBee | 6667 (irc)
 Bazarr | 6767
 Nzbget | 6789
 Aria2 | 6800 (RPC), 6885-6999 (UDP)
-Icecast | 8000
+Icecast | 8000  **(reserved on SRM for `Download Station`)**
 Matrix Synapse | 8008
 PlexPy Custom | 8010
 Rutorrent | 8050 (rtorrent)
@@ -111,7 +111,8 @@ go2rtc | tcp/8554 (RTSP)
 go2rtc | 8555 (WebRTC)
 Lidarr | 8686
 Readarr | 8787
-Demoservice | 8888
+Demoservice | 8888  **(reserved on SRM for `Mesh`)**
+Demowebservice | 8889
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
 Minio | tcp/9000 (API), tcp/9001 (Console)
