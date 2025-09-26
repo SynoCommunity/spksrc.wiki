@@ -1,7 +1,7 @@
 Synology has a Knowledge Base entry on which ports are used:
 [What network ports are used by Synology services?](https://www.synology.com/en-us/knowledgebase/DSM/tutorial/Network/What_network_ports_are_used_by_Synology_services)
 
-Ports used by Synology Rounters [SRM] are documented:
+Ports used by Synology Routers [SRM] are documented:
 [What network ports are used by SRM services?](https://kb.synology.com/en-us/SRM/tutorial/What_network_ports_are_used_by_SRM_services)
 <br/>Additional ports that are only used by SRM are marked in the `SRM` column.
 
