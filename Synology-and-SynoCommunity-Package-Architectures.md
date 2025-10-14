@@ -119,7 +119,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS4017xs+	| Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | RS18017xs+, RS3617xs+	| Intel Xeon D-1531	| Broadwell	| broadwell	| x86_64	|
-| DS3617xs	| Intel Xeon D-1527	| Broadwell	| broadwell	| x86_64	|
+| DS3617xs, DS3617xsII	| Intel Xeon D-1527	| Broadwell	| broadwell	| x86_64	|
 | RS3617RPxs	| Intel Xeon D-1521	| Broadwell	| broadwell	| x86_64	|
 | RS3617xs	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
 | DS1517+, DS1817+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
