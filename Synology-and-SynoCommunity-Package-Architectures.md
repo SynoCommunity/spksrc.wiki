@@ -96,7 +96,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | RS1219+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
 | RS1619xs+	| Intel Xeon D-1527	| Broadwell	| broadwell	| x86_64	|
 | RS819	        | Realtec RTD1296	| rtd1296 	| rtd1296 	| aarch64 (armv8) |
-| DS1819+, DS2419+ | Intel Atom C3538	| Denverton	| denverton	| x86_64	|
+| DS1819+, DS2419+ DS2419+II | Intel Atom C3538	| Denverton	| denverton	| x86_64	|
 | DS1019+	| Intel Celeron J3455	| Apollolake	| apollolake	| x86_64	|
 | DS119j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (armv8)	|
 | DS419slim	| Marvell A385 88F6820	| armada38x	| armada38x	| armv7	|
