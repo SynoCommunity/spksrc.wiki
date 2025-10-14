@@ -104,7 +104,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x18 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| FS1018, DS3018xs	| Intel Pentium D1508	| Broadwellnk	| broadwellnk	| x86_64	|
+| DS3018xs	| Intel Pentium D1508	| Broadwellnk	| broadwellnk	| x86_64	|
 | RS3618xs	| Intel Xeon D-1521	| Broadwell	| broadwell	| x86_64	|
 | DS718+, DS918+	| Intel Celeron J3455	| Apollolake	| apollolake	| x86_64	|
 | DS218+, DS418play	| Intel Celeron J3355	| Apollolake	| apollolake	| x86_64	|
