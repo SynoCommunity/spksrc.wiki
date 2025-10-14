@@ -117,8 +117,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x17 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| FS3017	| Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
-| FS2017, RS4017xs+	| Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
+| RS4017xs+	| Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | RS18017xs+, RS3617xs+	| Intel Xeon D-1531	| Broadwell	| broadwell	| x86_64	|
 | DS3617xs	| Intel Xeon D-1527	| Broadwell	| broadwell	| x86_64	|
 | RS3617RPxs	| Intel Xeon D-1521	| Broadwell	| broadwell	| x86_64	|
