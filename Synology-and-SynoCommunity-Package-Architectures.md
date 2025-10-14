@@ -163,7 +163,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | RS3614xs, RS3614RPxs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	| 	|
 | RS814+, RS814RP+, RS2414+, RS2414RP+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 7.1.1-42962	|
 | DS214, DS214+, DS414, RS814	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	| 7.1.1-42962	|
-| DS114, DS214se, DS414slim, RS214, DS14	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962	|
+| DS114, DS214se, DS414slim, RS214	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962	|
 | EDS14	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 6.0.3-8754	|
 | DS414j	| Mindspeed Comcerto C2000	| Comcerto2k	| comcerto2k	| armv7	| 7.1.1-42962	|
 | DS214play	| Intel Atom CE5335	| Evansport	| evansport	| i686	| 7.1.1-42962	|
