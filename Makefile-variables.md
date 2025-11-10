@@ -104,7 +104,7 @@ Variable name|Explanation|Example
 `MAINTAINER_URL`| URL of the creator or maintainer of the package. If the `MAINTAINER` is a valid github user the `MAINTAINER_URL` is evaluated to the github user account. If the `MAINTAINER` is not a github user, you sould define a valid URL. |`MAINTAINER_URL = https://gihub.com/synocommunity`
 `MAINTAINER`|The creator of the package or current maintainer. Please use a github username. If you don't use a github username, you must define the `MAINTAINER_URL` |`MAINTAINER = Diaoul`
 `NO_SERVICE_SHORTCUT`|Prevents DSM UI shortcut generation if set, when `SERVICE_PORT` does not provide http or should not be visible in DSM UI. |`NO_SERVICE_SHORTCUT = true`
-`OS_MIN_VERS`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VERS = 6.2-23739`
+`OS_MIN_VER`|The minimum DSM version for DSM >= 6.1|`OS_MIN_VER = 6.2-23739`
 `POST_STRIP_TARGET`|Process extra installation after the stripping to the target files. |`POST_STRIP_TARGET = deluge_extra_install`
 `RELOAD_UI`| obsolete, not documented by synology |
 `REPORT_URL`|Link to beta package feedback submission. In `local.mk`|`REPORT_URL = https://github.com/SynoCommunity/spksrc/issues`
