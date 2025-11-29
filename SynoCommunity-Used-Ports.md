@@ -111,8 +111,8 @@ go2rtc | tcp/8554 (RTSP)
 go2rtc | 8555 (WebRTC)
 Lidarr | 8686
 Readarr | 8787
-Demoservice | 8888  **(❗reserved on SRM for `Mesh`)**
-Demowebservice | 8889
+Demoservice | 18888
+Demowebservice | 18889
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
 Minio | tcp/9000 (API), tcp/9001 (Console)
