@@ -142,19 +142,19 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | DS216se	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962	|
 | DS216play	| STM STiH412	| Monaco	| monaco	| armv7	| 	|
 ---
-### x15 Series
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
-| RC18015xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
-| DS3615xs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	| 	|
-| DS415+, DS1515+, DS2415+, DS1815+, RS815+, RS815RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	| 	|
-| DS415play	| Intel Atom CE5335	| Evansport	| evansport	| i686	| 7.1.1-42962	|
-| DS2015xs	| Annapurna Labs Alpine AL-514	| Alpine	| alpine	| armv7	| 	|
-| DS715, DS1515	| Annapurna Labs Alpine AL-314	| Alpine	| alpine	| armv7	| 	|
-| DS215+	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	| 	|
-| RS815	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	| 7.1.1-42962	|
-| DS115, DS215j	| Marvell Armada 375 88F6720	| Armada375	| armada375	| armv7	| 7.1.1-42962	|
-| DS115j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962	|
+### x15 Series [Latest DSM: 7.1.1-42962]
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| RC18015xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	|
+| DS3615xs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	|
+| DS415+, DS1515+, DS2415+, DS1815+, RS815+, RS815RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
+| DS415play	| Intel Atom CE5335	| Evansport	| evansport	| i686	|
+| DS2015xs	| Annapurna Labs Alpine AL-514	| Alpine	| alpine	| armv7	|
+| DS715, DS1515	| Annapurna Labs Alpine AL-314	| Alpine	| alpine	| armv7	|
+| DS215+	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	|
+| RS815	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	|
+| DS115, DS215j	| Marvell Armada 375 88F6720	| Armada375	| armada375	| armv7	|
+| DS115j	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	|
 ---
 ### x14 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
