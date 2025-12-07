@@ -159,8 +159,8 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x14 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
-| RS3614xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
-| RS3614xs, RS3614RPxs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	| 	|
+| RS3614xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 7.1.1-42962	|
+| RS3614xs, RS3614RPxs	| Intel Core i3-4130	| Bromolow	| bromlow	| x86_64	| 7.1.1-42962	|
 | RS814+, RS814RP+, RS2414+, RS2414RP+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 7.1.1-42962	|
 | DS214, DS214+, DS414, RS814	| Marvell Armada XP MV78230	| Armadaxp	| armadaxp	| armv7	| 7.1.1-42962	|
 | DS114, DS214se, DS414slim, RS214	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962	|
