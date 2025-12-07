@@ -171,7 +171,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x13 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch	| Latest DSM	|
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
-| RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
+| RS3413xs+, RS10613xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 7.1.1-42962	|
 | DS713+, DS1513+, DS1813+, DS2413+	| Intel Atom D2700	| Cedarview	| cedarview	| x86_64	| 7.1.1-42962	|
 | DS213+, DS413	| Freescale P1022	| Qoriq	| qoriq	| ppc	| 6.2.4-25556	|
 | DS213air, DS213, DS413j	| Marvell Kirkwood 88F6282	| 88f628x	| 88f6281	| armv5	| 6.2.4-25556	|
