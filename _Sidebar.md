@@ -58,6 +58,7 @@
   - [Documentation](Create-documentation)
   - [Publish a package from Github](Publish-a-package-from-Github)
 - Resources
+  - [DSM Developer Guide](DSM-Developer-Guide)
   - [Package Archs](Synology-and-SynoCommunity-Package-Architectures)
   - [CPU Models](Architecture-per-Synology-model)
   - [Ports by Synology](Synology-Used-Ports)
