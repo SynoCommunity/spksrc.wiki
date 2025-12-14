@@ -146,15 +146,21 @@ OpenCL | GPU-accelerated image and video compute filters
 CPU | Fallback / reference / maximum compatibility
 
 
-### Performance Comparison: CPU vs VA-API vs OpenCL vs QSV
-All tests were executed on the same system using FFmpeg 7.0.3, with identical input, duration and output settings.
+### Performance Comparison (CPU vs GPU Acceleration)
+The following benchmarks were executed on the same system using FFmpeg 7.0.3, with identical input, duration, filters and output settings.
 
-Path | FPS | Speed | Real Time (rtime) | User Time (utime) | Max RSS
--- | -- | -- | -- | -- | --
-CPU | 13 | 0.419x | 23.884 s | 27.069 s | 117 MB
-VA-API | 17 | 0.559x | 17.902 s | 25.339 s | 125 MB
-OpenCL | 21 | 0.686x | 14.575 s | 18.663 s | 184 MB
-QSV | 23 | 0.773x | 12.943 s | 20.941 s | 133 MB
+Path | FPS | Speed | Real Time | Relative to CPU
+-- | -- | -- | -- | --
+CPU | 13 | 0.419× | 23.9 s | baseline
+VA-API | 17 | 0.559× | 17.9 s | ~1.3× faster
+OpenCL | 21 | 0.686× | 14.6 s | ~1.6× faster
+QSV | 23 | 0.773× | 12.9 s | ~1.8× faster
+
+Summary:
+- **CPU**: reference baseline, slowest but lowest memory usage
+- **VA-API**: moderate speedup, best suited for decode/encode acceleration
+- **OpenCL**: good acceleration for GPU-based filters, higher memory usage
+- **QSV (Intel Quick Sync Video)**: best overall performance on Intel GPUs
 
 ### VA-API with FFmpeg
 This test validates that FFmpeg can successfully use VA-API for hardware-accelerated video processing.
