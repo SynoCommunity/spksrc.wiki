@@ -25,11 +25,11 @@ To access video acceleration, said user must be in the `videodriver` group.
 
 ```bash
 # Check current user and groups
-id $(whoami)
+$ id $(whoami)
 # Output: uid=1026(<username>) gid=100(users) groups=100(users),101(administrators)
 
 # Add yourself to the videodriver group (using Synology's synogroup command)
-sudo synogroup --member videodriver $(whoami)
+$ sudo synogroup --member videodriver $(whoami)
 
 # Expected output:
 # Group Name: [videodriver]
@@ -39,7 +39,7 @@ sudo synogroup --member videodriver $(whoami)
 # 0:[<username>]
 
 # Verify the change took effect
-id $(whoami)
+$ id $(whoami)
 # Output should now include: groups=100(users),101(administrators),937(videodriver)
 
 # Log out and log back in for all applications to recognize the new group membership
@@ -59,7 +59,7 @@ This output confirms that:
 - ✅ The Intel Media Driver (iHD) is correctly installed and loadable
 - ✅ VA-API is functional and able to communicate with the GPU
 - ✅ Hardware decode, encode and video processing capabilities are exposed
-```
+```bash
 $ /var/packages/synocli-videodriver/target/bin/vainfo
 Trying display: drm
 libva info: VA-API version 1.22.0
@@ -100,13 +100,13 @@ vainfo: Supported profile and entrypoints
 ```
 
 Note that older Intel processor will fall-back to legacy `i965` driver part of `vainfo` output:
-```
+```bash
 vainfo: VA-API version: 1.22 (libva 2.22.0)
 vainfo: Driver version: Intel i965 driver for Intel(R) CherryView - 2.4.1
 ```
 
 If access is restricted or non-existant such as on virtual DSM:
-```
+```bash
 $ vainfo 
 Trying display: drm
 error: failed to initialize display
@@ -116,12 +116,12 @@ error: failed to initialize display
 Before validating individual acceleration paths, confirm that FFmpeg itself was built with hardware acceleration support.
 
 List available hardware acceleration methods
-```
+```bash
 $ ffmpeg7 -hide_banner -hwaccels
 ```
 
 Expected output:
-```
+```bash
 Hardware acceleration methods:
 vaapi
 qsv
@@ -137,7 +137,7 @@ This validates that FFmpeg was compiled with support for:
 
 The hardware acceleration frameworks are enabled at build time.  If a method is missing here, FFmpeg cannot use it, regardless of driver availability.
 
-Summary: What Each Path Is Best For
+### Summary: What Each Path Is Best For
 Acceleration | Primary Use Case
 -- | --
 VA-API | Hardware decode/encode and basic video processing
@@ -146,8 +146,35 @@ OpenCL | GPU-accelerated image and video compute filters
 CPU | Fallback / reference / maximum compatibility
 
 
+### Performance Comparison: CPU vs VA-API vs OpenCL vs QSV
+All tests were executed on the same system using FFmpeg 7.0.3, with identical input, duration and output settings.
+
+Path | FPS | Speed | Real Time (rtime) | User Time (utime) | Max RSS
+-- | -- | -- | -- | -- | --
+CPU | 13 | 0.419x | 23.884 s | 27.069 s | 117 MB
+VA-API | 17 | 0.559x | 17.902 s | 25.339 s | 125 MB
+OpenCL | 21 | 0.686x | 14.575 s | 18.663 s | 184 MB
+QSV | 23 | 0.773x | 12.943 s | 20.941 s | 133 MB
+
 ### VA-API with FFmpeg
 This test validates that FFmpeg can successfully use VA-API for hardware-accelerated video processing.
+
+Validate available VAAPI filters:
+```bash
+$ ffmpeg7 -hide_banner -filters | grep vaapi
+ ... deinterlace_vaapi V->V       Deinterlacing of VAAPI surfaces
+ ... denoise_vaapi     V->V       VAAPI VPP for de-noise
+ ... hwupload_vaapi    V->V       Upload a system memory frame to a VAAPI device.
+ ... overlay_vaapi     VV->V      Overlay one video on top of another
+ ... procamp_vaapi     V->V       ProcAmp (color balance) adjustments for hue, saturation, brightness, contrast
+ ... scale_vaapi       V->V       Scale to/from VAAPI surfaces.
+ ... sharpness_vaapi   V->V       VAAPI VPP for sharpness
+ ... tonemap_vaapi     V->V       VAAPI VPP for tone-mapping
+ ... transpose_vaapi   V->V       VAAPI VPP for transpose
+ ... hstack_vaapi      N->V       "VA-API" hstack
+ ... vstack_vaapi      N->V       "VA-API" vstack
+ ... xstack_vaapi      N->V       "VA-API" xstack
+```
 
 Minimal VA-API video processing test
 ``` bash
@@ -167,8 +194,20 @@ This confirms end-to-end VA-API functionality, not just driver presence, and val
 ### Intel Quick Sync Video (QSV)
 This test validates FFmpeg’s QSV path, which is built on top of VA-API but uses Intel’s Media SDK / oneVPL.  QSV often provides lower CPU usage and better performance than VA-API for Intel GPUs.
 
-Minimal QSV video processing test:
+Validate available QSV filters:
+```bash
+$ ffmpeg7 -hide_banner -filters | grep qsv
+ ... deinterlace_qsv   V->V       Quick Sync Video "deinterlacing"
+ ... overlay_qsv       VV->V      Quick Sync Video overlay.
+ ... scale_qsv         V->V       Quick Sync Video "scaling and format conversion"
+ ... vpp_qsv           V->V       Quick Sync Video "VPP"
+ ... hstack_qsv        N->V       "Quick Sync Video" hstack
+ ... vstack_qsv        N->V       "Quick Sync Video" vstack
+ ... xstack_qsv        N->V       "Quick Sync Video" xstack
 ```
+
+Minimal QSV video processing test:
+```bash
 $ ffmpeg7 -benchmark \
   -init_hw_device qsv=qsv \
   -filter_hw_device qsv \
@@ -185,7 +224,44 @@ This confirms that Intel QSV acceleration is available and usable and validates 
 ### OpenCL Filters with FFmpeg
 This test validates GPU compute acceleration via OpenCL, typically used for image processing filters.  OpenCL filters are compute-oriented, not video-codec-oriented, and are complementary to VA-API / QSV.
 
-Minimal OpenCL filter test
+How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
+```
+$ /var/packages/synocli-videodriver/target/bin/clinfo
+Number of platforms                               1
+  Platform Name                                   Intel(R) OpenCL Graphics
+  Platform Vendor                                 Intel(R) Corporation
+  Platform Version                                OpenCL 3.0 
+  Platform Profile                                FULL_PROFILE
+...
+```
+
+Validate available OpenCL filters:
+```bash
+$ ffmpeg7 -hide_banner -filters | grep opencl
+ ... avgblur_opencl    V->V       Apply average blur filter
+ ... boxblur_opencl    V->V       Apply boxblur filter to input video
+ ... colorkey_opencl   V->V       Turns a certain color into transparency. Operates on RGB colors.
+ ... convolution_opencl V->V       Apply convolution mask to input video
+ ... deshake_opencl    V->V       Feature-point based video stabilization filter
+ ... dilation_opencl   V->V       Apply dilation effect
+ ... erosion_opencl    V->V       Apply erosion effect
+ ... nlmeans_opencl    V->V       Non-local means denoiser through OpenCL
+ ... overlay_opencl    VV->V      Overlay one video on top of another
+ ... pad_opencl        V->V       Pad the input video.
+ ... prewitt_opencl    V->V       Apply prewitt operator
+ ... program_opencl    N->V       Filter video using an OpenCL program
+ ... remap_opencl      VVV->V     Remap pixels using OpenCL.
+ ... roberts_opencl    V->V       Apply roberts operator
+ ... scale_opencl      V->V       Scale the input video size through OpenCL.
+ ... sobel_opencl      V->V       Apply sobel operator
+ ... tonemap_opencl    V->V       Perform HDR to SDR conversion with tonemapping.
+ ... transpose_opencl  V->V       Transpose input video
+ ... unsharp_opencl    V->V       Apply unsharp mask to input video
+ ... xfade_opencl      VV->V      Cross fade one video with another video.
+ ... openclsrc         |->V       Generate video using an OpenCL program
+```
+
+Minimal OpenCL filter test:
 ```bash
 $ ffmpeg7 -benchmark \
   -init_hw_device opencl=ocl \
@@ -206,7 +282,7 @@ This Confirms OpenCL runtime and GPU compute path are operational and validates 
 Ref: https://dev.to/drsensor/list-of-helpful-ffmpeg-command-for-checking-capabilities-1110
 
 How to list all filter options:
-```
+```bash
 $ ffmpeg7 -hide_banner -filters
 Filters:
   T.. = Timeline support
@@ -220,7 +296,6 @@ Filters:
  ... aecho            A->A       Add echoing to the audio.
 ...
 ```
-
 
 How to validate ffmpeg OpenCL acceleration (only available on DSM >=7 with more recent Intel processors):
 ```
@@ -246,17 +321,6 @@ $ ffmpeg7 -hide_banner -filters | grep opencl
  ... unsharp_opencl    V->V       Apply unsharp mask to input video
  ... xfade_opencl      VV->V      Cross fade one video with another video.
  ... openclsrc         |->V       Generate video using an OpenCL program
-```
-
-How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
-```
-$ /var/packages/synocli-videodriver/target/bin/clinfo
-Number of platforms                               1
-  Platform Name                                   Intel(R) OpenCL Graphics
-  Platform Vendor                                 Intel(R) Corporation
-  Platform Version                                OpenCL 3.0 
-  Platform Profile                                FULL_PROFILE
-...
 ```
 
 How to list encoders|decoders|codecs
