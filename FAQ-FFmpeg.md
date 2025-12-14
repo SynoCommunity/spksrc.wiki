@@ -17,6 +17,93 @@ Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](http
 
 FFMPEG ultimate guide: https://img.ly/blog/ultimate-guide-to-ffmpeg/
 
+### Important: User Permissions
+
+To access video acceleration, said user must be in the `videodriver` group.  
+* Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
+* As a default user you must interact with `ffmpeg` acting as a user who's access was already granted or add your user account to the `videodriver` group (see below). 
+
+```bash
+# Check current user and groups
+id $(whoami)
+# Output: uid=1026(<username>) gid=100(users) groups=100(users),101(administrators)
+
+# Add yourself to the videodriver group (using Synology's synogroup command)
+sudo synogroup --member videodriver $(whoami)
+
+# Expected output:
+# Group Name: [videodriver]
+# Group Type: [AUTH_LOCAL]
+# Group ID:   [937]
+# Group Members: 
+# 0:[<username>]
+
+# Verify the change took effect
+id $(whoami)
+# Output should now include: groups=100(users),101(administrators),937(videodriver)
+
+# Log out and log back in for all applications to recognize the new group membership
+```
+
+**Alternative:** Run commands as the ffmpeg service user:
+```bash
+# For FFmpeg7
+sudo su -s /bin/bash sc-ffmpeg7 -c 'command'
+```
+On Intel type GPU, validate hardware acceleration:
+```
+$ /var/packages/synocli-videodriver/target/bin/vainfo
+Trying display: drm
+libva info: VA-API version 1.22.0
+libva info: Trying to open /var/packages/synocli-videodriver/target/lib/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_22
+libva info: va_openDriver() returns 0
+vainfo: VA-API version: 1.22 (libva 2.22.0)
+vainfo: Driver version: Intel iHD driver for Intel(R) Gen Graphics - 24.4.4 (226f50c)
+vainfo: Supported profile and entrypoints
+      VAProfileNone                   :	VAEntrypointVideoProc
+      VAProfileNone                   :	VAEntrypointStats
+      VAProfileMPEG2Simple            :	VAEntrypointVLD
+      VAProfileMPEG2Main              :	VAEntrypointVLD
+      VAProfileH264Main               :	VAEntrypointVLD
+      VAProfileH264Main               :	VAEntrypointEncSlice
+      VAProfileH264Main               :	VAEntrypointFEI
+      VAProfileH264Main               :	VAEntrypointEncSliceLP
+      VAProfileH264High               :	VAEntrypointVLD
+      VAProfileH264High               :	VAEntrypointEncSlice
+      VAProfileH264High               :	VAEntrypointFEI
+      VAProfileH264High               :	VAEntrypointEncSliceLP
+      VAProfileVC1Simple              :	VAEntrypointVLD
+      VAProfileVC1Main                :	VAEntrypointVLD
+      VAProfileVC1Advanced            :	VAEntrypointVLD
+      VAProfileJPEGBaseline           :	VAEntrypointVLD
+      VAProfileJPEGBaseline           :	VAEntrypointEncPicture
+      VAProfileH264ConstrainedBaseline:	VAEntrypointVLD
+      VAProfileH264ConstrainedBaseline:	VAEntrypointEncSlice
+      VAProfileH264ConstrainedBaseline:	VAEntrypointFEI
+      VAProfileH264ConstrainedBaseline:	VAEntrypointEncSliceLP
+      VAProfileVP8Version0_3          :	VAEntrypointVLD
+      VAProfileVP8Version0_3          :	VAEntrypointEncSlice
+      VAProfileHEVCMain               :	VAEntrypointVLD
+      VAProfileHEVCMain               :	VAEntrypointEncSlice
+      VAProfileHEVCMain               :	VAEntrypointFEI
+      VAProfileHEVCMain10             :	VAEntrypointVLD
+      VAProfileVP9Profile0            :	VAEntrypointVLD
+```
+
+Note that older Intel processor will fall-back to legacy `i965` driver part of `vainfo` output:
+```
+vainfo: VA-API version: 1.22 (libva 2.22.0)
+vainfo: Driver version: Intel i965 driver for Intel(R) CherryView - 2.4.1
+```
+
+If access is restricted or non-existant such as on virtual DSM:
+```
+$ vainfo 
+Trying display: drm
+error: failed to initialize display
+```
+
 ## How to check supported formats and encoders
 Ref: https://dev.to/drsensor/list-of-helpful-ffmpeg-command-for-checking-capabilities-1110
 
@@ -70,64 +157,6 @@ $ ffmpeg7 -hide_banner -filters | grep opencl
  ... unsharp_opencl    V->V       Apply unsharp mask to input video
  ... xfade_opencl      VV->V      Cross fade one video with another video.
  ... openclsrc         |->V       Generate video using an OpenCL program
-```
-
-On Intel type processor, validate hardware acceleration:
-* Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
-* As a default user you must interact with `ffmpeg` acting as a user who's access was already granted (see example below) or add your user account to the `videodriver` group. 
-  - You can do this by SSH'ing into the Synology NAS and then using `sudo synogroup --member videodriver username` to add `username` to the `videodriver` group.
-  - Note that, after adding the user to the group, you have to log out and then back in to realize the change group permissions for the user.
-```
-$ sudo su -s /bin/bash sc-ffmpeg7 -c '/var/packages/synocli-videodriver/target/bin/vainfo'
-Trying display: drm
-libva info: VA-API version 1.22.0
-libva info: Trying to open /var/packages/synocli-videodriver/target/lib/iHD_drv_video.so
-libva info: Found init function __vaDriverInit_1_22
-libva info: va_openDriver() returns 0
-vainfo: VA-API version: 1.22 (libva 2.22.0)
-vainfo: Driver version: Intel iHD driver for Intel(R) Gen Graphics - 24.2.5 (a20bb2e)
-vainfo: Supported profile and entrypoints
-      VAProfileNone                   :	VAEntrypointVideoProc
-      VAProfileNone                   :	VAEntrypointStats
-      VAProfileMPEG2Simple            :	VAEntrypointVLD
-      VAProfileMPEG2Main              :	VAEntrypointVLD
-      VAProfileH264Main               :	VAEntrypointVLD
-      VAProfileH264Main               :	VAEntrypointEncSlice
-      VAProfileH264Main               :	VAEntrypointFEI
-      VAProfileH264Main               :	VAEntrypointEncSliceLP
-      VAProfileH264High               :	VAEntrypointVLD
-      VAProfileH264High               :	VAEntrypointEncSlice
-      VAProfileH264High               :	VAEntrypointFEI
-      VAProfileH264High               :	VAEntrypointEncSliceLP
-      VAProfileVC1Simple              :	VAEntrypointVLD
-      VAProfileVC1Main                :	VAEntrypointVLD
-      VAProfileVC1Advanced            :	VAEntrypointVLD
-      VAProfileJPEGBaseline           :	VAEntrypointVLD
-      VAProfileJPEGBaseline           :	VAEntrypointEncPicture
-      VAProfileH264ConstrainedBaseline:	VAEntrypointVLD
-      VAProfileH264ConstrainedBaseline:	VAEntrypointEncSlice
-      VAProfileH264ConstrainedBaseline:	VAEntrypointFEI
-      VAProfileH264ConstrainedBaseline:	VAEntrypointEncSliceLP
-      VAProfileVP8Version0_3          :	VAEntrypointVLD
-      VAProfileVP8Version0_3          :	VAEntrypointEncSlice
-      VAProfileHEVCMain               :	VAEntrypointVLD
-      VAProfileHEVCMain               :	VAEntrypointEncSlice
-      VAProfileHEVCMain               :	VAEntrypointFEI
-      VAProfileHEVCMain10             :	VAEntrypointVLD
-      VAProfileVP9Profile0            :	VAEntrypointVLD
-```
-
-Note that older Intel processor will fall-back to legacy `i965` driver part of `vainfo` output:
-```
-vainfo: VA-API version: 1.22 (libva 2.22.0)
-vainfo: Driver version: Intel i965 driver for Intel(R) CherryView - 2.4.1
-```
-
-If access restricted or non-existant such as on virtual DSM:
-```
-$ vainfo 
-Trying display: drm
-error: failed to initialize display
 ```
 
 How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
