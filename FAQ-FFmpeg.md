@@ -161,7 +161,7 @@ $ ffmpeg7 -hide_banner -filters | grep opencl
 
 How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
 ```
-$ sudo su -s /bin/bash sc-ffmpeg7 -c '/var/packages/synocli-videodriver/target/bin/clinfo'
+$ /var/packages/synocli-videodriver/target/bin/clinfo
 Number of platforms                               1
   Platform Name                                   Intel(R) OpenCL Graphics
   Platform Vendor                                 Intel(R) Corporation
