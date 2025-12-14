@@ -17,7 +17,7 @@ Download Fmpeg: [https://www.ffmpeg.org/ffmpeg-master-latest-win64-gpl.zip](http
 
 FFMPEG ultimate guide: https://img.ly/blog/ultimate-guide-to-ffmpeg/
 
-### Important: User Permissions
+## Important: User Permissions
 
 To access video acceleration, said user must be in the `videodriver` group.  
 * Access to the video device file is granted on a per application basis.  This allows an application such as `tvheadend` to be granted access use hardware acceleration when calling `ffmpeg`.
@@ -50,7 +50,15 @@ id $(whoami)
 # For FFmpeg7
 sudo su -s /bin/bash sc-ffmpeg7 -c 'command'
 ```
-On Intel type GPU, validate hardware acceleration:
+## Validate Intel GPU Hardware Acceleration (VA-API)
+
+On Intel GPUs, vainfo is used to validate that hardware video acceleration is correctly exposed through VA-API and that the Intel media driver (iHD) is functional.
+
+This output confirms that:
+- ✅ The Intel GPU is detected by the kernel
+- ✅ The Intel Media Driver (iHD) is correctly installed and loadable
+- ✅ VA-API is functional and able to communicate with the GPU
+- ✅ Hardware decode, encode and video processing capabilities are exposed
 ```
 $ /var/packages/synocli-videodriver/target/bin/vainfo
 Trying display: drm
@@ -104,6 +112,96 @@ Trying display: drm
 error: failed to initialize display
 ```
 
+### Hardware Acceleration Support in FFmpeg
+Before validating individual acceleration paths, confirm that FFmpeg itself was built with hardware acceleration support.
+
+List available hardware acceleration methods
+```
+$ ffmpeg7 -hide_banner -hwaccels
+```
+
+Expected output:
+```
+Hardware acceleration methods:
+vaapi
+qsv
+drm
+opencl
+```
+
+This validates that FFmpeg was compiled with support for:
+- **VA-API** (Intel media driver)
+- **QSV** (Intel Quick Sync Video)
+- **DRM** (direct render node access)
+- **OpenCL** (GPU compute filters)
+
+The hardware acceleration frameworks are enabled at build time.  If a method is missing here, FFmpeg cannot use it, regardless of driver availability.
+
+Summary: What Each Path Is Best For
+Acceleration | Primary Use Case
+-- | --
+VA-API | Hardware decode/encode and basic video processing
+QSV | High-performance Intel video processing and encoding
+OpenCL | GPU-accelerated image and video compute filters
+CPU | Fallback / reference / maximum compatibility
+
+
+### VA-API with FFmpeg
+This test validates that FFmpeg can successfully use VA-API for hardware-accelerated video processing.
+
+Minimal VA-API video processing test
+``` bash
+$ ffmpeg7 -benchmark \
+  -init_hw_device vaapi=va:/dev/dri/renderD128 \
+  -filter_hw_device va \
+  -f lavfi -i testsrc=duration=10:size=1920x1080:rate=30 \
+  -vf "format=nv12,hwupload,scale_vaapi=w=1280:h=720,hwdownload,format=nv12" \
+  -f null -
+```
+This confirms end-to-end VA-API functionality, not just driver presence, and validates that FFmpeg can:
+- Initialize a VA-API hardware device
+- Upload frames to the GPU (`hwupload`)
+- Execute a VA-API hardware filter (`scale_vaapi`)
+- Download frames back to system memory (`hwdownload`)
+
+### Intel Quick Sync Video (QSV)
+This test validates FFmpeg’s QSV path, which is built on top of VA-API but uses Intel’s Media SDK / oneVPL.  QSV often provides lower CPU usage and better performance than VA-API for Intel GPUs.
+
+Minimal QSV video processing test:
+```
+$ ffmpeg7 -benchmark \
+  -init_hw_device qsv=qsv \
+  -filter_hw_device qsv \
+  -f lavfi -i testsrc=duration=10:size=1920x1080:rate=30 \
+  -vf "format=nv12,hwupload=extra_hw_frames=64,scale_qsv=w=1280:h=720,hwdownload,format=nv12" \
+  -f null -
+```
+
+This confirms that Intel QSV acceleration is available and usable and validates FFmpeg can:
+- Initialize a QSV hardware context
+- Allocate QSV surfaces on the GPU
+- Execute a QSV-native filter (`scale_qsv`)
+
+### OpenCL Filters with FFmpeg
+This test validates GPU compute acceleration via OpenCL, typically used for image processing filters.  OpenCL filters are compute-oriented, not video-codec-oriented, and are complementary to VA-API / QSV.
+
+Minimal OpenCL filter test
+```bash
+$ ffmpeg7 -benchmark \
+  -init_hw_device opencl=ocl \
+  -filter_hw_device ocl \
+  -f lavfi -i testsrc=duration=10:size=1920x1080:rate=30 \
+  -vf "format=nv12,hwupload,boxblur_opencl,hwdownload,format=nv12" \
+  -f null -
+```
+
+This Confirms OpenCL runtime and GPU compute path are operational and validates that FFmpeg can:
+- Initialize an OpenCL compute device
+- Upload frames to GPU memory
+- Execute OpenCL-based filters
+- Download frames back to system memory
+
+
 ## How to check supported formats and encoders
 Ref: https://dev.to/drsensor/list-of-helpful-ffmpeg-command-for-checking-capabilities-1110
 
@@ -123,15 +221,6 @@ Filters:
 ...
 ```
 
-How to list hardware acceleration:
-```
-$ ffmpeg7 -hide_banner -hwaccels
-Hardware acceleration methods:
-vaapi
-qsv
-drm
-opencl
-```
 
 How to validate ffmpeg OpenCL acceleration (only available on DSM >=7 with more recent Intel processors):
 ```
