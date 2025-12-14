@@ -11,7 +11,7 @@ Here are some additions, as Synology is negligent in updating its documentation.
 
 ### Web Service ###
 
-You can define PHP Profiles für Web Services. The PHP Backend is defined like this (Synology is lacking the backend numbers for PHP8.*)
+You can define **PHP Profiles** für Web Services. The PHP Backend is defined like this (Synology is lacking the backend numbers for PHP8.*)
 
 | PHP Version | backend | Remarks |
 | ---- | ---- | ---- |
