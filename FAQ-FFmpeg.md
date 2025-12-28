@@ -127,6 +127,7 @@ vaapi
 qsv
 drm
 opencl
+vulkan
 ```
 
 This validates that FFmpeg was compiled with support for:
