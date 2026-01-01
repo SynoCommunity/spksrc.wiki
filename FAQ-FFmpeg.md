@@ -166,6 +166,19 @@ Summary:
 ### VA-API with FFmpeg
 This test validates that FFmpeg can successfully use VA-API for hardware-accelerated video processing.
 
+Validate that VA-API hardware acceleration is properly configured and usable by FFmpeg.
+```bash
+$ ffmpeg7 -hide_banner -v verbose -init_hw_device vaapi
+[AVHWDeviceContext @ 0x5640ffbbfbc0] Trying to use DRM render node for device 0.
+[AVHWDeviceContext @ 0x5640ffbbfbc0] libva: VA-API version 1.23.0
+[AVHWDeviceContext @ 0x5640ffbbfbc0] libva: Trying to open /var/packages/synocli-videodriver/target/lib/iHD_drv_video.so
+[AVHWDeviceContext @ 0x5640ffbbfbc0] libva: Found init function __vaDriverInit_1_23
+[AVHWDeviceContext @ 0x5640ffbbfbc0] libva: va_openDriver() returns 0
+[AVHWDeviceContext @ 0x5640ffbbfbc0] Initialised VAAPI connection: version 1.23
+[AVHWDeviceContext @ 0x5640ffbbfbc0] VAAPI driver: Intel iHD driver for Intel(R) Gen Graphics - 24.4.4 (c77aee7).
+[AVHWDeviceContext @ 0x5640ffbbfbc0] Driver not found in known nonstandard list, using standard behaviour.
+```
+
 Validate available VAAPI filters:
 ```bash
 $ ffmpeg7 -hide_banner -filters | grep vaapi
@@ -201,6 +214,22 @@ This confirms end-to-end VA-API functionality, not just driver presence, and val
 ### Intel Quick Sync Video (QSV)
 This test validates FFmpeg’s QSV path, which is built on top of VA-API but uses Intel’s Media SDK / oneVPL.  QSV often provides lower CPU usage and better performance than VA-API for Intel GPUs.
 
+Validate that Intel QSV hardware acceleration is properly configured and usable by FFmpeg.
+```bash
+$ ffmpeg7 -hide_banner -v verbose -init_hw_device qsv
+[AVHWDeviceContext @ 0x560e2cee7040] Trying to use DRM render node for device 0, with matching vendor id (0x8086).
+[AVHWDeviceContext @ 0x560e2cee7040] libva: VA-API version 1.23.0
+[AVHWDeviceContext @ 0x560e2cee7040] libva: User requested driver 'iHD'
+[AVHWDeviceContext @ 0x560e2cee7040] libva: Trying to open /var/packages/synocli-videodriver/target/lib/iHD_drv_video.so
+[AVHWDeviceContext @ 0x560e2cee7040] libva: Found init function __vaDriverInit_1_23
+[AVHWDeviceContext @ 0x560e2cee7040] libva: va_openDriver() returns 0
+[AVHWDeviceContext @ 0x560e2cee7040] Initialised VAAPI connection: version 1.23
+[AVHWDeviceContext @ 0x560e2cee7040] VAAPI driver: Intel iHD driver for Intel(R) Gen Graphics - 24.4.4 (c77aee7).
+[AVHWDeviceContext @ 0x560e2cee7040] Driver not found in known nonstandard list, using standard behaviour.
+[AVHWDeviceContext @ 0x560e2cee6bc0] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[AVHWDeviceContext @ 0x560e2cee6bc0] Initialize MFX session: implementation version is 1.35
+```
+
 Validate available QSV filters:
 ```bash
 $ ffmpeg7 -hide_banner -filters | grep qsv
@@ -230,6 +259,14 @@ This confirms that Intel QSV acceleration is available and usable and validates 
 
 ### OpenCL Filters with FFmpeg
 This test validates GPU compute acceleration via OpenCL, typically used for image processing filters.  OpenCL filters are compute-oriented, not video-codec-oriented, and are complementary to VA-API / QSV.
+
+Validate that the OpenCL device is accessible and usable by FFmpeg for GPU-accelerated compute filters (not meant for video encode/decode).
+```bash
+$ ffmpeg7 -hide_banner -v verbose -init_hw_device opencl
+[AVHWDeviceContext @ 0x562fdca7bbc0] 0.0: Intel(R) OpenCL Graphics / Intel(R) HD Graphics 500
+[AVHWDeviceContext @ 0x562fdca7bbc0] Media sharing must be enabled on context creation to use QSV to OpenCL mapping.
+[AVHWDeviceContext @ 0x562fdca7bbc0] QSV to OpenCL mapping not usable.
+```
 
 How to validate OpenCL hardware acceleration (truncated output below - only available on DSM >=7 with more recent Intel processors):
 ```
@@ -283,3 +320,27 @@ This Confirms OpenCL runtime and GPU compute path are operational and validates 
 - Upload frames to GPU memory
 - Execute OpenCL-based filters
 - Download frames back to system memory
+
+### Vulkan
+Fails on older Synology models such as:
+```bash
+$ ffmpeg7 -hide_banner -v verbose -init_hw_device vulkan
+[AVHWDeviceContext @ 0x5650254c7bc0] Supported layers:
+[AVHWDeviceContext @ 0x5650254c7bc0] Using instance extension VK_KHR_portability_enumeration
+[AVHWDeviceContext @ 0x5650254c7bc0] GPU listing:
+[AVHWDeviceContext @ 0x5650254c7bc0]     0: Intel(R) HD Graphics 500 (APL 2) (integrated) (0x5a85)
+[AVHWDeviceContext @ 0x5650254c7bc0] Device 0 selected: Intel(R) HD Graphics 500 (APL 2) (integrated) (0x5a85)
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_KHR_push_descriptor
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_EXT_physical_device_drm
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_EXT_shader_atomic_float
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_KHR_external_memory_fd
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_EXT_external_memory_dma_buf
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_EXT_image_drm_format_modifier
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_KHR_external_semaphore_fd
+[AVHWDeviceContext @ 0x5650254c7bc0] Using device extension VK_EXT_external_memory_host
+[AVHWDeviceContext @ 0x5650254c7bc0] Queue families:
+[AVHWDeviceContext @ 0x5650254c7bc0]     0: graphics compute transfer (queues: 1)
+[AVHWDeviceContext @ 0x5650254c7bc0] Device creation failure: VK_ERROR_INITIALIZATION_FAILED
+Device creation failed: -542398533.
+Failed to set value 'vulkan' for option 'init_hw_device': Generic error in an external library
+```
