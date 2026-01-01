@@ -196,6 +196,18 @@ $ ffmpeg7 -hide_banner -filters | grep vaapi
  ... xstack_vaapi      N->V       "VA-API" xstack
 ```
 
+Validate available VAAPI decoders:
+```bash
+$ ffmpeg7 -hide_banner -encoders | grep vaapi
+ V....D av1_vaapi            AV1 (VAAPI) (codec av1)
+ V....D h264_vaapi           H.264/AVC (VAAPI) (codec h264)
+ V....D hevc_vaapi           H.265/HEVC (VAAPI) (codec hevc)
+ V....D mjpeg_vaapi          MJPEG (VAAPI) (codec mjpeg)
+ V....D mpeg2_vaapi          MPEG-2 (VAAPI) (codec mpeg2video)
+ V....D vp8_vaapi            VP8 (VAAPI) (codec vp8)
+ V....D vp9_vaapi            VP9 (VAAPI) (codec vp9)
+```
+
 Minimal VA-API video processing test
 ``` bash
 $ ffmpeg7 -benchmark \
@@ -240,6 +252,30 @@ $ ffmpeg7 -hide_banner -filters | grep qsv
  ... hstack_qsv        N->V       "Quick Sync Video" hstack
  ... vstack_qsv        N->V       "Quick Sync Video" vstack
  ... xstack_qsv        N->V       "Quick Sync Video" xstack
+```
+
+Validate available QSV decoders:
+```bash
+$ ffmpeg7 -hide_banner -decoders | grep qsv
+ V....D av1_qsv              AV1 video (Intel Quick Sync Video acceleration) (codec av1)
+ V....D h264_qsv             H264 video (Intel Quick Sync Video acceleration) (codec h264)
+ V....D hevc_qsv             HEVC video (Intel Quick Sync Video acceleration) (codec hevc)
+ V....D mjpeg_qsv            MJPEG video (Intel Quick Sync Video acceleration) (codec mjpeg)
+ V....D mpeg2_qsv            MPEG2VIDEO video (Intel Quick Sync Video acceleration) (codec mpeg2video)
+ V....D vc1_qsv              VC1 video (Intel Quick Sync Video acceleration) (codec vc1)
+ V....D vp8_qsv              VP8 video (Intel Quick Sync Video acceleration) (codec vp8)
+ V....D vp9_qsv              VP9 video (Intel Quick Sync Video acceleration) (codec vp9)
+ V....D vvc_qsv              VVC video (Intel Quick Sync Video acceleration) (codec vvc)
+```
+
+Validate available QSV encoders:
+```bash
+$ ffmpeg7 -hide_banner -encoders | grep qsv
+ V..... h264_qsv             H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 (Intel Quick Sync Video acceleration) (codec h264)
+ V..... hevc_qsv             HEVC (Intel Quick Sync Video acceleration) (codec hevc)
+ V..... mjpeg_qsv            MJPEG (Intel Quick Sync Video acceleration) (codec mjpeg)
+ V..... mpeg2_qsv            MPEG-2 video (Intel Quick Sync Video acceleration) (codec mpeg2video)
+ V..... vp9_qsv              VP9 video (Intel Quick Sync Video acceleration) (codec vp9)
 ```
 
 Minimal QSV video processing test:
