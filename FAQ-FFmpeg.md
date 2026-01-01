@@ -50,6 +50,14 @@ $ id $(whoami)
 # For FFmpeg7
 sudo su -s /bin/bash sc-ffmpeg7 -c 'command'
 ```
+
+## Validate detection of your GPU
+```
+$ lsgpu
+card0                    Intel Broxton (Gen9)              drm:/dev/dri/card0
+└─renderD128                                               drm:/dev/dri/renderD128
+```
+
 ## Validate Intel GPU Hardware Acceleration (VA-API)
 
 On Intel GPUs, vainfo is used to validate that hardware video acceleration is correctly exposed through VA-API and that the Intel media driver (iHD) is functional.
