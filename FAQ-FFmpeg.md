@@ -163,7 +163,7 @@ Summary:
 - **OpenCL**: good acceleration for GPU-based filters, higher memory usage
 - **QSV (Intel Quick Sync Video)**: best overall performance on Intel GPUs
 
-### VA-API with FFmpeg
+### VA-API
 This test validates that FFmpeg can successfully use VA-API for hardware-accelerated video processing.
 
 Validate that VA-API hardware acceleration is properly configured and usable by FFmpeg.
@@ -257,10 +257,10 @@ This confirms that Intel QSV acceleration is available and usable and validates 
 - Allocate QSV surfaces on the GPU
 - Execute a QSV-native filter (`scale_qsv`)
 
-### OpenCL Filters with FFmpeg
+### OpenCL (not meant for video encode/decode)
 This test validates GPU compute acceleration via OpenCL, typically used for image processing filters.  OpenCL filters are compute-oriented, not video-codec-oriented, and are complementary to VA-API / QSV.
 
-Validate that the OpenCL device is accessible and usable by FFmpeg for GPU-accelerated compute filters (not meant for video encode/decode).
+Validate that the OpenCL device is accessible and usable by FFmpeg for GPU-accelerated compute filters.
 ```bash
 $ ffmpeg7 -hide_banner -v verbose -init_hw_device opencl
 [AVHWDeviceContext @ 0x562fdca7bbc0] 0.0: Intel(R) OpenCL Graphics / Intel(R) HD Graphics 500
