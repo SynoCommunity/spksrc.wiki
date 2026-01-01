@@ -143,6 +143,7 @@ This validates that FFmpeg was compiled with support for:
 - **QSV** (Intel Quick Sync Video)
 - **DRM** (direct render node access)
 - **OpenCL** (GPU compute filters)
+- **Vulkan** (new, work-in-progress)
 
 The hardware acceleration frameworks are enabled at build time.  If a method is missing here, FFmpeg cannot use it, regardless of driver availability.
 
