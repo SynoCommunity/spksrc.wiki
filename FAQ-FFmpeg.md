@@ -196,7 +196,7 @@ $ ffmpeg7 -hide_banner -filters | grep vaapi
  ... xstack_vaapi      N->V       "VA-API" xstack
 ```
 
-Validate available VAAPI decoders:
+Validate available VAAPI encoders:
 ```bash
 $ ffmpeg7 -hide_banner -encoders | grep vaapi
  V....D av1_vaapi            AV1 (VAAPI) (codec av1)
