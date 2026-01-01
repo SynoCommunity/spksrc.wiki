@@ -358,7 +358,18 @@ This Confirms OpenCL runtime and GPU compute path are operational and validates 
 - Download frames back to system memory
 
 ### Vulkan
-Fails on older Synology models such as:
+To be confirmed but might work on Synology models using a 5.10 kernel or newer.
+
+Fails on older Synology models to detect proper vulkan acceleration:
+```bash
+$ /var/packages/synocli-videodriver/target/bin/vulkaninfo 
+ERROR: [../src/intel/vulkan/anv_allocator.c:142] Code 0 : VK_ERROR_INITIALIZATION_FAILED
+ERROR: [Loader Message] Code 0 : terminator_CreateDevice: Failed in ICD /volume1/@appstore/synocli-videodriver/lib/libvulkan_intel.so vkCreateDevice call
+ERROR: [Loader Message] Code 0 : vkCreateDevice:  Failed to create device chain.
+ERROR at /github/workspace/spk/synocli-videodriver/work-x64-7.1/Vulkan-Tools-1.4.337/vulkaninfo/./vulkaninfo.h:1723:vkCreateDevice failed with ERROR_INITIALIZATION_FAILED
+```
+
+Fails on older Synology models to initiate vulkan hardware device using ffmpeg:
 ```bash
 $ ffmpeg7 -hide_banner -v verbose -init_hw_device vulkan
 [AVHWDeviceContext @ 0x5650254c7bc0] Supported layers:
