@@ -367,7 +367,7 @@ This Confirms OpenCL runtime and GPU compute path are operational and validates 
 - Download frames back to system memory
 
 ### Vulkan
-To be confirmed but might work on Synology models using a 5.10 kernel or newer.
+To be confirmed but might work on Synology models using a 5.10 kernel or newer using https://github.com/007revad/Transcode_for_x25.
 
 Fails on older Synology models to detect proper vulkan acceleration:
 ```bash
