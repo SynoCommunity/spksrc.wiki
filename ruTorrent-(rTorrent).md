@@ -89,7 +89,7 @@ synopkg restart rutorrent
 
 ### Download Folder Permissions
 
-If downloads fail with permission errors, ensure the `sc-rutorrent` user has read/write access to your download folder. See [Permission Management](Permission-Management) for detailed instructions.
+If downloads fail with permission errors, ensure the `sc-rutorrent` user has read/write access to your download folder. See [Permission Management](https://github.com/SynoCommunity/spksrc/wiki/Permission-Management) for detailed instructions.
 
 ## Plugins
 
