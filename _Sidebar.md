@@ -29,6 +29,7 @@
   - [ownCloud](FAQ-ownCloud)
   - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
   - [rclone](FAQ-rclone)
+  - [[ruTorrent]]
   - [[SaltStack]]
   - [SickBeard Custom](FAQ-SickBeard-custom)
   - [SynoCLI-Disk](FAQ-SynoCliDisk)
