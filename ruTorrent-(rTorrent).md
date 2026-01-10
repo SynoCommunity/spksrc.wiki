@@ -17,7 +17,7 @@ http://<NAS_IP>/rutorrent
 | rTorrent SCGI | 8050 | TCP |
 | BitTorrent | 6881-6999 | TCP/UDP |
 
-For port conflict troubleshooting, see the [Frequently Asked Questions](FAQ#port-conflicts).
+For port conflict troubleshooting, see the [Frequently Asked Questions](https://github.com/SynoCommunity/spksrc/wiki/Frequently-Asked-Questions).
 
 ## Configuration Files
 
@@ -122,6 +122,6 @@ When upgrading ruTorrent:
 
 - [rTorrent wiki](https://github.com/rakshasa/rtorrent/wiki)
 - [ruTorrent wiki](https://github.com/Novik/ruTorrent/wiki)
-- [SynoCommunity Used Ports](SynoCommunity-Used-Ports)
-- [Permission Management](Permission-Management)
-- [Frequently Asked Questions](FAQ)
+- [SynoCommunity Used Ports](https://github.com/SynoCommunity/spksrc/wiki/SynoCommunity-Used-Ports)
+- [Permission Management](https://github.com/SynoCommunity/spksrc/wiki/Permission-Management)
+- [Frequently Asked Questions](https://github.com/SynoCommunity/spksrc/wiki/Frequently-Asked-Questions)
