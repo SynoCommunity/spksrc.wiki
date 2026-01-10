@@ -1,4 +1,4 @@
-# SynoCommunity package ruTorrent (rTorrent) specific FAQ
+# ruTorrent (rTorrent)
 
 ## Overview
 
