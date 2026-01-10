@@ -1,5 +1,3 @@
-# ruTorrent (rTorrent)
-
 ## Overview
 
 [ruTorrent](https://github.com/Novik/ruTorrent) is a web front-end for the BitTorrent client [rTorrent](https://github.com/rakshasa/rtorrent). The SynoCommunity package bundles both rTorrent (the daemon) and ruTorrent (the web UI).
