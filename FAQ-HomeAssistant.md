@@ -1,7 +1,7 @@
 # SynoCommunity package Home Assistant Core
 
 > [!CAUTION]
-> ***Home Assistant Core*** will not be available as installation method from Home Assistant version 2025.12.
+> ***Home Assistant Core*** will not be supported as installation method from Home Assistant version 2025.12.
 > 
 > See [Deprecating Core and Supervised installation methods, and 32-bit systems](https://www.home-assistant.io/blog/2025/05/22/deprecating-core-and-supervised-installation-methods-and-32-bit-systems/)
 > So there will be no further package releases by SynoCommunity.
@@ -113,8 +113,11 @@ State as of Home Assistant Package Versions
 - _2022.10.5-19_
 - **2023.1.7-20**
 - **2023.7.3-22** WARNING: only aarch64 and x64 archs are used to validate working integrations in the list below. Packages are provided for x64 (x86_64), evansport (i686) and aarch64 (arm64). armv7 and qoriq models are not supported anymore (deactivated per 2025/02/22).
-- 2024.12.5 requires DSM >= 7.1 and supports Models with x64, aarch64 and i686 (evansport) architectures. <br/>
+- 2024.12.5 requires DSM >= 7.1 and supports models with x64, aarch64 and i686 (evansport) architectures. <br/>
   _originally planned to provide version 2025.1.4, but this version has a breaking issue (it supports encrypted backups only and those are not decryptable except by restore)_.
+- 2025.11.3 requires DSM >= 7.2 and supports models with x64 and aarch64 architectures. <br/>
+  This is the last release of Home Assistant Core that is officially supported. <br/>
+  All integrations that can be configured with an UI are supported. The list below is not maintained anymore (state of the list is for v2024.12.5)
 
 
 | 🏁	| Name	| HA Version	| Remarks	|
