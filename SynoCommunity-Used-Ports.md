@@ -82,6 +82,7 @@ FileBrowser | 8091
 Kiwix | 8092
 Mylar3 | 8093
 ntfy | 8094
+qBittorrent | 8095
 Jellyfin | 8096 (http webgui)
 Beszel Hub | 8098
 Deluge | 8112 (http webgui), 6881-6891 (incoming)
