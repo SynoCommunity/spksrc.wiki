@@ -66,8 +66,8 @@ Aria2 | 6800 (RPC), 6885-6999 (UDP)
 Icecast | 8000  **(❗reserved on SRM for `Download Station`)**
 Matrix Synapse | 8008
 PlexPy Custom | 8010
-Rutorrent | 8050 (rtorrent)
-Sabnzbd | 8080
+ruTorrent | 8050 (rtorrent)
+SABnzbd | 8080
 SickChill | 8081
 Lazylibrarian | 8082
 Sickbeard Custom | 8083
@@ -131,6 +131,7 @@ Memcached | 11211
 Ps3netsrv | 14167 (38008 until 1.47.37-7 - used by Synology Calendar CalDAV port http)
 RabbitMQ | 15672 (http webgui)
 go2rtc | udp/18443 (SRTP)
+rustdesk-server | 21115-21118
 Beszel Agent | 45876
 Kopia | 51515
 UrBackup | 55414
