@@ -40,6 +40,7 @@
   - [SynoCLI-Monitor](FAQ-SynoCliMonitor)
   - [SynoCLI-NET](FAQ-SynoCliNet)
   - [Synogear](FAQ-synogear)
+  - [[Vaultwarden]]
 - Concepts
   - [Users and Permissions](Permission-Concept)
   - [Permission Management](Permission-Management)
