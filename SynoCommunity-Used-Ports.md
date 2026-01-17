@@ -131,7 +131,7 @@ Memcached | 11211
 Ps3netsrv | 14167 (38008 until 1.47.37-7 - used by Synology Calendar CalDAV port http)
 RabbitMQ | 15672 (http webgui)
 go2rtc | udp/18443 (SRTP)
-rustdesk-server | 21115-21118
+rustdesk-server | 21115-21119
 Beszel Agent | 45876
 Kopia | 51515
 UrBackup | 55414
