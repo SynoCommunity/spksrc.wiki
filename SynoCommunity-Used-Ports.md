@@ -47,6 +47,7 @@ squidguard | tcp/3128 (http proxy), tcp/563 (snews proxy)
 FirebirdSQL | 3050
 OwnTone (forked-daapd) | 3689
 subversion | 3691
+Garage | 3900-3904
 Salt Master | 4505, 4506
 navidrome | 4533
 Couchpotatoserver | 5050
