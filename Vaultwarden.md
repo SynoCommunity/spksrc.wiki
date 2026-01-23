@@ -1,4 +1,4 @@
-# Vaultwarden
+# SynoCommunity Vaultwarden package specific information
 
 Vaultwarden is an alternative implementation of the Bitwarden server API, written in Rust. It is compatible with upstream Bitwarden clients and perfect for self-hosted deployment.
 
