@@ -100,7 +100,7 @@ ffsync | tcp/8192
 Znc | tcp/8250 (http webgui), tcp/8251 (https webgui)
 Maraschino | 8260
 Gateone | 8271
-Haproxy | 8280 
+Haproxy | 8280 (stats), 8281 (dashboard)
 Salt Master | 8282 (API)
 SaltPad | 8283
 Flexget | 8290
