@@ -117,8 +117,8 @@ Readarr | 8787
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
 Minio | tcp/9000 (API), tcp/9001 (Console)
-Transmission | tcp/9091, udp/9091 (bittorrent)
 Cockpit | 9090 (http webgui)
+Transmission | tcp/9091, udp/9091 (bittorrent)
 Node Exporter | tcp/9100
 Jackett | 9117
 Prowlarr | 9696
