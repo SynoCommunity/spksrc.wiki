@@ -114,8 +114,6 @@ go2rtc | tcp/8554 (RTSP)
 go2rtc | 8555 (WebRTC)
 Lidarr | 8686
 Readarr | 8787
-Demoservice | 18888
-Demowebservice | 18889
 SickRage | 8899
 Sonarr (Nzbdrone) | 8989
 Minio | tcp/9000 (API), tcp/9001 (Console)
@@ -133,6 +131,8 @@ Memcached | 11211
 Ps3netsrv | 14167 (38008 until 1.47.37-7 - used by Synology Calendar CalDAV port http)
 RabbitMQ | 15672 (http webgui)
 go2rtc | udp/18443 (SRTP)
+Demoservice | 18888
+Demowebservice | 18889
 rustdesk-server | 21115-21119
 Beszel Agent | 45876
 Kopia | 51515
