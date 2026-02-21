@@ -43,6 +43,7 @@ go2rtc | tcp/1984 (API, HTTP)
 Museek-plus (obsolete) | 2240, 2242
 Monit | 2812
 ntopng | 3000
+Uptime Kuma | 3001
 squidguard | tcp/3128 (http proxy), tcp/563 (snews proxy)
 FirebirdSQL | 3050
 OwnTone (forked-daapd) | 3689
