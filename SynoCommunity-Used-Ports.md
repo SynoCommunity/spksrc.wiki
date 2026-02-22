@@ -33,7 +33,7 @@ Wallabag | 80 | /wallabag/web
 ### Applications on other ports
 Application/Protocol | Port
 ---------------------|----- 
-Dnscrypt Proxy | 53
+Dnscrypt Proxy | 53 (backup 10053 if DHCP server active), 8153 (monitoring dashboard)
 Oscam (obsolete) | 83
 DarkStat | 667
 dante-sockd | tcp/1080 (default, different port can be defined in install wizard)
