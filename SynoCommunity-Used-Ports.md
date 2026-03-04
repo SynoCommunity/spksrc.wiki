@@ -105,6 +105,7 @@ Haproxy | 8280 (stats), 8281 (dashboard)
 Salt Master | 8282 (API)
 SaltPad | 8283
 Flexget | 8290
+Stockfish | 8300
 Shairport Sync | tcp/8303, udp/8304-8313
 Radarr | tcp/8310
 [Syncthing](https://docs.syncthing.net/users/firewall.html) | tcp/8384 (http gui), tcp/22000, udp/21027
