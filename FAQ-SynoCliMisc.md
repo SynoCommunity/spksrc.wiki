@@ -10,6 +10,10 @@ The `synocli-misc` package provides some miscellaneous tools to advanced Linux u
 
 - [uhubctl](https://github.com/mvp/uhubctl) - USB hub per-port power control. [GPLv2]
 
+- [dialog](https://invisible-island.net/dialog/) - dialog is a script-interpreter which provides a set of curses widgets. Widgets are objects whose appearance and behavior can be customized. [LGPL 2.1]
+
+
+
 ## From [moreutils](https://joeyh.name/code/moreutils/)
 
 - [errno](https://linux.die.net/man/3/errno) - number of last error. [GPLv2]
