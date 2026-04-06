@@ -56,6 +56,7 @@ Couchpotatoserver Custom | 5053  **(❗reserved on SRM for `Safe Access`)**
 Nzbhydra | 5075
 OpenList | 5244
 Ejabberd | tcp/5280 (http webgui)
+PostgreSQL | 5433
 Kavita | 5500
 Python Matter Server | 5580
 plexivity | 6060
