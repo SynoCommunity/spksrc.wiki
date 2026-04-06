@@ -1,4 +1,3 @@
-# PostgreSQL
 PostgreSQL is a powerful, open source object-relational database system with over 30 years of active development. This package includes PostGIS spatial database extension for DSM 7+.
 ## Installation
 1. Install the PostgreSQL package from SynoCommunity repository
