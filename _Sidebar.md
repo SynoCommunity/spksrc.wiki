@@ -27,6 +27,7 @@
   - [[Node-Exporter]]
   - [OpenList](OpenList)
   - [ownCloud](FAQ-ownCloud)
+  - [[PostgreSQL]]
   - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
   - [rclone](FAQ-rclone)
   - [ruTorrent (rTorrent)](ruTorrent-(rTorrent))
