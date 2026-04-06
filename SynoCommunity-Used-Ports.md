@@ -114,6 +114,7 @@ Gitea | 8418
 restic-rest-server | 8500
 go2rtc | tcp/8554 (RTSP)
 go2rtc | 8555 (WebRTC)
+Forgejo | 8620
 Lidarr | 8686
 Readarr | 8787
 SickRage | 8899
