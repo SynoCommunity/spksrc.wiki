@@ -165,4 +165,4 @@ Ensure you're using port **5433** (not the default 5432):
 
 ### View PostgreSQL logs
 
-Logs are available at `/var/packages/postgresql/var/log/`
+Log file is available at `/var/packages/postgresql/var/postgresql.log`
