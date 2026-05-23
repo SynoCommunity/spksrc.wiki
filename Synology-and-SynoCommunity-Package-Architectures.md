@@ -49,7 +49,8 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x26 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RS1626xs+	| Intel Xeon D-1726	| Icelaked	| icelaked	| x86_64	|
+| RS6426xs+, RS4826xs+	| Intel Xeon D-1739	| Icelaked	| icelaked	| x86_64	|
+| RS3626xs, RS1626xs+	| Intel Xeon D-1726	| Icelaked	| icelaked	| x86_64	|
 ---
 ### x25 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
