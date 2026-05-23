@@ -17,12 +17,14 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### PAS Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| PAS7700 | AMD EPYC 7443P	| Epyc7003	| 	| x86_64	|---
+| PAS7700 | AMD EPYC 7443P	| Epyc7003	| 	| x86_64	|
 ### FS Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| FS6420 | AMD EPYC 7443P	| Epyc7003	| 	| x86_64	|
 | FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| purley	| x86_64	|
 | FS3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	|
+| FS3420 | Intel Xeon D-1739	| Icelaked	| 	| x86_64	|
 | FS3410 | Intel Xeon D-1541	| Broadwellnkv2	| broadwellnkv2	| x86_64	|
 | FS3400, FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
 | FS3017 | Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
