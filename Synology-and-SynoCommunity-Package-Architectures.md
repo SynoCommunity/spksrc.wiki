@@ -14,6 +14,10 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | dockerx64	| For virtual DSM running as docker container. 	|
 | kvmx64	| For virtual DSM running as virtual machine. 	|
 ---
+### PAS Series
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
+| PAS7700 | AMD EPYC 7443P	| Epyc7003	| 	| x86_64	|---
 ### FS Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
