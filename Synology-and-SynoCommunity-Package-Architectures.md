@@ -18,18 +18,20 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | PAS7700 | AMD EPYC 7443P	| Epyc7003	| epyc7003	| x86_64	|
+---
 ### FS Series
-| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
-| :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| FS6420 | AMD EPYC 7303	| Epyc7003	| epyc7003	| x86_64	|
-| FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| purley	| x86_64	|
-| FS3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	|
-| FS3420 | Intel Xeon D-1739	| Icelaked	| icelaked	| x86_64	|
-| FS3410 | Intel Xeon D-1541	| Broadwellnkv2	| broadwellnkv2	| x86_64	|
-| FS3400, FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
-| FS3017 | Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	|
-| FS2500 | AMD Ryzen V1780B	| V1000	| v1000	| x86_64	|
-| FS1018 | Intel Pentium D-1508	| Broadwellnk	| broadwellnk	| x86_64	|
+| System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
+| :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
+| FS6420 | AMD EPYC 7303	| Epyc7003	| epyc7003	| x86_64	| 	|
+| FS6400 | Intel Xeon Silver 4110 x 2	| Purley	| purley	| x86_64	| 	|
+| FS3600 | Intel Xeon D-1567	| Broadwellnk	| broadwellnk	| x86_64	| 	|
+| FS3420 | Intel Xeon D-1739	| Icelaked	| icelaked	| x86_64	| 	|
+| FS3410 | Intel Xeon D-1541	| Broadwellnkv2	| broadwellnkv2	| x86_64	| 	|
+| FS3400 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	| 	|
+| FS3017 | Intel Xeon E5-2620 v3 x 2	| Grantley	| grantley	| x86_64	| 7.4.x	|
+| FS2500 | AMD Ryzen V1780B	| V1000	| v1000	| x86_64	| 	|
+| FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	| 7.4.x	|
+| FS1018 | Intel Pentium D-1508	| Broadwellnk	| broadwellnk	| x86_64	| 7.4.x	|
 ---
 ### HD Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
@@ -102,7 +104,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | DS220j, DS420j	| Realtek RTD1296	| rtd1296	| rtd1296	| aarch64 (armv8)	|
 | DS120j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (armv8)	|
 ---
-### x19 Series
+### x19 Series [Latest DSM: 7.4.x]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS1219+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	|
@@ -113,7 +115,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | DS119j	| Marvell A3720	| armada37xx	| armada37xx	| aarch64 (armv8)	|
 | DS419slim	| Marvell A385 88F6820	| armada38x	| armada38x	| armv7	|
 ---
-### x18 Series
+### x18 Series [Latest DSM: 7.4.x]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | DS3018xs	| Intel Pentium D1508	| Broadwellnk	| broadwellnk	| x86_64	|
@@ -126,7 +128,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | DS418j	| Realtek RTD1293	| rtd1296	| rtd1296	| aarch64 (armv8)	|
 | DS218j	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	|
 ---
-### x17 Series
+### x17 Series [Latest DSM: 7.4.x]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS4017xs+	| Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	|
@@ -141,18 +143,18 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x16 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch | Latest DSM	|
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	| :-----------	|
-| RS18016xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 	|
-| RS2416+, RS2416RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	| 	|
-| DS916+	| Intel Pentium N3710	| Braswell	| braswell	| x86_64	| 	|
-| DS716+II	| Intel Celeron N3160	| Braswell	| braswell	| x86_64	| 	|
-| DS716+	| Intel Celeron N3150	| Braswell	| braswell	| x86_64	| 	|
-| DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| braswell	| x86_64	| 	|
-| DS216+	| Intel Celeron N3050	| Braswell	| braswell	| x86_64	| 	|
-| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	| 	|
-| DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	| 	|
-| DS416j	| Marvell Armada 388 88F6828	| Armada38x	| armada38x	| armv7	| 	|
+| RS18016xs+	| Intel Xeon E3-1230 v2	| Bromolow	| bromlow	| x86_64	| 7.4.x	|
+| RS2416+, RS2416RP+	| Intel Atom C2538	| Avoton	| avoton	| x86_64	| 7.4.x	|
+| DS916+	| Intel Pentium N3710	| Braswell	| braswell	| x86_64	| 7.4.x	|
+| DS716+II	| Intel Celeron N3160	| Braswell	| braswell	| x86_64	| 7.4.x	|
+| DS716+	| Intel Celeron N3150	| Braswell	| braswell	| x86_64	| 7.4.x	|
+| DS216+II, DS416play	| Intel Celeron N3060	| Braswell	| braswell	| x86_64	| 7.4.x	|
+| DS216+	| Intel Celeron N3050	| Braswell	| braswell	| x86_64	| 7.4.x	|
+| DS416	| Annapurna Labs Alpine AL-212	| Alpine4k	| alpine	| armv7	| 7.4.x	|
+| DS116, DS216j, DS216, DS416slim, RS816	| Marvell Armada 385 88F6820	| Armada38x	| armada38x	| armv7	| 7.4.x	|
+| DS416j	| Marvell Armada 388 88F6828	| Armada38x	| armada38x	| armv7	| 7.4.x	|
 | DS216se	| Marvell Armada 370 88F6707	| Armada370	| armada370	| armv7	| 7.1.1-42962	|
-| DS216play	| STM STiH412	| Monaco	| monaco	| armv7	| 	|
+| DS216play	| STM STiH412	| Monaco	| monaco	| armv7	| 7.4.x	|
 ---
 ### x15 Series [Latest DSM: 7.1.1-42962]
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
