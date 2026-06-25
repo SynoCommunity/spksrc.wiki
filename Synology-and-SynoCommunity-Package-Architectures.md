@@ -32,6 +32,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | FS2500 | AMD Ryzen V1780B	| V1000	| v1000	| x86_64	| 	|
 | FS2017 | Intel Xeon D-1541	| Broadwell	| broadwell	| x86_64	| 7.4.x	|
 | FS1018 | Intel Pentium D-1508	| Broadwellnk	| broadwellnk	| x86_64	| 7.4.x	|
+| FS200T | Intel Celeron J4125	| Geminilakenk	| geminilakenk	| x86_64	| 	|
 ---
 ### HD Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
@@ -53,6 +54,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
 | RS6426xs+, RS4826xs+	| Intel Xeon D-1739	| Icelaked	| icelaked	| x86_64	|
 | RS3626xs, RS1626xs+	| Intel Xeon D-1726	| Icelaked	| icelaked	| x86_64	|
+| RS826+, RS826RP+	| AMD Ryzen V1500B	| V1000	| v1000	| x86_64	|
 ---
 ### x25 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
