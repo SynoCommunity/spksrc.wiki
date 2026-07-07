@@ -52,7 +52,7 @@ regex pattern. [public domain/Unlicense]
 
 - [iconv](https://linux.die.net/man/1/iconv) <br/> Convert encoding of given files from one encoding to another. [GPL]
 
-- [dos2unix](https://waterlan.home.xs4all.nl/dos2unix.html) <br/> Convert text files with DOS or Mac line breaks to Unix line breaks and vice versa. [FreeBSD style]
+- [dos2unix](https://waterlander.net/dos2unix) <br/> Convert text files with DOS or Mac line breaks to Unix line breaks and vice versa. [FreeBSD style]
 
 - [xstow](https://github.com/majorkingleo/xstow#readme) <br/> XStow is a replacement of GNU Stow written in C++. It supports all features of Stow with some extensions. [GPLv2]
 
