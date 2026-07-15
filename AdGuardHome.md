@@ -36,3 +36,15 @@ If you are too late with running the command the update should roll back or stop
 ![image](https://github.com/user-attachments/assets/5618c6d4-328a-455a-91b7-8000a602b6f5)
 
 ![image](https://github.com/user-attachments/assets/99633045-31c2-4c9f-a648-807a647ca4c3)
+
+## Updating
+If you see this: 
+
+<img width="1088" height="61" alt="image" src="https://github.com/user-attachments/assets/0f8e0a3f-cfff-4edb-b7b9-3a6343505d6a" />
+
+1. Stop Adguard Home package
+2. Run `sudo sed -i 's/package/root/g' /var/packages/adguardhome/conf/privilege` via ssh
+3. Sart Adguard Home
+4. Try to update again
+
+Once the update is completed you can run `sudo sed -i 's/package/sc-adguardhome/g' /var/packages/adguardhome/conf/privilege` to revert the changes but you need to have the `setcap 'CAP_NET_BIND_SERVICE=+eip CAP_NET_RAW=+eip' /var/packages/adguardhome/target/bin/adguardhome` set.
