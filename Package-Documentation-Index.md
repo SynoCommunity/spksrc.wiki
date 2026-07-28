@@ -11,7 +11,6 @@
 * [FFmpeg](FAQ-FFmpeg)
 * [File Browser](FAQ-File-Browser)
 * [Flexget](Flexget)
-* [Gentoo Chroot](https://rawgit.com/SynoCommunity/spksrc/master/spk/gentoo-chroot/src/app/help/enu/index.html)
 * [Google Authenticator](Google-Authenticator-PAM)
 * [Gstreamer](Gstreamer)
 * [HAProxy](https://rawgit.com/SynoCommunity/spksrc/master/spk/haproxy/src/app/help/enu/index.html)
