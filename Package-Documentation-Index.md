@@ -5,7 +5,6 @@
 * [[Borgmatic]]
 * [Cloudflare Tunnel](cloudflared)
 * [[Comskip]]
-* [Debian Chroot](Debian-Chroot)
 * [Deluge](FAQ-Deluge)
 * [[Duplicity]]
 * [DNSCrypt-proxy](FAQ-dnscrypt-proxy)
