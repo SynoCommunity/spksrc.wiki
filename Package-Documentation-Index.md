@@ -15,7 +15,7 @@
 * [Home Assistant](FAQ-HomeAssistant)
 * [[Jellyfin]]
 * [[Kiwix]]
-* [[matrix] Synapse homeserver](https://github.com/SynoCommunity/spksrc/wiki/Synapse-homeserver-package)
+* [[matrix] Synapse homeserver](Synapse-homeserver-package)
 * [[MinIO]]
 * [Mono](FAQ-Mono)
 * [Mosh](FAQ-mosh)
@@ -30,7 +30,6 @@
 * [ruTorrent (rTorrent)](ruTorrent-(rTorrent))
 * [[SaltStack]]
 * [SickBeard Custom](FAQ-SickBeard-custom)
-* [Subliminal](https://rawgit.com/SynoCommunity/spksrc/master/spk/subliminal/src/app/help/enu/index.html)
 * SynoCommunity CLI packages
   * [SynoCLI-Devel](FAQ-SynoCliDevel)
   * [SynoCli Disk](FAQ-SynoCliDisk)
