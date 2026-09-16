@@ -52,7 +52,7 @@ Models and Series without documented **Latest DSM** will (probably) get updates 
 ### x26 Series
 | System Model	| CPU Model	| Synology Package Arch	| SynoCommunity Arch	| Generic Arch |
 | :-----------	| :--------	| :-----------	| :-----------	| :-----------	|
-| RS11626xs+	| AMD EPYC 7303	| Epyc7003	| 	| x86_64	|
+| RS11626xs+	| AMD EPYC 7303	| Epyc7003	| epyc7003	| x86_64	|
 | RS6426xs+, RS4826xs+	| Intel Xeon D-1739	| Icelaked	| icelaked	| x86_64	|
 | RS3626xs, RS1626xs+	| Intel Xeon D-1726	| Icelaked	| icelaked	| x86_64	|
 | RS1226+, RS1226RP+	| AMD Ryzen V1500B	| V1000nk	| v1000nk	| x86_64	|
